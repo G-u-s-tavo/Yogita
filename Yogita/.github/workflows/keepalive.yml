@@ -1,0 +1,10 @@
+name: Manter o Supabase ativo
+on: { schedule: [{ cron: '0 12 */3 * *' }], workflow_dispatch: {} }   # a cada 3 dias; evita pausa por inatividade do plano gratuito
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Chamar a função pública keepalive()
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST "https://khmolnmaoojneiloffrx.supabase.co/rest/v1/rpc/keepalive" -H "apikey: sb_publishable_UmmMF0m3DGmxZRYOaKQrUg_6B0Q-z0e" -H "Content-Type: application/json" -d '{}')
+          echo "HTTP $code"; test "$code" = "200"
