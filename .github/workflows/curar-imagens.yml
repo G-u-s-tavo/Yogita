@@ -1,0 +1,15 @@
+name: Curadoria de imagens livres
+on: { workflow_dispatch: { inputs: { lote: { description: 'posturas por execução', default: '40' } } } }
+permissions: { contents: write, pull-requests: write }
+jobs:
+  curar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci && npm i --no-save sharp
+      - run: node scripts/curate-images.mjs ${{ inputs.lote }}
+      - run: npm run check:images
+      - uses: peter-evans/create-pull-request@v6
+        with: { branch: curadoria-imagens, title: 'Curadoria de imagens livres (revisar atribuições)', body: 'Imagens CC0/PD/CC BY/CC BY-SA com manifesto. Revise cada atribuição antes de aprovar.', commit-message: 'chore: curadoria de imagens' }

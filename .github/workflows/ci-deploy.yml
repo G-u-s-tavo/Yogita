@@ -1,0 +1,31 @@
+name: CI e publicação
+on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run ingest && git diff --exit-code public/content docs/AUDITORIA_CATALOGO.md   # catálogo gerado precisa estar versionado
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run contrast
+      - run: npm run check:images
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+        env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_ANON_KEY: '' }
+      - run: npm run build   # usa VITE_SUPABASE_* do arquivo .env versionado (valores públicos)
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    needs: verificar
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
