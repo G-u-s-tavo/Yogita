@@ -1,0 +1,2865 @@
+{
+ "fichas": [
+  {
+   "n": 1,
+   "campos": {
+    "significado": "tāḍa = montanha; āsana = postura.",
+    "familia": "postura básica em pé; estabilidade vertical.",
+    "descricao": "ficar de pé com base confortável, peso distribuído e tronco organizado, braços ao lado do corpo ou em variação. Pode ser ponto de partida e referência de presença.",
+    "acoes": "pés e tornozelos distribuem o apoio; pernas e quadris estabilizam; tronco e coluna mantêm alongamento axial confortável; ombros relaxam.",
+    "adaptacoes": "pés separados na largura do quadril; costas próximas à parede; mãos apoiadas em cadeira se necessário. Evitar travar joelhos ou buscar uma “postura perfeita”.",
+    "simbolismo": "enraizamento e estabilidade; frequentemente relacionada simbolicamente a Mūlādhāra."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Tāḍāsana",
+   "traducao": "Montanha",
+   "chave": "tadasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "sama = igual, uniforme; sthiti = permanecer/estabilidade. Traduz- se aproximadamente como “permanecer em equilíbrio/igualdade”. Em algumas linhagens é uma posição de chegada ou atenção semelhante a Tāḍāsana; não são necessariamente termos intercambiáveis em todos os métodos.",
+    "familia": "postura em pé; posição de atenção e transição.",
+    "descricao": "posição vertical estável, com atenção à distribuição do peso e à quietude. A forma exata depende da escola, podendo incluir mãos em prece ou braços ao lado.",
+    "acoes": "base dos pés, tornozelos, pernas, pelve, coluna e respiração natural; ênfase na percepção simétrica, sem exigir simetria corporal absoluta.",
+    "adaptacoes": "base mais ampla; apoio leve na parede; mãos em posição confortável.",
+    "simbolismo": "equilíbrio e centramento; pode ser contemplada com Mūlādhāra e Maṇipūra como símbolos, sem atribuição exclusiva."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Samasthiti",
+   "traducao": "Equilíbrio e igualdade",
+   "chave": "samasthiti"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "ūrdhva = para cima; hasta = mão/braço; āsana = postura. “Postura das mãos elevadas”.",
+    "familia": "extensão vertical em pé; mobilidade dos ombros.",
+    "descricao": "a partir de uma base estável, elevar os braços acima da cabeça, mantendo espaço confortável no pescoço e no tronco.",
+    "acoes": "elevação dos ombros e braços, mobilidade escapular, alongamento do tronco e controle da caixa torácica; pernas mantêm a base.",
+    "adaptacoes": "braços em V mais baixo; mãos separadas; elevar apenas até onde os ombros permitam; realizar sentado se necessário.",
+    "simbolismo": "expansão e abertura; algumas leituras associam a Anāhata ou Sahasrāra pelo gesto ascendente, não por regra universal."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Ūrdhva Hastāsana",
+   "traducao": "Braços elevados",
+   "chave": "urdhvahastasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "uttāna = alongamento intenso/estendido; āsana = postura.",
+    "familia": "flexão anterior em pé.",
+    "descricao": "inclinar o tronco à frente a partir dos quadris, deixando cabeça e braços confortáveis; joelhos podem flexionar.",
+    "acoes": "flexão dos quadris, alongamento variável da cadeia posterior das pernas, coluna e musculatura posterior; peso distribuído nos pés.",
+    "adaptacoes": "dobrar joelhos; apoiar mãos em blocos, cadeira ou coxas; manter tronco parcialmente elevado; evitar puxar o corpo para baixo.",
+    "simbolismo": "recolhimento e introspecção; algumas práticas a relacionam a Mūlādhāra por contato com a base e a Maṇipūra pela região abdominal, de modo simbólico."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Uttānāsana",
+   "traducao": "Flexão em pé",
+   "chave": "uttanasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "ardha = metade; uttāna = alongamento/ extensão intensa.",
+    "familia": "meia flexão anterior; transição e extensão axial.",
+    "descricao": "do dobramento, elevar o tronco até uma posição alongada, aproximadamente paralela ao chão ou mais alta, mãos apoiadas nas pernas ou em blocos.",
+    "acoes": "extensão da coluna, flexão dos quadris, ativação suave do tronco e estabilidade das pernas.",
+    "adaptacoes": "mãos na cadeira ou parede; elevar mais o tronco; joelhos levemente flexionados.",
+    "simbolismo": "atenção e clareza; Maṇipūra pode ser usado como foco contemplativo na região central do corpo."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Ardha Uttānāsana",
+   "traducao": "Meia flexão em pé",
+   "chave": "ardhauttanasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "pāda = pé; aṅguṣṭha = dedo grande; āsana = postura.",
+    "familia": "flexão anterior em pé com pegada.",
+    "descricao": "flexionar a partir dos quadris e segurar os dedões dos pés, tradicionalmente com dedos em volta deles; a pegada não é obrigatória para estudar a forma.",
+    "acoes": "flexão dos quadris, alongamento posterior das pernas, mobilidade dos ombros e controle da coluna.",
+    "adaptacoes": "faixa ao redor dos pés; mãos nas canelas ou blocos; joelhos dobrados; não forçar a pegada nem arredondar a coluna para alcançar.",
+    "simbolismo": "humildade e interiorização, como interpretação contemplativa; sem chakra específico universal."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Pādāṅguṣṭhāsana",
+   "traducao": "Mãos nos dedões dos pés",
+   "chave": "padangusthasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "pāda = pé; hasta = mão; āsana = postura.",
+    "familia": "flexão anterior em pé; variação de Uttānāsana.",
+    "descricao": "flexão em que as mãos são colocadas sob os pés, conforme a forma tradicional.",
+    "acoes": "flexão dos quadris, alongamento posterior das pernas e tecidos dos punhos/mãos; exige tolerância confortável à flexão.",
+    "adaptacoes": "não inserir as mãos sob os pés; usar blocos ou apoiar mãos nas pernas; dobrar joelhos. A forma com mãos sob os pés é opcional e não necessária para obter uma flexão acessível.",
+    "simbolismo": "recolhimento e entrega; associação simbólica ampla com Mūlādhāra, não exclusiva."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Pādahastāsana",
+   "traducao": "Mãos sob os pés",
+   "chave": "padahastasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "prasārita = espalhado/afastado; pāda = pé/perna; uttāna = alongamento intenso.",
+    "familia": "flexão anterior com base ampla.",
+    "descricao": "afastar os pés e inclinar o tronco à frente, com mãos no chão, blocos ou apoio elevado.",
+    "acoes": "flexão dos quadris, alongamento de posteriores das pernas e adutores, estabilidade dos pés e controle da coluna.",
+    "adaptacoes": "base menos ampla; joelhos flexionados; mãos em blocos/cadeira; elevar o tronco se houver pressão na cabeça ou desconforto.",
+    "simbolismo": "estabilidade e expansão da base; Mūlādhāra como símbolo de apoio."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Prasārita Pādottānāsana",
+   "traducao": "Flexão com pernas afastadas",
+   "chave": "prasaritapadottanasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "tri = três; koṇa = ângulo; āsana = postura.",
+    "familia": "postura em pé com base ampla; flexão lateral.",
+    "descricao": "pernas afastadas, uma perna orientada para fora, tronco inclinado lateralmente e braços em direções opostas; a mão pode apoiar-se na perna ou em bloco.",
+    "acoes": "mobilidade dos quadris, alongamento lateral do tronco, estabilidade das pernas e rotação/organização do tórax.",
+    "adaptacoes": "bloco alto; mão na coxa sem pressionar o joelho; base menor; braço superior na cintura.",
+    "simbolismo": "estabilidade e abertura; pode ser contemplada com Mūlādhāra e Anāhata, sem vínculo tradicional universal."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Trikoṇāsana",
+   "traducao": "Triângulo",
+   "chave": "trikonasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "parivṛtta = girado/revolvido; tri = três; koṇa = ângulo.",
+    "familia": "postura em pé; torção com base ampla.",
+    "descricao": "variação do triângulo em que o tronco gira em direção à perna da frente; mão oposta pode apoiar-se em bloco ou perna.",
+    "acoes": "rotação torácica, mobilidade dos quadris, estabilidade das pernas e controle do equilíbrio.",
+    "adaptacoes": "encurtar a distância entre os pés; bloco alto; mão na cintura; manter a torção pequena e confortável.",
+    "simbolismo": "clareza e transformação como metáforas; Maṇipūra pode servir de foco simbólico para o centro do tronco."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Parivṛtta Trikoṇāsana",
+   "traducao": "Triângulo com torção",
+   "chave": "parivrttatrikonasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "utthita = estendido; pārśva = lado; koṇa = ângulo.",
+    "familia": "postura em pé com afundo lateral e alongamento.",
+    "descricao": "perna da frente flexionada, perna de trás estendida e tronco alongado sobre a perna da frente; braço pode estender-se por cima da cabeça.",
+    "acoes": "força de pernas, estabilidade do quadril, alongamento lateral do tronco e mobilidade dos ombros.",
+    "adaptacoes": "antebraço sobre a coxa sem pressionar; mão em bloco; braço superior na cintura; reduzir a flexão do joelho e a extensão do braço.",
+    "simbolismo": "força e abertura do peito; Maṇipūra e Anāhata como focos contemplativos possíveis."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Utthita Pārśvakoṇāsana",
+   "traducao": "Ângulo lateral estendido",
+   "chave": "utthitaparsvakonasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "parivṛtta = girado; pārśva = lado; koṇa = ângulo.",
+    "familia": "afundo em pé com torção.",
+    "descricao": "base de afundo, tronco girado em direção à perna da frente; a mão pode apoiar-se em bloco, sem necessidade de unir as mãos.",
+    "acoes": "força e estabilidade das pernas, rotação torácica, mobilidade do quadril e equilíbrio.",
+    "adaptacoes": "joelho de trás no chão; bloco alto; mãos em prece apenas se confortável; reduzir a torção e manter o pescoço neutro.",
+    "simbolismo": "transformação/centramento; Maṇipūra como metáfora, não correspondência fixa."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Parivṛtta Pārśvakoṇāsana",
+   "traducao": "Ângulo lateral com torção",
+   "chave": "parivrttaparsvakonasana"
+  },
+  {
+   "n": 13,
+   "campos": {
+    "significado": "Vīrabhadra é o nome de uma figura heroica da tradição hindu; āsana = postura.",
+    "familia": "postura em pé; afundo e elevação dos braços.",
+    "descricao": "base em afundo, quadris orientados aproximadamente para a frente conforme a mobilidade, braços elevados ou mãos na cintura.",
+    "acoes": "força das pernas, estabilidade pélvica, mobilidade dos quadris e ombros, extensão axial.",
+    "adaptacoes": "base mais curta; joelho de trás apoiado; mãos na cintura; braços separados; orientar os pés e quadris conforme conforto, sem forçar alinhamento frontal.",
+    "simbolismo": "coragem e firmeza como leitura cultural/simbólica; Maṇipūra e Mūlādhāra podem ser focos de reflexão."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Vīrabhadrāsana I",
+   "traducao": "Guerreiro I",
+   "chave": "virabhadrasanai"
+  },
+  {
+   "n": 14,
+   "campos": {
+    "significado": "postura de Vīrabhadra, o herói.",
+    "familia": "postura em pé; afundo lateral e estabilidade.",
+    "descricao": "pernas afastadas, joelho da frente flexionado, braços abertos lateralmente e olhar confortável sobre a mão da frente.",
+    "acoes": "força de quadríceps e glúteos, estabilidade dos tornozelos e quadris, abertura dos braços e consciência espacial.",
+    "adaptacoes": "menor afastamento; flexão menos profunda; mãos na cintura; cadeira sob o quadril como suporte em prática adaptada.",
+    "simbolismo": "firmeza, coragem e presença; Mūlādhāra/Maṇipūra como temas simbólicos."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Vīrabhadrāsana II",
+   "traducao": "Guerreiro II",
+   "chave": "virabhadrasanaii"
+  },
+  {
+   "n": 15,
+   "campos": {
+    "significado": "postura de Vīrabhadra; numeral III identifica a terceira forma da série moderna.",
+    "familia": "equilíbrio em uma perna; inclinação e extensão do corpo.",
+    "descricao": "inclinar o tronco à frente enquanto a perna de trás se eleva, formando uma linha alongada conforme a capacidade individual.",
+    "acoes": "equilíbrio do pé de apoio, força de quadril e tronco, extensão da perna elevada e controle pélvico.",
+    "adaptacoes": "mãos na parede/cadeira; dedos do pé de trás no chão; elevar a perna pouco; braços na cintura.",
+    "simbolismo": "foco e estabilidade; Mūlādhāra para base e Ājñā para atenção, como associação meditativa."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Vīrabhadrāsana III",
+   "traducao": "Guerreiro III",
+   "chave": "virabhadrasanaiii"
+  },
+  {
+   "n": 16,
+   "campos": {
+    "significado": "viparīta = invertido/reverso; Vīrabhadra = herói.",
+    "familia": "postura em pé; afundo com inclinação lateral e braço elevado.",
+    "descricao": "a partir de uma forma semelhante ao Guerreiro II, inclinar o tronco para trás/lateral e elevar o braço da frente, mantendo o afundo confortável.",
+    "acoes": "força das pernas, mobilidade lateral do tronco, extensão do ombro e estabilidade do quadril.",
+    "adaptacoes": "mão de trás apoiada na coxa; braço superior não precisa passar muito atrás; reduzir a profundidade do afundo.",
+    "simbolismo": "expansão e confiança; Anāhata pode ser usado como foco simbólico pela abertura do peito."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Viparīta Vīrabhadrāsana",
+   "traducao": "Guerreiro reverso",
+   "chave": "viparitavirabhadrasana"
+  },
+  {
+   "n": 17,
+   "campos": {
+    "significado": "pārśva = lado; uttāna = alongamento intenso. A tradução tradicional do nome é aproximada; “Pirâmide” é nome moderno de uso comum.",
+    "familia": "postura em pé; flexão anterior com base em comprimento.",
+    "descricao": "pés em base escalonada, pernas estendidas ou suavemente flexionadas e tronco inclinado sobre a perna da frente.",
+    "acoes": "flexão dos quadris, alongamento posterior das pernas, estabilidade pélvica e organização da coluna.",
+    "adaptacoes": "separar lateralmente os pés para equilíbrio; joelho da frente flexionado; mãos em blocos/cadeira; evitar puxar a cabeça em direção ao joelho.",
+    "simbolismo": "concentração e recolhimento; Mūlādhāra como símbolo de base."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Pārśvottānāsana",
+   "traducao": "Pirâmide",
+   "chave": "parsvottanasana"
+  },
+  {
+   "n": 18,
+   "campos": {
+    "significado": "utkaṭa = poderoso, intenso ou feroz; āsana = postura. “Cadeira” é nome figurativo moderno.",
+    "familia": "postura em pé; agachamento parcial e força.",
+    "descricao": "flexionar quadris e joelhos como se fosse sentar, com tronco alongado; braços podem elevar-se ou ficar na cintura.",
+    "acoes": "quadríceps, glúteos, tornozelos, musculatura do tronco e mobilidade dos ombros se braços elevados.",
+    "adaptacoes": "sentar e levantar de uma cadeira; menor flexão; mãos na parede; braços baixos.",
+    "simbolismo": "força e determinação; Maṇipūra é uma associação simbólica comum para energia/ação."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Utkatāsana",
+   "traducao": "Cadeira",
+   "chave": "utkatasana"
+  },
+  {
+   "n": 19,
+   "campos": {
+    "significado": "parivṛtta = girado; utkaṭa = poderoso/intenso.",
+    "familia": "agachamento em pé com torção.",
+    "descricao": "forma de Cadeira com tronco girado para um lado; mãos podem permanecer na cintura ou em prece, se isso não restringir a respiração.",
+    "acoes": "força das pernas, estabilidade pélvica e rotação torácica; exige equilíbrio e controle.",
+    "adaptacoes": "realizar a torção em pé sem agachar; mãos na cintura; cadeira atrás; amplitude pequena e confortável.",
+    "simbolismo": "centramento e transformação; Maṇipūra como foco simbólico, não como efeito energético comprovado."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Parivṛtta Utkatāsana",
+   "traducao": "Cadeira com torção",
+   "chave": "parivrttautkatasana"
+  },
+  {
+   "n": 20,
+   "campos": {
+    "significado": "vṛkṣa = árvore.",
+    "familia": "equilíbrio em pé sobre uma perna.",
+    "descricao": "apoiar o peso em uma perna e colocar a planta do outro pé na parte interna da perna de apoio, em altura confortável; braços podem ficar em prece ou abertos.",
+    "acoes": "propriocepção do pé e tornozelo, estabilidade do quadril e tronco, rotação externa confortável do quadril elevado e foco visual.",
+    "adaptacoes": "ponta do pé no chão como apoio; pé na panturrilha ou coxa, nunca pressionando diretamente o joelho; parede/cadeira; mãos no peito.",
+    "simbolismo": "árvore como imagem de enraizamento e crescimento; Mūlādhāra é associação simbólica frequente."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Vṛkṣāsana",
+   "traducao": "Árvore",
+   "chave": "vrksasana"
+  },
+  {
+   "n": 21,
+   "campos": {
+    "significado": "Garuḍa é a ave mítica associada a Viṣṇu; āsana = postura.",
+    "familia": "equilíbrio em pé; entrelaçamento de pernas e braços.",
+    "descricao": "flexionar levemente a perna de apoio, cruzar a outra perna e, na variação completa, entrelaçar os braços à frente.",
+    "acoes": "equilíbrio, estabilidade de tornozelo e quadril, flexão dos joelhos, mobilidade escapular e alongamento entre ombros.",
+    "adaptacoes": "ponta do pé cruzado no chão; cruzar apenas as pernas ou apenas os braços; abraçar os ombros; usar parede.",
+    "simbolismo": "foco e integração; Ājñā pode ser contemplado como símbolo de atenção, sem correspondência exclusiva."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Garuḍāsana",
+   "traducao": "Águia",
+   "chave": "garudasana"
+  },
+  {
+   "n": 22,
+   "campos": {
+    "significado": "Naṭarāja = “Senhor da dança”, epíteto de Śiva; āsana = postura.",
+    "familia": "equilíbrio em pé; extensão de quadril e abertura anterior.",
+    "descricao": "equilibrar-se em uma perna, segurar o pé da outra perna atrás e elevar/estender essa perna conforme a variação.",
+    "acoes": "equilíbrio, extensão do quadril elevado, mobilidade do ombro e controle do tronco; exige coordenação.",
+    "adaptacoes": "segurar o pé com faixa; mão na parede; manter a perna atrás baixa; não puxar o pé nem comprimir a lombar.",
+    "simbolismo": "dança cósmica e equilíbrio entre movimento e quietude na iconografia de Śiva; Anāhata pode ser foco simbólico pela abertura do peito."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Naṭarājāsana",
+   "traducao": "Dançarino",
+   "chave": "natarajasana"
+  },
+  {
+   "n": 23,
+   "campos": {
+    "significado": "ardha = metade; candra = lua.",
+    "familia": "equilíbrio lateral em uma perna.",
+    "descricao": "inclinar o corpo para o lado, apoiar uma mão em bloco/chão e elevar a perna oposta, abrindo o tronco lateralmente.",
+    "acoes": "equilíbrio do pé de apoio, força do quadril, estabilidade pélvica, mobilidade torácica e abertura dos braços.",
+    "adaptacoes": "mão em bloco alto ou cadeira; calcanhar contra parede; perna elevada menos; braço superior na cintura.",
+    "simbolismo": "equilíbrio e luminosidade; Ājñā para foco e Mūlādhāra para base são leituras contemplativas possíveis."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Ardha Candrāsana",
+   "traducao": "Meia-lua",
+   "chave": "ardhacandrasana"
+  },
+  {
+   "n": 24,
+   "campos": {
+    "significado": "parivṛtta = girado; ardha = metade; candra = lua.",
+    "familia": "equilíbrio em uma perna com torção.",
+    "descricao": "forma de Meia-lua em que o tronco gira em direção ao chão ou à perna de apoio, conforme a variação.",
+    "acoes": "equilíbrio, força do quadril e tronco, rotação torácica e estabilidade do pé.",
+    "adaptacoes": "bloco alto; mão na cintura; calcanhar contra parede; manter a perna elevada mais baixa; evitar torcer o pescoço.",
+    "simbolismo": "foco e integração; Ājñā e Maṇipūra podem ser usados como referências simbólicas."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Parivṛtta Ardha Candrāsana",
+   "traducao": "Meia-lua com torção",
+   "chave": "parivrttaardhacandrasana"
+  },
+  {
+   "n": 25,
+   "campos": {
+    "significado": "utthita = estendido; hasta = mão; pāda = pé; aṅguṣṭha = dedo grande.",
+    "familia": "equilíbrio em pé com perna elevada.",
+    "descricao": "equilibrar-se em uma perna e elevar a outra à frente, segurando o pé/dedão ou usando faixa. Pode haver variações laterais.",
+    "acoes": "equilíbrio, força do quadril de apoio, flexão do quadril elevado, mobilidade posterior da perna e controle do tronco.",
+    "adaptacoes": "faixa ao redor do pé; joelho elevado dobrado; mão na parede; manter o pé elevado baixo e sem puxar.",
+    "simbolismo": "concentração e perseverança; Ājñā como foco contemplativo."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Utthita Hasta Pādāṅguṣṭhāsana",
+   "traducao": "Mão no dedão com perna elevada",
+   "chave": "utthitahastapadangusthasana"
+  },
+  {
+   "n": 26,
+   "campos": {
+    "significado": "ardha = metade; baddha = ligado/segurado; padma = lótus; uttāna = alongamento intenso.",
+    "familia": "equilíbrio em pé; meia-lótus com flexão anterior.",
+    "descricao": "uma perna é colocada em posição de meia-lótus e o tronco inclina-se à frente. A posição do pé exige mobilidade do quadril e não deve ser forçada.",
+    "acoes": "equilíbrio, rotação externa do quadril, flexão do tronco e estabilidade da perna de apoio. O joelho pode sofrer se a rotação vier de sua articulação.",
+    "adaptacoes": "substituir meia-lótus por cruzamento simples do tornozelo; apoiar mão na parede/cadeira; não realizar a pegada atrás das costas; preferir versão sentada confortável.",
+    "simbolismo": "lótus como símbolo de crescimento e contemplação; pode ser associado simbolicamente a Sahasrāra em certas leituras, não de forma universal."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Ardha Baddha Padmottānāsana",
+   "traducao": "Meia-lótus em flexão em pé",
+   "chave": "ardhabaddhapadmottanasana"
+  },
+  {
+   "n": 27,
+   "campos": {
+    "significado": "mālā = guirlanda; “postura da guirlanda”. O nome não descreve literalmente um agachamento em todas as tradições.",
+    "familia": "agachamento; mobilidade de quadris e tornozelos.",
+    "descricao": "agachar com pés em posição confortável e tronco entre as coxas; mãos podem unir-se à frente do peito.",
+    "acoes": "flexão de quadris, joelhos e tornozelos; mobilidade dos adutores; estabilidade dos pés e tronco.",
+    "adaptacoes": "sentar em bloco ou banco; calcanhares sobre manta dobrada; base mais ampla; apoiar mãos em cadeira. Não insistir em profundidade se houver desconforto nos joelhos/tornozelos.",
+    "simbolismo": "enraizamento e conexão com a base; Mūlādhāra é associação simbólica comum."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Mālāsana",
+   "traducao": "Agachamento profundo",
+   "chave": "malasana"
+  },
+  {
+   "n": 28,
+   "campos": {
+    "significado": "Skanda é nome de uma divindade; a nomenclatura moderna “Skandāsana” também identifica um agachamento lateral.",
+    "familia": "afundo/agachamento lateral; mobilidade dos quadris.",
+    "descricao": "transferir o peso para um lado, flexionando um joelho enquanto a outra perna se estende lateralmente; mãos apoiam conforme necessário. Existem variações profundas e outras mais altas.",
+    "acoes": "força de uma perna, mobilidade de quadril e tornozelo, alongamento dos adutores e equilíbrio.",
+    "adaptacoes": "manter o quadril alto; apoiar as mãos em blocos/cadeira; flexionar menos o joelho; não forçar a perna estendida a ficar reta.",
+    "simbolismo": "estabilidade e adaptabilidade; Mūlādhāra como símbolo da base."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Skandāsana",
+   "traducao": "Agachamento lateral",
+   "chave": "skandasana"
+  },
+  {
+   "n": 29,
+   "campos": {
+    "significado": "pārśva = lado; Tāḍāsana = Montanha.",
+    "familia": "postura em pé; flexão lateral do tronco.",
+    "descricao": "a partir da Montanha, elevar os braços ou manter uma mão na cintura e inclinar o tronco lateralmente, sem girar a pelve em excesso.",
+    "acoes": "mobilidade lateral da coluna e costelas, alongamento do flanco, estabilidade das pernas e ombros.",
+    "adaptacoes": "um braço de cada vez; mão apoiada no quadril; inclinação pequena; prática sentada.",
+    "simbolismo": "expansão respiratória e equilíbrio; Anāhata como foco contemplativo possível."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Pārśva Tāḍāsana",
+   "traducao": "Montanha com inclinação lateral",
+   "chave": "parsvatadasana"
+  },
+  {
+   "n": 30,
+   "campos": {
+    "significado": "ūrdhva = para cima; prasārita = estendido/aberto; eka = um; pāda = pé/perna.",
+    "familia": "flexão em pé e elevação de uma perna; Standing Split.",
+    "descricao": "a partir de uma flexão anterior, elevar uma perna atrás enquanto as mãos apoiam o chão, blocos ou cadeira.",
+    "acoes": "flexão do quadril de apoio, extensão do quadril elevado, alongamento posterior da perna de base, equilíbrio e controle pélvico.",
+    "adaptacoes": "elevar a perna pouco; mãos em blocos altos/cadeira; joelho de apoio flexionado; manter a pelve sem buscar abertura extrema.",
+    "simbolismo": "foco e expansão; Ājñā para atenção e Mūlādhāra para estabilidade, como leitura simbólica."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Ūrdhva Prasārita Eka Pādāsana",
+   "traducao": "Abertura de pernas em pé, uma perna elevada",
+   "chave": "urdhvaprasaritaekapadasana"
+  },
+  {
+   "n": 31,
+   "campos": {
+    "significado": "termo usado em algumas escolas para uma extensão em pé; a análise etimológica e a forma variam, por isso a tradução literal não é totalmente estável.",
+    "familia": "extensão da coluna em pé; backbend suave.",
+    "descricao": "mãos podem apoiar a pelve ou a região lombar enquanto o peito se eleva e a coluna se estende moderadamente. Não é necessário deixar a cabeça cair para trás.",
+    "acoes": "extensão torácica, mobilidade dos ombros, controle abdominal e estabilidade das pernas; evitar concentrar a extensão apenas na lombar.",
+    "adaptacoes": "mãos na cintura; extensão pequena; apoio das costas na parede; manter olhar à frente.",
+    "simbolismo": "abertura e confiança; Anāhata é associação simbólica comum em práticas que enfatizam abertura do peito."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Anuvittāsana",
+   "traducao": "Extensão para trás em pé",
+   "chave": "anuvittasana"
+  },
+  {
+   "n": 32,
+   "campos": {
+    "significado": "pārśva = lado; uttāna = alongamento intenso. O nome é usado para variações laterais e pode não identificar uma única forma padronizada.",
+    "familia": "flexão lateral ou alongamento lateral em pé, conforme a escola.",
+    "descricao": "manter uma base em pé e inclinar/alongar o tronco lateralmente, ou executar uma flexão em base escalonada com ênfase lateral. Confirmar a forma específica da linhagem antes de catalogar como uma postura única.",
+    "acoes": "mobilidade lateral da coluna e quadris, alongamento dos flancos e estabilidade da base.",
+    "adaptacoes": "realizar a inclinação com um braço baixo; mão na cintura; usar parede; amplitude pequena.",
+    "simbolismo": "equilíbrio entre lados e atenção; Anāhata pode ser usado como foco simbólico, sem associação clássica fixa."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Pārśva Uttānāsana",
+   "traducao": "Variação lateral da flexão em pé",
+   "chave": "parsvauttanasana"
+  },
+  {
+   "n": 33,
+   "campos": {
+    "significado": "ardha = metade; baddha = ligado; padma = lótus; uttāna = alongamento intenso; “com apoio” descreve a adaptação.",
+    "familia": "equilíbrio em pé; variação adaptada de meia-lótus.",
+    "descricao": "versão com apoio externo para estabilidade e menor exigência de equilíbrio. A meia-lótus só deve ser considerada se o quadril permitir sem pressão no joelho.",
+    "acoes": "estabilidade com apoio, mobilidade do quadril e flexão anterior limitada; atenção especial ao joelho da perna cruzada.",
+    "adaptacoes": "apoio firme em parede/cadeira; substituir meia-lótus por tornozelo cruzado; não aprofundar a flexão; pode-se estudar apenas a posição em pé sem prender o pé.",
+    "simbolismo": "contemplação e símbolo do lótus; Sahasrāra em algumas interpretações, sempre identificado como simbólico."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Ardha Baddha Padmottānāsana com apoio",
+   "traducao": "Meia-lótus em flexão, adaptada",
+   "chave": "ardhabaddhapadmottanasanacomapoio"
+  },
+  {
+   "n": 34,
+   "campos": {
+    "significado": "daṇḍāyamāna = em pé/erguido; yoga mudrā = gesto/selo de yoga; āsana = postura. O nome e a forma são específicos de certas linhagens e não totalmente padronizados.",
+    "familia": "flexão em pé; gesto contemplativo/variação de escola.",
+    "descricao": "o arquivo identifica uma variação de flexão em pé encontrada em determinadas linhagens. Não se deve assumir uma forma única apenas pelo nome; consultar a descrição da escola que a utiliza.",
+    "acoes": "em geral, base em pé, flexão do tronco e posição específica dos braços/mãos; os detalhes dependem da variante.",
+    "adaptacoes": "usar cadeira ou blocos; joelhos flexionados; manter braços em posição confortável; evitar prender os braços ou forçar a amplitude.",
+    "simbolismo": "yoga mudrā pode representar interiorização e integração em certas tradições; não há chakra universal atribuível sem identificar a linhagem."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Daṇḍāyamāna Yoga Mudrāsana",
+   "traducao": "Flexão em pé de determinadas linhagens",
+   "chave": "dandayamanayogamudrasana"
+  },
+  {
+   "n": 35,
+   "campos": {
+    "significado": "utthita = estendido; aśva = cavalo; sañcālana = movimento/locomoção. O nome remete à postura de passo/afundo do cavalo.",
+    "familia": "afundo em pé; postura de transição e extensão.",
+    "descricao": "um pé à frente e outro atrás, joelho da frente flexionado, perna de trás estendida ou apoiada; mãos podem ficar no chão, em blocos ou sobre a coxa. Também aparece como afundo alto em sequências modernas.",
+    "acoes": "força das pernas, estabilidade pélvica, extensão do quadril de trás, mobilidade do tornozelo da frente e controle do tronco.",
+    "adaptacoes": "joelho de trás no chão com apoio; mãos em blocos/cadeira; base mais curta; joelho da frente alinhado de forma confortável com a direção do pé, sem forçar profundidade.",
+    "simbolismo": "avanço e disposição; Maṇipūra como símbolo de ação e Mūlādhāra como base."
+   },
+   "secao": "Posturas em pé e de equilíbrio",
+   "titulo": "Utthita Aśva Sañcālanāsana",
+   "traducao": "Afundo estendido",
+   "chave": "utthitaasvasancalanasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "sukha = facilidade, conforto ou bem-estar; āsana = postura.",
+    "familia": "assento meditativo; posição sentada de pernas cruzadas.",
+    "descricao": "sentar com as pernas cruzadas de modo confortável, coluna naturalmente erguida e mãos apoiadas nas pernas.",
+    "acoes": "mobilidade moderada dos quadris; flexão dos joelhos e tornozelos; estabilidade pélvica e alongamento axial do tronco.",
+    "adaptacoes": "elevar a pelve sobre manta ou bloco; apoiar os joelhos; sentar em cadeira com os pés no chão. Alternar o cruzamento das pernas.",
+    "simbolismo": "facilidade, receptividade e estabilidade; Mūlādhāra como símbolo de base."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Sukhasana",
+   "traducao": "Postura fácil",
+   "chave": "sukhasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "siddha = realizado, adepto ou pessoa que alcançou realização; āsana = postura.",
+    "familia": "assento meditativo tradicional.",
+    "descricao": "posição sentada com pernas dobradas e pés colocados junto à região pélvica segundo a forma da linhagem. A configuração tradicional não é idêntica em todas as fontes.",
+    "acoes": "flexão dos quadris, joelhos e tornozelos; estabilidade pélvica e controle postural do tronco.",
+    "adaptacoes": "usar assento elevado; substituir a forma tradicional por pernas cruzadas confortáveis; não pressionar os pés contra tecidos sensíveis nem insistir em posição que cause dormência.",
+    "simbolismo": "disciplina contemplativa e estabilidade; Mūlādhāra e Ājñā podem ser referências simbólicas em práticas meditativas."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Siddhasana",
+   "traducao": "Postura do adepto",
+   "chave": "siddhasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "padma = lótus.",
+    "familia": "assento meditativo; rotação externa profunda dos quadris.",
+    "descricao": "forma tradicional de pernas cruzadas em que cada pé repousa sobre a coxa oposta. É uma posição exigente de mobilidade e não necessária para meditar.",
+    "acoes": "rotação externa e flexão dos quadris; flexão dos joelhos; demanda de mobilidade nos tornozelos.",
+    "adaptacoes": "preferir Sukhasana ou Ardha Padmasana confortável; elevar a pelve; apoiar os joelhos. Não puxar o pé para cima nem usar o joelho como alavanca. Interromper diante de dor articular.",
+    "simbolismo": "o lótus é símbolo de florescimento e contemplação; em algumas leituras, Sahasrāra. É simbolismo cultural, não efeito anatômico."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Padmasana",
+   "traducao": "Lótus",
+   "chave": "padmasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "ardha = metade; padma = lótus.",
+    "familia": "assento meditativo; variação parcial de lótus.",
+    "descricao": "um pé repousa sobre a coxa oposta e a outra perna fica dobrada no chão, em posição confortável.",
+    "acoes": "rotação externa de um quadril, flexão dos joelhos e tornozelos, estabilidade do tronco.",
+    "adaptacoes": "apoiar o pé elevado com manta; colocar o pé abaixo do joelho, sem elevar sobre a coxa; substituir por pernas cruzadas simples. Não realizar se houver pressão ou dor no joelho.",
+    "simbolismo": "contemplação gradual e equilíbrio; Mūlādhāra como base e Sahasrāra como símbolo do lótus, conforme a interpretação adotada."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Ardha Padmasana",
+   "traducao": "Meio-lótus",
+   "chave": "ardhapadmasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "vajra = raio, diamante ou arma ritual; āsana = postura.",
+    "familia": "assento ajoelhado.",
+    "descricao": "sentar sobre os calcanhares, com joelhos dobrados e tronco erguido. O nome pode ser traduzido como Raio ou Diamante.",
+    "acoes": "flexão dos joelhos e tornozelos; alongamento da parte anterior dos tornozelos; estabilidade do tronco.",
+    "adaptacoes": "bloco ou almofada entre panturrilhas e coxas; manta sob os tornozelos; sentar em cadeira se ajoelhar for desconfortável. Não permanecer com dor, formigamento ou pressão intensa.",
+    "simbolismo": "firmeza e estabilidade; Mūlādhāra como leitura simbólica."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Vajrasana",
+   "traducao": "Raio ou Diamante",
+   "chave": "vajrasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "vīra = herói; āsana = postura.",
+    "familia": "assento ajoelhado; flexão dos joelhos com posição dos pés ao lado dos quadris.",
+    "descricao": "ajoelhar e sentar entre os pés, em vez de sobre os calcanhares, apenas se a mobilidade permitir. A forma pode ser sustentada por um bloco.",
+    "acoes": "flexão dos joelhos, mobilidade dos tornozelos e alongamento da parte anterior das pernas; tronco estabilizado.",
+    "adaptacoes": "sentar alto sobre bloco; colocar apoio entre os pés; usar cadeira como alternativa. Não descer entre os pés sem apoio nem forçar joelhos.",
+    "simbolismo": "coragem tranquila e presença; Mūlādhāra e Maṇipūra como temas simbólicos."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Virasana",
+   "traducao": "Herói",
+   "chave": "virasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "daṇḍa = bastão ou vara.",
+    "familia": "assento com pernas estendidas; postura-base.",
+    "descricao": "sentar com as pernas estendidas à frente, tronco erguido e mãos apoiadas ao lado ou sobre as pernas.",
+    "acoes": "flexão dos quadris, extensão dos joelhos, trabalho postural do tronco e mobilidade dos tornozelos.",
+    "adaptacoes": "sentar sobre manta; dobrar ligeiramente os joelhos; apoiar as mãos em blocos ou cadeira; manter a coluna confortável sem rigidez.",
+    "simbolismo": "alinhamento, estrutura e atenção; Maṇipūra como centro simbólico de estabilidade."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Dandasana",
+   "traducao": "Bastão",
+   "chave": "dandasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "baddha = ligado/contido; koṇa = ângulo.",
+    "familia": "abertura de quadris; assento com plantas dos pés unidas.",
+    "descricao": "sentar com as plantas dos pés juntas e joelhos afastados, mantendo o tronco erguido ou inclinando-se suavemente.",
+    "acoes": "rotação externa e abdução dos quadris; mobilidade dos adutores; flexão dos joelhos e tornozelos.",
+    "adaptacoes": "elevar a pelve; apoiar as coxas com blocos; afastar os pés da pelve; não pressionar os joelhos para baixo.",
+    "simbolismo": "receptividade e abertura; Svādhiṣṭhāna como associação simbólica comum por sua relação contemporânea com a região pélvica."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Baddha Konasana",
+   "traducao": "Ângulo fechado ou Borboleta",
+   "chave": "baddhakonasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "upaviṣṭha = sentado; koṇa = ângulo.",
+    "familia": "abertura de quadris; flexão sentada com pernas afastadas.",
+    "descricao": "sentar com as pernas abertas em amplitude confortável, tronco erguido ou inclinado à frente.",
+    "acoes": "abdução dos quadris, alongamento dos adutores e posteriores das pernas; estabilidade da pelve e tronco.",
+    "adaptacoes": "flexionar os joelhos; sentar sobre manta; apoiar as mãos atrás ou em blocos; reduzir a abertura das pernas. Não buscar amplitude máxima.",
+    "simbolismo": "espaço e receptividade; Svādhiṣṭhāna como foco simbólico possível."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Upavistha Konasana",
+   "traducao": "Ângulo sentado aberto",
+   "chave": "upavisthakonasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "go = vaca; mukha = face/rosto.",
+    "familia": "assento com pernas cruzadas; mobilidade de quadris e ombros.",
+    "descricao": "pernas cruzadas uma sobre a outra, com joelhos aproximados; a versão completa pode incluir braços em posições opostas atrás do tronco. A posição das pernas e dos braços pode ser estudada separadamente.",
+    "acoes": "rotação dos quadris e flexão dos joelhos; mobilidade dos ombros, cotovelos e escápulas.",
+    "adaptacoes": "sentar em bloco; deixar a perna de baixo estendida; usar faixa entre as mãos; praticar apenas os braços ou apenas as pernas.",
+    "simbolismo": "integração de lados e equilíbrio; Anāhata como foco simbólico quando se enfatiza a mobilidade dos ombros e peito."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Gomukhasana",
+   "traducao": "Face da vaca",
+   "chave": "gomukhasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "siṃha = leão.",
+    "familia": "postura sentada/ajoelhada com gesto respiratório e expressão facial.",
+    "descricao": "assento tradicional com mãos apoiadas e uma expressão facial ampla associada ao nome. Em algumas práticas, inclui expiração sonora; a forma varia entre escolas.",
+    "acoes": "estabilidade do assento, mobilidade de mãos e ombros, movimentos da língua, mandíbula e face; coordenação respiratória.",
+    "adaptacoes": "realizar sentado em cadeira; manter a face relaxada; omitir a vocalização se não for confortável.",
+    "simbolismo": "expressão, coragem e liberação da voz; Viśuddha como foco simbólico contemporâneo."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Simhasana",
+   "traducao": "Leão",
+   "chave": "simhasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "bhadra = auspicioso, gracioso ou favorável.",
+    "familia": "assento tradicional; posição de pernas dobradas/abertas.",
+    "descricao": "nome presente em textos tradicionais, mas a forma não é única. Algumas descrições aproximam-se de um assento com plantas dos pés unidas; outras incluem arranjos específicos dos pés e mãos.",
+    "acoes": "flexão e rotação dos quadris, flexão dos joelhos e tornozelos, estabilidade do tronco; depende da variante.",
+    "adaptacoes": "usar a versão confortável de Baddha Konasana; elevar a pelve; apoiar os joelhos; não assumir que toda forma histórica corresponde à Borboleta moderna.",
+    "simbolismo": "auspiciosidade e serenidade; Mūlādhāra como referência contemplativa de estabilidade."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Bhadrasana",
+   "traducao": "Postura auspiciosa",
+   "chave": "bhadrasana"
+  },
+  {
+   "n": 13,
+   "campos": {
+    "significado": "svastika = sinal auspicioso; āsana = postura.",
+    "familia": "assento meditativo de pernas cruzadas.",
+    "descricao": "pernas cruzadas com os pés acomodados entre a coxa e a panturrilha opostas, conforme descrições tradicionais. Não é simplesmente idêntica a toda forma de Sukhasana.",
+    "acoes": "flexão dos quadris e joelhos; mobilidade dos tornozelos; estabilidade pélvica e axial.",
+    "adaptacoes": "cruzamento simples das pernas; assento elevado; apoio sob os joelhos; alternar o lado do cruzamento.",
+    "simbolismo": "auspiciosidade, equilíbrio e meditação; Mūlādhāra como símbolo de base."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Svastikasana",
+   "traducao": "Postura auspiciosa cruzada",
+   "chave": "svastikasana"
+  },
+  {
+   "n": 14,
+   "campos": {
+    "significado": "mukta = livre/libertado; āsana = postura.",
+    "familia": "assento meditativo tradicional.",
+    "descricao": "nome descrito em algumas fontes de Haṭha Yoga para um assento com pernas dobradas, próximo de variantes de Siddhasana. A posição exata difere entre textos e escolas.",
+    "acoes": "flexão dos quadris, joelhos e tornozelos; estabilidade pélvica e tronco.",
+    "adaptacoes": "usar um assento cruzado confortável; elevar a pelve; evitar pressionar os joelhos ou manter os pés em posição que cause dormência.",
+    "simbolismo": "liberdade e recolhimento; Mūlādhāra como base meditativa e Ājñā como foco de atenção, sem correspondência fixa."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Muktasana",
+   "traducao": "Postura da libertação",
+   "chave": "muktasana"
+  },
+  {
+   "n": 15,
+   "campos": {
+    "significado": "paripūrṇa = completo; nāva = barco.",
+    "familia": "equilíbrio sentado; fortalecimento do tronco.",
+    "descricao": "equilibrar-se sobre a região dos ísquios com tronco e pernas elevados em forma de V, conforme a variação. A versão completa é exigente e não é necessária para desenvolver estabilidade.",
+    "acoes": "musculatura abdominal e flexores do quadril; equilíbrio pélvico; trabalho dos músculos das pernas e controle do tronco.",
+    "adaptacoes": "manter joelhos dobrados; segurar atrás das coxas; pés no chão; usar apoio atrás do corpo ou praticar elevações menores. Evitar prender a respiração.",
+    "simbolismo": "esforço equilibrado e centro; Maṇipūra como associação simbólica frequente."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Paripurna Navasana",
+   "traducao": "Barco completo",
+   "chave": "paripurnanavasana"
+  },
+  {
+   "n": 16,
+   "campos": {
+    "significado": "ardha = metade; nāva = barco.",
+    "familia": "equilíbrio sentado; trabalho do tronco.",
+    "descricao": "variação de barco com tronco e pernas em posição mais baixa ou parcialmente flexionada, dependendo do método.",
+    "acoes": "estabilização abdominal, controle da pelve e flexores do quadril; coordenação respiratória.",
+    "adaptacoes": "joelhos dobrados e pés apoiados; mãos atrás das coxas; reduzir a inclinação do tronco; alternar períodos curtos com descanso.",
+    "simbolismo": "consciência do centro e constância; Maṇipūra como foco contemplativo, não como efeito garantido."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Ardha Navasana",
+   "traducao": "Meio-barco",
+   "chave": "ardhanavasana"
+  },
+  {
+   "n": 17,
+   "campos": {
+    "significado": "krouñcha = garça ou ave semelhante; āsana = postura.",
+    "familia": "assento com uma perna elevada; alongamento posterior.",
+    "descricao": "sentar com uma perna dobrada e elevar a outra estendida, segurando-a ou usando uma faixa. A posição da perna dobrada varia por escola.",
+    "acoes": "flexão do quadril elevado, extensão do joelho, alongamento dos músculos posteriores da perna; flexão e rotação do quadril da perna recolhida.",
+    "adaptacoes": "faixa ao redor do pé; joelho elevado levemente flexionado; sentar sobre manta; manter a perna dobrada em posição confortável, sem comprimir o joelho.",
+    "simbolismo": "atenção e leveza; Ājñā como foco simbólico."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Krounchasana",
+   "traducao": "Garça",
+   "chave": "krounchasana"
+  },
+  {
+   "n": 18,
+   "campos": {
+    "significado": "jānu = joelho; śīrṣa = cabeça.",
+    "familia": "flexão sentada assimétrica.",
+    "descricao": "uma perna fica estendida e a outra dobrada; o tronco inclina- se sobre a perna estendida, sem exigir que a cabeça toque o joelho.",
+    "acoes": "flexão do quadril, alongamento posterior da perna estendida, mobilidade do quadril dobrado e alongamento axial.",
+    "adaptacoes": "dobrar o joelho estendido; apoiar mãos em faixa ou blocos; sentar sobre manta; manter tronco elevado se houver desconforto.",
+    "simbolismo": "introspecção e recolhimento; Mūlādhāra como símbolo de base."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Janu Sirsasana",
+   "traducao": "Cabeça ao joelho",
+   "chave": "janusirsasana"
+  },
+  {
+   "n": 19,
+   "campos": {
+    "significado": "paścima = oeste/parte posterior; uttāna = alongamento intenso. Tradicionalmente, o nome refere-se ao alongamento da parte posterior do corpo.",
+    "familia": "flexão anterior sentada; alongamento posterior.",
+    "descricao": "sentar com pernas estendidas e inclinar o tronco à frente a partir dos quadris, usando apoio nas pernas ou faixa.",
+    "acoes": "flexão dos quadris, alongamento posterior das pernas e costas; controle do tronco e mobilidade dos tornozelos.",
+    "adaptacoes": "joelhos flexionados; manta sob a pelve; faixa sem puxar; mãos nas canelas ou em blocos. Evitar forçar a cabeça em direção aos pés.",
+    "simbolismo": "interiorização e paciência; Mūlādhāra e Maṇipūra como temas simbólicos possíveis."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Paschimottanasana",
+   "traducao": "Flexão sentada",
+   "chave": "paschimottanasana"
+  },
+  {
+   "n": 20,
+   "campos": {
+    "significado": "tri = três; mukha = face; eka = um; pāda = pé/perna; paścimottānāsana = flexão posterior sentada. O nome é interpretado como “três faces/partes com uma perna” em algumas traduções.",
+    "familia": "flexão sentada assimétrica; uma perna dobrada para trás.",
+    "descricao": "uma perna fica estendida e a outra dobrada ao lado, com o pé próximo ao quadril; o tronco inclina-se sobre a perna estendida. A forma exige cuidado com o joelho dobrado.",
+    "acoes": "flexão do quadril da perna estendida; flexão profunda do joelho e extensão do quadril da perna recolhida; alongamento posterior.",
+    "adaptacoes": "sentar sobre apoio; usar manta sob o joelho/tornozelo; manter tronco erguido; substituir a perna recolhida por uma posição menos profunda. Não pressionar o joelho contra o chão.",
+    "simbolismo": "recolhimento e equilíbrio entre lados; Mūlādhāra como referência simbólica."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Triang Mukhaikapada Paschimottanasana",
+   "traducao": "Flexão com uma perna recolhida",
+   "chave": "triangmukhaikapadapaschimottanasana"
+  },
+  {
+   "n": 21,
+   "campos": {
+    "significado": "ardha = metade; baddha = ligado/segurado; padma = lótus; paścimottānāsana = flexão da parte posterior.",
+    "familia": "flexão sentada assimétrica; meia-lótus.",
+    "descricao": "uma perna estendida e a outra em posição de meio-lótus; o tronco pode inclinar-se sobre a perna estendida. A pegada atrás das costas é uma variação, não requisito.",
+    "acoes": "rotação externa do quadril dobrado, flexão do joelho, flexão do quadril da perna estendida e alongamento posterior.",
+    "adaptacoes": "substituir meio-lótus por cruzamento simples; apoiar o pé com manta; manter tronco erguido; não prender o pé nem puxar o joelho.",
+    "simbolismo": "contemplação e símbolo do lótus; Sahasrāra em algumas leituras, sem associação universal."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Ardha Baddha Padma Paschimottanasana",
+   "traducao": "Flexão sentada com meio-lótus",
+   "chave": "ardhabaddhapadmapaschimottanasana"
+  },
+  {
+   "n": 22,
+   "campos": {
+    "significado": "Marīci é o nome de um sábio da tradição hindu; o numeral identifica a variante.",
+    "familia": "flexão sentada assimétrica; postura de sábio.",
+    "descricao": "uma perna estendida e a outra dobrada com o pé apoiado no chão; o tronco inclina-se à frente e pode envolver a perna dobrada com os braços, conforme a versão.",
+    "acoes": "flexão do quadril da perna estendida, flexão do joelho da perna dobrada, estabilidade do tronco e mobilidade dos ombros na versão com enlace.",
+    "adaptacoes": "não fazer enlace; usar faixa; afastar o pé dobrado do corpo; manter coluna alongada e joelho confortável.",
+    "simbolismo": "sabedoria, disciplina e recolhimento; Ājñā como foco contemplativo possível."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Marichyasana I",
+   "traducao": "Postura de Marichi I",
+   "chave": "marichyasanai"
+  },
+  {
+   "n": 23,
+   "campos": {
+    "significado": "Marīci = sábio; III = terceira variante da série moderna.",
+    "familia": "torção sentada.",
+    "descricao": "uma perna fica estendida e a outra dobrada com o pé no chão; o tronco gira em direção à perna dobrada. Os braços podem apoiar a torção, mas o enlace não é necessário.",
+    "acoes": "rotação torácica, mobilidade dos quadris, estabilidade pélvica e controle do tronco.",
+    "adaptacoes": "manter a perna estendida ou dobrar ambas; usar a mão no chão como apoio; torcer suavemente a partir do tronco, sem puxar o joelho nem forçar o pescoço.",
+    "simbolismo": "clareza e transformação como metáforas; Maṇipūra como foco simbólico."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Marichyasana III",
+   "traducao": "Postura de Marichi III, com torção",
+   "chave": "marichyasanaiii"
+  },
+  {
+   "n": 24,
+   "campos": {
+    "significado": "parivṛtta = girado; jānu = joelho; śīrṣa = cabeça.",
+    "familia": "flexão lateral sentada com rotação.",
+    "descricao": "uma perna estendida e a outra dobrada; o tronco inclina-se lateralmente sobre a perna estendida, com rotação e braço elevado conforme a variação.",
+    "acoes": "flexão lateral e rotação torácica, alongamento dos flancos e da parte posterior da perna estendida; mobilidade dos quadris e ombros.",
+    "adaptacoes": "mão apoiada na perna ou em bloco; braço superior na cintura; reduzir a rotação; manter o pescoço confortável e não puxar o pé.",
+    "simbolismo": "expansão lateral e foco; Anāhata e Ājñā como referências contemplativas possíveis."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Parivrtta Janu Sirsasana",
+   "traducao": "Cabeça ao joelho com inclinação lateral e rotação",
+   "chave": "parivrttajanusirsasana"
+  },
+  {
+   "n": 25,
+   "campos": {
+    "significado": "kūrma = tartaruga.",
+    "familia": "flexão sentada profunda; mobilidade de quadris e ombros.",
+    "descricao": "postura tradicional em que o tronco se inclina à frente e os braços passam sob as pernas, em uma forma compacta. A versão completa exige grande mobilidade e não é necessária para estudar o conceito.",
+    "acoes": "flexão dos quadris, alongamento posterior das pernas, mobilidade dos ombros e adutores; compressão do tronco depende da variante.",
+    "adaptacoes": "estudar uma flexão sentada simples; manter braços à frente ou ao lado; dobrar joelhos; não empurrar pernas sobre os ombros nem forçar a posição compacta.",
+    "simbolismo": "recolhimento e proteção, inspirados na tartaruga; Mūlādhāra como símbolo de segurança e estabilidade."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Kurmasana",
+   "traducao": "Tartaruga",
+   "chave": "kurmasana"
+  },
+  {
+   "n": 26,
+   "campos": {
+    "significado": "supta = reclinado/deitado; kūrma = tartaruga.",
+    "familia": "flexão sentada muito avançada; variação de Kurmasana.",
+    "descricao": "forma tradicional mais profunda, com o corpo em posição compacta e pernas/ braços entrelaçados. É uma postura avançada e varia conforme a linhagem.",
+    "acoes": "grande mobilidade de quadris e ombros, flexão dos quadris e joelhos, demanda de controle articular e estabilidade.",
+    "adaptacoes": "não tentar a forma completa sem acompanhamento qualificado; estudar flexões acessíveis e mobilidade isolada sem entrelaçar membros. Interromper diante de pressão, dor ou restrição respiratória.",
+    "simbolismo": "interiorização e proteção; Mūlādhāra como metáfora de recolhimento, não como efeito energético comprovado."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Supta Kurmasana",
+   "traducao": "Tartaruga reclinada",
+   "chave": "suptakurmasana"
+  },
+  {
+   "n": 27,
+   "campos": {
+    "significado": "lolā = oscilante, pendente ou balançante.",
+    "familia": "equilíbrio de braços sentado; elevação do corpo.",
+    "descricao": "mãos apoiadas ao lado do corpo e peso transferido para os braços para elevar o corpo e as pernas dobradas. A forma completa é exigente.",
+    "acoes": "força de braços e cintura escapular, estabilização do tronco, flexão dos quadris e controle das pernas.",
+    "adaptacoes": "praticar com blocos sob as mãos; manter os pés no chão e apenas aliviar o peso; usar apoio para os pés; evitar esforço excessivo nos punhos ou prender a respiração.",
+    "simbolismo": "leveza e domínio do esforço; Maṇipūra como símbolo de energia e Ājñā como atenção."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Lolasana",
+   "traducao": "Postura pendente",
+   "chave": "lolasana"
+  },
+  {
+   "n": 28,
+   "campos": {
+    "significado": "agni = fogo; stambha = pilar ou tronco.",
+    "familia": "abertura de quadris; assento com canelas empilhadas.",
+    "descricao": "sentar com as canelas empilhadas, tornozelo sobre o joelho e joelho sobre o tornozelo, de forma aproximada e confortável. Também é conhecida como Fire Log ou Double Pigeon.",
+    "acoes": "rotação externa e flexão dos quadris; alongamento dos glúteos e rotadores externos; flexão dos joelhos e tornozelos.",
+    "adaptacoes": "colocar blocos ou mantas sob os joelhos; manter uma canela à frente sem empilhar; sentar em apoio elevado; não pressionar as pernas para formar ângulo perfeito.",
+    "simbolismo": "fogo, transformação e calor interno como metáforas; Maṇipūra como associação simbólica comum."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Agnistambhasana",
+   "traducao": "Troncos de fogo",
+   "chave": "agnistambhasana"
+  },
+  {
+   "n": 29,
+   "campos": {
+    "significado": "ākarṇa = até a orelha; dhanura = arco; āsana = postura.",
+    "familia": "assento com uma perna elevada; alongamento e equilíbrio.",
+    "descricao": "uma perna é elevada e aproximada do tronco, em uma imagem tradicional de arqueiro puxando a corda do arco em direção à orelha. Há diferentes versões e graus de exigência.",
+    "acoes": "flexão do quadril, mobilidade posterior da perna, rotação externa do quadril e estabilidade sentada; braços e ombros participam da pegada.",
+    "adaptacoes": "usar faixa; manter joelho dobrado; elevar a perna apenas parcialmente; não puxar o pé até a cabeça nem comprimir o joelho.",
+    "simbolismo": "precisão e concentração; Ājñā como foco simbólico."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Akarnadhanurasana",
+   "traducao": "Arco puxado em direção à orelha",
+   "chave": "akarnadhanurasana"
+  },
+  {
+   "n": 30,
+   "campos": {
+    "significado": "yoga = união/prática; daṇḍa = bastão. A tradução é aproximada.",
+    "familia": "assento avançado; mobilidade profunda de quadril e posição de perna elevada.",
+    "descricao": "nome aplicado em algumas linhagens a uma posição sentada em que uma perna é colocada em uma configuração elevada junto ao ombro ou braço. A forma é específica da escola e pode exigir grande mobilidade.",
+    "acoes": "rotação externa e flexão do quadril, flexão do joelho, mobilidade do ombro e controle do tronco; demanda elevada sobre as articulações se feita sem preparação adequada.",
+    "adaptacoes": "não forçar a colocação da perna sobre o ombro; estudar mobilidade de quadril em posições simples; usar apoio e orientação qualificada; substituir por Sukhasana ou Dandasana para prática meditativa.",
+    "simbolismo": "disciplina e estabilidade na prática; Mūlādhāra e Ājñā como referências simbólicas possíveis, sem correspondência fixa."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Yogadandasana",
+   "traducao": "Bastão do yogue",
+   "chave": "yogadandasana"
+  },
+  {
+   "n": 31,
+   "campos": {
+    "significado": "paryaṅka = cama, leito ou divã.",
+    "familia": "postura tradicional ajoelhada/reclinada; extensão anterior do corpo.",
+    "descricao": "o nome aparece em tradições distintas e pode indicar formas de reclinação sobre as pernas ou posições sentadas meditativas específicas. Não corresponde a uma única forma moderna universal.",
+    "acoes": "conforme a variante, pode envolver flexão dos joelhos, extensão dos quadris e coluna, mobilidade dos tornozelos e controle do tronco.",
+    "adaptacoes": "confirmar a forma na fonte ou linhagem usada; apoiar tronco e costas com almofadas; não reclinar sobre os joelhos sem conforto; escolher uma versão sentada estável quando necessário.",
+    "simbolismo": "repouso, estabilidade e contemplação; Mūlādhāra como símbolo de suporte."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Paryankasana",
+   "traducao": "Cama ou divã",
+   "chave": "paryankasana"
+  },
+  {
+   "n": 32,
+   "campos": {
+    "significado": "Brahma = nome da divindade criadora em tradições hindus; mudrā = gesto ou selo; āsana = postura. A combinação não designa uma forma única em todas as escolas.",
+    "familia": "prática sentada; em algumas linhagens, sequência de movimentos da cabeça e pescoço ou gesto contemplativo.",
+    "descricao": "o termo é usado para práticas específicas que podem incluir movimentos controlados da cabeça/neck em posição sentada. A forma deve ser identificada pela fonte ou escola, pois o nome é variável.",
+    "acoes": "conforme a prática, estabilidade do tronco e movimentos suaves da cervical, cabeça e olhar; não presumir uma sequência universal.",
+    "adaptacoes": "sentar com apoio; manter movimentos pequenos e lentos; evitar círculos amplos ou movimentos que provoquem tontura, dor ou compressão; interromper se surgirem sintomas.",
+    "simbolismo": "gesto, atenção e integração; Ājñā como foco contemplativo e Viśuddha como referência simbólica quando a prática enfatiza pescoço/voz, sem atribuição universal."
+   },
+   "secao": "Posturas sentadas",
+   "titulo": "Brahma Mudrasana",
+   "traducao": "Nome usado em práticas posturais específicas",
+   "chave": "brahmamudrasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "bāla = criança; āsana = postura.",
+    "familia": "postura ajoelhada de recolhimento; flexão anterior/restaurativa.",
+    "descricao": "ajoelhar, aproximar o tronco das coxas e repousar a testa em apoio ou no chão, com braços à frente ou ao lado do corpo.",
+    "acoes": "flexão dos quadris e joelhos; alongamento suave das costas e quadris; relaxamento dos ombros, conforme a posição dos braços.",
+    "adaptacoes": "manta entre coxas e panturrilhas; apoio sob a testa e tronco; joelhos afastados; cadeira ou almofadas para uma versão elevada. Não comprimir os joelhos nem insistir se o quadril não repousar confortavelmente.",
+    "simbolismo": "recolhimento, proteção e descanso; Mūlādhāra como símbolo de suporte."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Balasana",
+   "traducao": "Criança",
+   "chave": "balasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "ānanda = alegria, bem-aventurança; bāla = criança.",
+    "familia": "postura supina; mobilidade suave dos quadris.",
+    "descricao": "deitado de costas, trazer os joelhos em direção ao tronco e segurar os pés, tornozelos ou pernas, mantendo a cabeça apoiada.",
+    "acoes": "flexão dos quadris e joelhos; abdução e rotação externa dos quadris; relaxamento da região lombar sem forçar.",
+    "adaptacoes": "segurar atrás das coxas; usar faixa nos pés; manter os pés mais afastados das mãos; movimento de balanço pequeno e opcional.",
+    "simbolismo": "espontaneidade e tranquilidade; Svādhiṣṭhāna como associação simbólica pela mobilidade pélvica."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Ananda Balasana",
+   "traducao": "Bebê feliz",
+   "chave": "anandabalasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "Āñjaneya é um nome associado a Hanumān; āsana = postura.",
+    "familia": "afundo ajoelhado; extensão do quadril posterior.",
+    "descricao": "um pé à frente e o joelho de trás apoiado; a pelve desce suavemente em direção ao afundo, com tronco erguido ou braços elevados.",
+    "acoes": "flexão do quadril da perna da frente; extensão do quadril de trás; mobilidade dos tornozelos e estabilidade pélvica.",
+    "adaptacoes": "manta sob o joelho posterior; mãos em blocos ou cadeira; manter tronco inclinado; reduzir o afundo e evitar arquear excessivamente a lombar.",
+    "simbolismo": "coragem, avanço e estabilidade; Mūlādhāra e Maṇipūra como temas simbólicos."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Anjaneyasana",
+   "traducao": "Afundo baixo",
+   "chave": "anjaneyasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "aśva = cavalo; sañcālana = movimento/ condução. Tradução aproximada: postura de conduzir ou avançar como cavalo.",
+    "familia": "afundo; transição comum em sequências de Saudação ao Sol.",
+    "descricao": "um pé avança entre as mãos, enquanto a outra perna se estende para trás; o joelho posterior pode apoiar-se ou permanecer elevado, conforme a sequência.",
+    "acoes": "mobilidade dos quadris, flexão do joelho dianteiro, extensão do quadril posterior, estabilidade do tronco e apoio das mãos.",
+    "adaptacoes": "apoiar o joelho de trás; colocar mãos em blocos; avançar o pé com ajuda das mãos; usar cadeira para elevar o apoio. Ashwa Sanchalanasana e Anjaneyasana são frequentemente usados para formas próximas, mas a posição do joelho de trás e do tronco pode diferir entre métodos.",
+    "simbolismo": "transição, movimento e determinação; Maṇipūra como metáfora de ação."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Ashwa Sanchalanasana",
+   "traducao": "Afundo da saudação ao sol",
+   "chave": "ashwasanchalanasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "ardha = metade; Hanumān = figura da tradição hindu; āsana = postura.",
+    "familia": "alongamento assimétrico ajoelhado; flexão do quadril e alongamento posterior.",
+    "descricao": "a partir de um afundo baixo, deslocar a pelve para trás e estender parcialmente a perna da frente, com o pé flexionado conforme conforto.",
+    "acoes": "flexão do quadril e alongamento dos músculos posteriores da perna da frente; mobilidade do tornozelo; estabilidade pélvica.",
+    "adaptacoes": "joelho da frente levemente dobrado; mãos em blocos ou cadeira; manter pelve mais alta; amplitude curta. Não puxar o tronco para baixo para alcançar o pé.",
+    "simbolismo": "paciência e preparação; Mūlādhāra como base e Maṇipūra como perseverança, simbolicamente."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Ardha Hanumanasana",
+   "traducao": "Meio-esplite",
+   "chave": "ardhahanumanasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "Hanumān é uma figura heroica da tradição hindu; o nome associa- se ao grande passo de Hanumān.",
+    "familia": "abertura profunda dos quadris; esplite frontal.",
+    "descricao": "pernas se estendem em direções opostas, uma à frente e outra atrás, com a pelve apoiada ou elevada. A forma completa exige amplitude elevada e não é necessária para desenvolver mobilidade.",
+    "acoes": "flexão do quadril anterior e extensão do quadril posterior; alongamento dos posteriores da perna da frente e flexores do quadril da perna de trás; estabilidade pélvica.",
+    "adaptacoes": "blocos sob as mãos e apoio sob a pelve; manter os joelhos dobrados; trabalhar Ardha Hanumanasana e afundo confortável. Não deslizar para a posição por impulso nem forçar joelhos ou virilha.",
+    "simbolismo": "devoção, coragem e amplitude como metáforas; Svādhiṣṭhāna e Maṇipūra podem ser usados como referências simbólicas."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Hanumanasana",
+   "traducao": "Esplite frontal",
+   "chave": "hanumanasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "utthāna = estendido/elevado; pṛṣṭha = costas ou superfície posterior; āsana = postura. Tradução tradicional varia; “Lagarto” é nome moderno figurativo.",
+    "familia": "afundo baixo; abertura dos quadris.",
+    "descricao": "a partir de um afundo, colocar o pé da frente mais para fora e apoiar as mãos no chão, em blocos ou em superfície elevada.",
+    "acoes": "flexão do quadril dianteiro, extensão do quadril posterior, mobilidade dos adutores e estabilidade do tronco.",
+    "adaptacoes": "joelho de trás no chão com manta; mãos em blocos altos; pé da frente menos afastado; manter mãos na cadeira. Não empurrar o joelho para fora nem buscar profundidade máxima.",
+    "simbolismo": "adaptação, estabilidade e contato com a terra; Mūlādhāra como símbolo de base."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Utthan Pristhasana",
+   "traducao": "Lagarto",
+   "chave": "utthanpristhasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "uttāna = alongado/estendido; śiśu = filhote/criança.",
+    "familia": "ajoelhada; extensão dos braços e flexão do tronco, combinação restaurativa.",
+    "descricao": "partir de quatro apoios, caminhar as mãos à frente e deixar o peito aproximar-se do apoio, mantendo quadris sobre ou próximos dos joelhos.",
+    "acoes": "flexão dos ombros, mobilidade torácica, alongamento dos braços e costas; quadris e joelhos sustentam a base.",
+    "adaptacoes": "apoiar testa ou peito em almofada; mãos em cadeira; reduzir a distância das mãos; manter cotovelos dobrados. Evitar pressionar a lombar para baixo.",
+    "simbolismo": "abertura gradual e confiança; Anāhata como foco simbólico pela região do peito."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Uttana Shishosana",
+   "traducao": "Filhote estendido",
+   "chave": "uttanashishosana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "anāhata = “não golpeado” ou som não produzido por impacto; nome de um chakra tradicional.",
+    "familia": "ajoelhada; extensão torácica e abertura dos ombros.",
+    "descricao": "forma semelhante ao Filhote estendido, com ênfase em deixar o peito descer e os quadris permanecerem sobre os joelhos. Em alguns estilos, Anahatasana e Uttana Shishosana são nomes próximos ou intercambiáveis.",
+    "acoes": "flexão dos ombros, extensão torácica, mobilidade escapular e alongamento da região anterior do tronco.",
+    "adaptacoes": "testa em bloco; braços mais próximos; apoiar peito em almofada; reduzir a extensão e manter abdômen ativo o suficiente para não comprimir a lombar.",
+    "simbolismo": "compaixão e abertura; Anāhata é associação simbólica direta pelo nome, dentro da tradição de chakras."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Anahatasana",
+   "traducao": "Coração derretido",
+   "chave": "anahatasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "marjāra = gato.",
+    "familia": "movimento em quatro apoios; flexão da coluna.",
+    "descricao": "em quatro apoios, arredondar suavemente a coluna e permitir que a cabeça acompanhe o movimento sem forçar o pescoço.",
+    "acoes": "flexão segmentar da coluna, movimento das escápulas e pelve, coordenação com respiração.",
+    "adaptacoes": "mãos em cadeira ou punhos apoiados em blocos; amplitude pequena; realizar sentado com mãos nas coxas.",
+    "simbolismo": "flexibilidade, adaptação e atenção; Ājñā como foco de consciência do movimento, simbolicamente."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Marjaryasana",
+   "traducao": "Gato",
+   "chave": "marjaryasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "bitila = vaca (forma do nome em algumas nomenclaturas modernas).",
+    "familia": "movimento em quatro apoios; extensão suave da coluna.",
+    "descricao": "em quatro apoios, inclinar a pelve e abrir suavemente o peito, sem lançar a cabeça para trás.",
+    "acoes": "extensão suave da coluna, movimento da pelve e escápulas, mobilidade torácica e cervical controlada.",
+    "adaptacoes": "amplitude pequena; olhar para o chão; mãos em cadeira; prática sentada com movimento de pelve e peito.",
+    "simbolismo": "receptividade e expansão; Anāhata como tema simbólico."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Bitilasana",
+   "traducao": "Vaca",
+   "chave": "bitilasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "parivṛtta = girado; bāla = criança.",
+    "familia": "ajoelhada; flexão com rotação torácica.",
+    "descricao": "em posição de Criança ou quatro apoios, deslizar um braço por baixo do outro e apoiar o ombro e a cabeça conforme conforto; algumas escolas usam variantes de rotação diferentes.",
+    "acoes": "rotação torácica, mobilidade escapular, flexão dos quadris e joelhos; alongamento suave do ombro.",
+    "adaptacoes": "não apoiar o peso no ombro; usar manta sob cabeça; reduzir a rotação; manter quadris mais elevados ou fazer a torção sentado.",
+    "simbolismo": "recolhimento e perspectiva; Ājñā como símbolo de atenção."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Parivrtta Balasana",
+   "traducao": "Criança com rotação",
+   "chave": "parivrttabalasana"
+  },
+  {
+   "n": 13,
+   "campos": {
+    "significado": "parigha = tranca ou barra de portão.",
+    "familia": "ajoelhada com uma perna estendida; flexão lateral.",
+    "descricao": "ajoelhar sobre uma perna, estender a outra para o lado e inclinar o tronco lateralmente sobre ela, com braço superior elevado ou apoiado.",
+    "acoes": "flexão lateral do tronco, alongamento dos flancos e adutores, mobilidade dos quadris e estabilidade do joelho de apoio.",
+    "adaptacoes": "mão sobre a coxa; braço na cintura; bloco ou cadeira sob a mão; manta sob o joelho. Não pressionar a perna estendida para baixo.",
+    "simbolismo": "abertura lateral e equilíbrio; Anāhata como associação contemplativa possível."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Parighasana",
+   "traducao": "Portão",
+   "chave": "parighasana"
+  },
+  {
+   "n": 14,
+   "campos": {
+    "significado": "maṇḍūka = sapo.",
+    "familia": "ajoelhada; abertura dos quadris e adutores.",
+    "descricao": "joelhos afastados e quadris deslocados para trás ou alinhados, com antebraços ou mãos apoiados. Há versões distintas com diferentes posições de pés e tronco.",
+    "acoes": "abdução dos quadris, alongamento dos adutores, flexão dos joelhos e estabilidade pélvica.",
+    "adaptacoes": "reduzir muito a abertura; manta sob joelhos; apoio sob tronco; manter pés e joelhos em ângulo confortável. Não forçar a virilha nem deslizar para amplitude máxima.",
+    "simbolismo": "transformação e adaptação; Svādhiṣṭhāna como associação simbólica da região pélvica."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Mandukasana",
+   "traducao": "Sapo",
+   "chave": "mandukasana"
+  },
+  {
+   "n": 15,
+   "campos": {
+    "significado": "adho mukha = voltado para baixo; vīra = herói.",
+    "familia": "ajoelhada; flexão anterior/restaurativa.",
+    "descricao": "sentar ou apoiar-se em uma forma confortável de Virasana e inclinar o tronco à frente, braços estendidos ou relaxados.",
+    "acoes": "flexão dos quadris, joelhos e tornozelos; alongamento suave das costas e ombros, dependendo da posição dos braços.",
+    "adaptacoes": "bloco sob a pelve; apoio para tronco e testa; pernas em posição menos profunda; substituir por Balasana se Virasana pressionar os joelhos.",
+    "simbolismo": "quietude e coragem interior; Mūlādhāra como símbolo de suporte."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Adho Mukha Virasana",
+   "traducao": "Herói inclinado para a frente",
+   "chave": "adhomukhavirasana"
+  },
+  {
+   "n": 16,
+   "campos": {
+    "significado": "śaśa = lebre; aṅka = marca/figura ou colo, conforme interpretação. Tradução e forma variam entre tradições.",
+    "familia": "ajoelhada; flexão anterior ou postura de repouso.",
+    "descricao": "nome usado para formas de recolhimento ajoelhado, por vezes próximas de Balasana, e em outras escolas para variações específicas de flexão. Não há uma única forma universal.",
+    "acoes": "conforme a variante, flexão dos quadris e joelhos, alongamento das costas e relaxamento dos ombros.",
+    "adaptacoes": "apoiar testa e tronco; usar manta entre coxas e panturrilhas; escolher Balasana confortável; confirmar a forma da linhagem estudada.",
+    "simbolismo": "serenidade e ciclo lunar como metáforas; Mūlādhāra e Ājñā podem ser referências simbólicas, sem correspondência fixa."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Shashankasana",
+   "traducao": "Lebre ou postura lunar",
+   "chave": "shashankasana"
+  },
+  {
+   "n": 17,
+   "campos": {
+    "significado": "eka = um; pāda = pé/perna; rāja = rei; kapota = pombo.",
+    "familia": "abertura de quadris; preparação de postura de pombo.",
+    "descricao": "uma perna à frente dobrada e a outra estendida para trás; tronco pode permanecer erguido ou inclinar-se à frente. A preparação não inclui necessariamente a captura do pé traseiro.",
+    "acoes": "rotação externa e flexão do quadril dianteiro; extensão do quadril posterior; alongamento dos flexores do quadril e estabilidade pélvica.",
+    "adaptacoes": "apoio sob a pelve; manter a perna dianteira em posição mais aberta e menos dobrada; usar postura de Figura Quatro supina como alternativa; evitar torção do joelho dianteiro.",
+    "simbolismo": "abertura e paciência; Svādhiṣṭhāna e Anāhata como temas simbólicos."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Eka Pada Rajakapotasana preparatória",
+   "traducao": "Preparação do Pombo-rei com uma perna",
+   "chave": "ekapadarajakapotasanapreparatoria"
+  },
+  {
+   "n": 18,
+   "campos": {
+    "significado": "sama = igual; koṇa = ângulo. “Ângulo igual” ou postura de abertura lateral.",
+    "familia": "abertura sentada; esplite lateral.",
+    "descricao": "pernas se afastam lateralmente em uma linha ampla, com tronco erguido e apoio das mãos. A forma completa exige grande amplitude dos adutores.",
+    "acoes": "abdução ampla dos quadris, alongamento dos adutores e estabilidade da pelve; flexão dos quadris se houver inclinação do tronco.",
+    "adaptacoes": "pernas menos afastadas; apoio sob as coxas; mãos em blocos ou cadeira; praticar abertura sentada moderada sem buscar linha completa. Não empurrar os joelhos para baixo.",
+    "simbolismo": "equilíbrio entre lados e expansão; Svādhiṣṭhāna como associação simbólica."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Samakonasana",
+   "traducao": "Esplite lateral",
+   "chave": "samakonasana"
+  },
+  {
+   "n": 19,
+   "campos": {
+    "significado": "pārśva = lado; upaviṣṭha = sentado; koṇa = ângulo.",
+    "familia": "abertura sentada; flexão lateral.",
+    "descricao": "pernas abertas em posição confortável e tronco inclinado para um dos lados, com braço superior estendido ou mão apoiada na perna.",
+    "acoes": "abdução dos quadris, flexão lateral da coluna, alongamento dos flancos e adutores; mobilidade dos ombros.",
+    "adaptacoes": "sentar sobre manta; dobrar joelhos; apoiar antebraço em bloco ou cadeira; manter braço superior na cintura.",
+    "simbolismo": "expansão e equilíbrio lateral; Anāhata como foco simbólico possível."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Parsva Upavistha Konasana",
+   "traducao": "Flexão lateral em abertura sentada",
+   "chave": "parsvaupavisthakonasana"
+  },
+  {
+   "n": 20,
+   "campos": {
+    "significado": "supta = reclinado; kapota = pombo.",
+    "familia": "postura supina; abertura dos quadris.",
+    "descricao": "deitado de costas, cruzar o tornozelo sobre a coxa oposta e aproximar as pernas do tronco, formando uma figura semelhante ao número quatro.",
+    "acoes": "flexão do quadril, rotação externa da perna cruzada e alongamento dos glúteos/rotadores externos; tronco apoiado.",
+    "adaptacoes": "manter o pé de apoio no chão e afastá-lo; usar faixa atrás da coxa; não empurrar o joelho cruzado; manter cabeça e ombros apoiados.",
+    "simbolismo": "repouso e abertura segura; Svādhiṣṭhāna como associação simbólica."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Supta Kapotasana",
+   "traducao": "Pombo reclinado",
+   "chave": "suptakapotasana"
+  },
+  {
+   "n": 21,
+   "campos": {
+    "significado": "ardha = metade; bheka = sapo.",
+    "familia": "postura prona; flexão de um joelho e extensão anterior.",
+    "descricao": "deitado de barriga para baixo, dobrar um joelho e aproximar o pé da região do quadril, com mão ou faixa segurando o pé apenas se confortável. A preparação pode ser feita sem pegada.",
+    "acoes": "flexão do joelho, extensão do quadril, mobilidade do ombro e alongamento da parte anterior da coxa.",
+    "adaptacoes": "faixa no pé; manter a mão no chão; apoiar a testa; evitar elevar o ombro ou pressionar o pé para baixo. Não torcer o joelho.",
+    "simbolismo": "abertura gradual e transformação; Svādhiṣṭhāna como tema simbólico."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Ardha Bhekasana preparatória",
+   "traducao": "Preparação de meio-sapo",
+   "chave": "ardhabhekasanapreparatoria"
+  },
+  {
+   "n": 22,
+   "campos": {
+    "significado": "supta = reclinado; pāda = pé; aṅguṣṭha = dedão.",
+    "familia": "postura supina; alongamento posterior de uma perna.",
+    "descricao": "deitado de costas, elevar uma perna em direção ao teto e segurar o pé/dedão ou usar faixa, mantendo a pelve apoiada.",
+    "acoes": "flexão do quadril, extensão do joelho e alongamento dos músculos posteriores da perna; estabilização pélvica.",
+    "adaptacoes": "faixa ao redor do pé; joelho levemente flexionado; perna de baixo dobrada; elevar a perna menos. Evitar puxar o pé ou levantar a pelve.",
+    "simbolismo": "estabilidade e atenção; Mūlādhāra como símbolo de base."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Supta Padangusthasana I",
+   "traducao": "Dedão reclinado, perna elevada à frente",
+   "chave": "suptapadangusthasanai"
+  },
+  {
+   "n": 23,
+   "campos": {
+    "significado": "supta = reclinado; pāda = pé; aṅguṣṭha = dedão.",
+    "familia": "postura supina; abdução de quadril com apoio.",
+    "descricao": "partir da perna elevada e deslocá-la lateralmente, mantendo a pelve e o ombro oposto confortavelmente apoiados.",
+    "acoes": "abdução do quadril, alongamento dos adutores da perna oposta à direção de abertura conforme posição, estabilidade da pelve e tronco.",
+    "adaptacoes": "faixa no pé; apoiar a perna em bloco/cadeira; manter a perna menos aberta; dobrar o joelho se necessário. Não permitir que a pelve seja puxada abruptamente para o lado.",
+    "simbolismo": "espaço e equilíbrio; Svādhiṣṭhāna como associação simbólica."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Supta Padangusthasana II",
+   "traducao": "Dedão reclinado, perna aberta lateralmente",
+   "chave": "suptapadangusthasanaii"
+  },
+  {
+   "n": 24,
+   "campos": {
+    "significado": "sūci = agulha; randhra = abertura/orifício.",
+    "familia": "postura supina; abertura de quadris.",
+    "descricao": "deitado de costas, cruzar uma perna sobre a coxa oposta e passar os braços pelo espaço entre as pernas, aproximando-as suavemente.",
+    "acoes": "flexão e rotação externa do quadril cruzado; alongamento dos glúteos e rotadores externos; estabilidade da coluna apoiada.",
+    "adaptacoes": "segurar atrás da coxa de apoio; manter o pé de apoio no chão; usar faixa; afastar o joelho cruzado do tronco se houver pressão.",
+    "simbolismo": "abertura cuidadosa e foco; Svādhiṣṭhāna como referência simbólica."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Sucirandhrasana",
+   "traducao": "Olho da agulha",
+   "chave": "sucirandhrasana"
+  },
+  {
+   "n": 25,
+   "campos": {
+    "significado": "śaśaṅka = lebre/lua em algumas interpretações; bhujaṅga = serpente.",
+    "familia": "sequência dinâmica ajoelhada; alternância entre flexão e extensão.",
+    "descricao": "nome usado em algumas escolas para um movimento fluido entre uma posição de recolhimento ajoelhado (semelhante a Shashankasana/Balasana) e uma extensão anterior do tronco (semelhante a Bhujangasana ou uma cobra baixa). A sequência, amplitude e respiração dependem da linhagem.",
+    "acoes": "mobilidade coordenada da coluna, movimento dos ombros e escápulas, extensão dos quadris e controle do tronco; joelhos e mãos sustentam a transição.",
+    "adaptacoes": "amplitude pequena; manter cotovelos flexionados na extensão; usar manta sob joelhos; mover-se lentamente e sem prender a respiração. Não comprimir a lombar ao avançar.",
+    "simbolismo": "alternância entre recolhimento e expansão; Mūlādhāra e Anāhata como temas simbólicos, sem correspondência fixa."
+   },
+   "secao": "Posturas ajoelhadas, flexões e abertura",
+   "titulo": "Shashank-Bhujangasana",
+   "traducao": "Movimento dinâmico entre recolhimento e extensão",
+   "chave": "shashankbhujangasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "adho mukha = rosto voltado para baixo; śvāna = cão.",
+    "familia": "apoio invertido em mãos e pés; extensão axial e flexão dos quadris.",
+    "descricao": "a partir de quatro apoios ou de uma transição, elevar os quadris e formar uma figura semelhante a um “V” invertido. As mãos ficam abertas no solo, os braços alongados e a coluna procura manter-se comprida. Os calcanhares não precisam tocar o chão.",
+    "acoes": "apoio das mãos, estabilidade escapular, força dos ombros e braços, flexão dos quadris, extensão dos joelhos conforme a versão e alongamento variável de panturrilhas e parte posterior das pernas.",
+    "adaptacoes": "dobrar os joelhos e aproximar o abdômen das coxas; usar blocos sob as mãos; praticar com as mãos apoiadas em uma parede ou cadeira firme. Priorizar o comprimento da coluna em vez de tentar baixar os calcanhares.",
+    "simbolismo": "sustentação, enraizamento e reorganização da energia; Mūlādhāra como referência simbólica de base e Maṇipūra como tema de força, sem correspondência universal."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Adho Mukha Svanasana",
+   "traducao": "Cachorro olhando para baixo",
+   "chave": "adhomukhasvanasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "ūrdhva mukha = rosto voltado para cima; śvāna = cão.",
+    "familia": "extensão da coluna; apoio anterior em mãos e pés.",
+    "descricao": "de bruços, apoiar as mãos ao lado do tronco e elevar peito e pelve do chão, mantendo as pernas ativas e o peso distribuído entre mãos e dorso dos pés. A forma clássica mantém as coxas fora do solo; versões preparatórias podem apoiar parte do corpo.",
+    "acoes": "extensão da coluna, extensão dos ombros, atividade de braços e pernas, mobilidade torácica e estabilização do tronco.",
+    "adaptacoes": "praticar Bhujangasana (Cobra) com a pelve no chão; manter cotovelos dobrados e elevar pouco o peito; colocar uma manta sob a pelve se houver desconforto no contato com o solo. Não empurrar a lombar para uma extensão excessiva.",
+    "simbolismo": "expansão, vitalidade e abertura do peito; Anāhata como associação contemplativa, não como efeito energético comprovado."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Urdhva Mukha Svanasana",
+   "traducao": "Cachorro olhando para cima",
+   "chave": "urdhvamukhasvanasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "phalaka = tábua ou prancha.",
+    "familia": "apoio frontal; estabilidade do tronco e dos ombros.",
+    "descricao": "mãos sob ou ligeiramente à frente dos ombros, braços estendidos e corpo organizado em uma linha longa da cabeça aos calcanhares. O tronco permanece ativo sem afundar a região lombar nem elevar excessivamente a pelve.",
+    "acoes": "estabilização abdominal e pélvica, cintura escapular, braços, glúteos e musculatura das pernas; distribuição de carga entre mãos e pés.",
+    "adaptacoes": "apoiar os joelhos; elevar as mãos em uma parede, mesa estável ou banco firme; reduzir o tempo de permanência e fazer pausas. A versão com joelhos apoiados continua sendo uma prancha válida.",
+    "simbolismo": "firmeza, concentração e organização; Maṇipūra como símbolo de centro e determinação."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Phalakasana",
+   "traducao": "Prancha",
+   "chave": "phalakasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "chatur = quatro; aṅga = membros/partes; daṇḍa = bastão.",
+    "familia": "apoio frontal baixo; força e controle dos braços.",
+    "descricao": "a partir da prancha, flexionar os cotovelos para trás junto ao tronco e baixar o corpo como uma unidade, sem deixar os ombros despencarem. Na forma clássica, o corpo permanece suspenso pouco acima do chão.",
+    "acoes": "força de braços e ombros, controle escapular, estabilização do tronco e alinhamento de punhos, cotovelos e ombros.",
+    "adaptacoes": "apoiar os joelhos antes de flexionar os cotovelos; praticar descidas pequenas; usar uma parede ou superfície elevada para reduzir a carga. Não é necessário descer até o chão nem sustentar a forma completa para aprender o padrão.",
+    "simbolismo": "disciplina, precisão e força consciente; Maṇipūra como tema simbólico."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Chaturanga Dandasana",
+   "traducao": "Bastão com quatro apoios, braços flexionados",
+   "chave": "chaturangadandasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "nome associado ao sábio Vasiṣṭha.",
+    "familia": "equilíbrio lateral; apoio em uma mão e nos pés.",
+    "descricao": "partindo da prancha, transferir o peso para uma mão e para a borda externa de um pé, empilhando ou escalonando os pés. Elevar a pelve e abrir o braço superior, mantendo o tronco voltado lateralmente.",
+    "acoes": "estabilidade do ombro de apoio, força dos oblíquos e músculos laterais do tronco, controle da pelve e equilíbrio.",
+    "adaptacoes": "apoiar o joelho inferior; colocar o pé superior à frente para criar uma base mais larga; praticar sobre o antebraço; usar a parede como apoio. Se o punho incomodar, escolher uma variação com antebraço e interromper se houver dor.",
+    "simbolismo": "equilíbrio entre lados, integridade e estabilidade; Maṇipūra como foco simbólico."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Vasisthasana",
+   "traducao": "Prancha lateral",
+   "chave": "vasisthasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "ardha = metade; Vasiṣṭha = nome próprio tradicional.",
+    "familia": "equilíbrio lateral modificado; apoio em mão ou antebraço e joelho.",
+    "descricao": "versão reduzida da prancha lateral, geralmente com o joelho inferior apoiado e a pelve elevada. O braço superior pode permanecer na cintura ou estender-se para cima.",
+    "acoes": "estabilidade lateral do tronco, ombro de apoio, controle da pelve e equilíbrio com base reduzida.",
+    "adaptacoes": "manter o antebraço no chão; apoiar o joelho e a canela; colocar a mão superior na cintura; reduzir a altura da pelve e usar uma parede para orientação.",
+    "simbolismo": "estabilidade progressiva e equilíbrio; Maṇipūra como referência simbólica, sem associação fixa."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Ardha Vasisthasana",
+   "traducao": "Meia prancha lateral",
+   "chave": "ardhavasisthasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "ardha = metade; piñcha = pena/cauda; mayūra = pavão. O nome é tradicionalmente associado à preparação sobre antebraços para o equilíbrio do pavão.",
+    "familia": "apoio invertido em antebraços; preparação de força dos ombros.",
+    "descricao": "com antebraços apoiados e cotovelos aproximadamente na largura dos ombros, elevar os quadris como no Cachorro olhando para baixo. A cabeça permanece sem receber o peso do corpo; os antebraços pressionam o chão.",
+    "acoes": "estabilidade escapular e dos ombros, força dos braços, flexão dos quadris e alongamento variável da parte posterior das pernas.",
+    "adaptacoes": "dobrar os joelhos; manter os pés mais afastados; apoiar os antebraços em uma parede; praticar com os quadris menos elevados. Não avançar para inversões sobre a cabeça sem orientação apropriada.",
+    "simbolismo": "preparação, foco e estabilidade; Ājñā como símbolo de atenção, sem alegação de efeito fisiológico."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Ardha Pincha Mayurasana",
+   "traducao": "Golfinho",
+   "chave": "ardhapinchamayurasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "pūrva = leste/frente do corpo; uttāna = extensão intensa. O nome costuma ser traduzido como alongamento da parte anterior do corpo.",
+    "familia": "extensão posterior; apoio invertido em mãos e pés.",
+    "descricao": "sentado com pernas estendidas, colocar as mãos atrás do corpo e elevar a pelve, formando uma linha longa. A posição dos dedos e o grau de extensão dos ombros variam entre escolas.",
+    "acoes": "extensão dos ombros e quadris, atividade de glúteos e pernas, força dos braços e abertura da parte anterior do tronco.",
+    "adaptacoes": "manter os joelhos dobrados e os pés apoiados, elevando a pelve em uma mesa invertida; usar blocos sob as mãos; elevar pouco e manter o pescoço neutro. Evitar deixar a cabeça cair para trás.",
+    "simbolismo": "abertura, sustentação e confiança; Anāhata como tema simbólico."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Purvottanasana",
+   "traducao": "Prancha invertida",
+   "chave": "purvottanasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "tolā = balança.",
+    "familia": "equilíbrio de braços; elevação do corpo em posição sentada compacta.",
+    "descricao": "tradicionalmente realizada a partir de Padmasana (Lótus), com as mãos apoiadas no chão ao lado dos quadris e o corpo elevado. Algumas escolas ensinam versões com pernas cruzadas de maneira mais simples, sem Lótus.",
+    "acoes": "força dos braços e ombros, estabilização do tronco, compressão abdominal e controle do equilíbrio.",
+    "adaptacoes": "sentar em uma posição confortável com pernas cruzadas, usar blocos firmes sob as mãos e praticar apenas a pressão das mãos no apoio, sem levantar o corpo. Não forçar Padmasana para alcançar a forma.",
+    "simbolismo": "leveza, equilíbrio e concentração; Maṇipūra como associação simbólica de força central."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Tolasana",
+   "traducao": "Balança",
+   "chave": "tolasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "kumbhaka = retenção ou pausa da respiração; kumbha = vaso. O termo é usado de modo variável em nomenclaturas modernas de ásanas.",
+    "familia": "apoio frontal; postura de estabilidade.",
+    "descricao": "em algumas escolas, Kumbhakasana é outro nome para Phalakasana, a prancha alta. Em outras, o termo pode estar ligado a uma forma específica ou a uma instrução de respiração. Nesta pesquisa, é registrada como prancha alta, sem recomendar retenção respiratória.",
+    "acoes": "estabilidade do tronco, cintura escapular, braços, glúteos e pernas, com carga distribuída entre mãos e pés.",
+    "adaptacoes": "prancha com joelhos apoiados ou mãos elevadas; respirar de forma contínua e natural; reduzir a duração conforme o conforto. A nomenclatura deve ser conferida com a escola ou manual de referência.",
+    "simbolismo": "estabilidade e presença; Maṇipūra como tema simbólico. O significado do nome não deve ser interpretado como instrução para prender a respiração."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Kumbhakasana",
+   "traducao": "Prancha em algumas nomenclaturas",
+   "chave": "kumbhakasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "vyāghra = tigre.",
+    "familia": "movimento em quatro apoios; extensão de quadril e coordenação dinâmica.",
+    "descricao": "em quatro apoios, elevar uma perna dobrada para trás e para cima, aproximando o calcanhar da região do glúteo, ou alternar essa elevação com recolhimento do joelho em direção ao tronco. A forma, o movimento da coluna e a posição dos braços variam conforme a tradição.",
+    "acoes": "extensão do quadril, flexão do joelho, estabilidade abdominal e pélvica, mobilidade da coluna e coordenação entre membros.",
+    "adaptacoes": "manter a amplitude pequena; elevar a perna sem arquear a lombar; colocar manta sob os joelhos; fazer apenas o movimento da perna mantendo a coluna neutra. Evitar puxar o pé com força.",
+    "simbolismo": "vitalidade, agilidade e atenção; Maṇipūra como associação simbólica de energia e ação."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Vyaghrasana",
+   "traducao": "Tigre",
+   "chave": "vyaghrasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "daṇḍāyamana = alongado como bastão; bharmana/bharmanasana é usado em nomenclaturas modernas para a posição de mesa. O nome composto descreve o corpo alongado em equilíbrio.",
+    "familia": "equilíbrio em quatro apoios; extensão contralateral de braço e perna.",
+    "descricao": "a partir de Bharmanasana (mesa), estender um braço à frente e a perna oposta para trás, mantendo o tronco estável e a pelve orientada para o chão. A extensão pode ser feita primeiro apenas com braço ou perna, antes de combinar os dois.",
+    "acoes": "coordenação contralateral, estabilidade do tronco e da pelve, força de ombro e glúteo, equilíbrio e controle da coluna.",
+    "adaptacoes": "deslizar a ponta do pé pelo chão sem elevá-lo; estender apenas um membro de cada vez; apoiar a mão em uma parede ou manter os dedos da mão no solo; colocar manta sob os joelhos.",
+    "simbolismo": "integração, coordenação e equilíbrio; Mūlādhāra como símbolo de base e Maṇipūra como símbolo de ação, sem correspondência universal."
+   },
+   "secao": "Apoios, extensões e estabilidade no solo",
+   "titulo": "Dandayamana Bharmanasana",
+   "traducao": "Equilíbrio de quatro apoios com membros opostos estendidos",
+   "chave": "dandayamanabharmanasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "bhujaṅga = serpente/cobra.",
+    "familia": "extensão da coluna em decúbito ventral.",
+    "descricao": "de bruços, elevar o peito à frente e para cima, mantendo a pelve e as pernas apoiadas. A altura varia; a forma pode ser feita com pouca ou nenhuma pressão das mãos.",
+    "acoes": "ativação dos extensores da coluna, especialmente região torácica; mobilidade dos ombros; atividade das pernas e estabilização abdominal.",
+    "adaptacoes": "elevar pouco o peito; manter cotovelos dobrados; mãos mais à frente ou ao lado do tronco; apoiar a testa entre repetições. Evitar empurrar a lombar para uma curva intensa.",
+    "simbolismo": "despertar, vitalidade e abertura; Anāhata como tema simbólico pela expansão do peito."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Bhujangasana",
+   "traducao": "Cobra",
+   "chave": "bhujangasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "sālaṁba = com apoio; bhujaṅga = cobra. “Cobra apoiada”.",
+    "familia": "extensão suave em decúbito ventral; apoio nos antebraços.",
+    "descricao": "de bruços, apoiar antebraços no chão e elevar o peito em uma extensão moderada, com cotovelos sob ou ligeiramente à frente dos ombros. A pelve permanece apoiada.",
+    "acoes": "extensão torácica, ativação dos extensores da coluna, estabilidade escapular e alongamento suave da parte anterior do tronco.",
+    "adaptacoes": "afastar os cotovelos um pouco à frente; reduzir a altura; colocar uma manta sob a pelve; descansar a testa e sair da extensão se houver pressão lombar.",
+    "simbolismo": "serenidade e abertura gradual; Anāhata como associação contemplativa."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Salamba Bhujangasana",
+   "traducao": "Esfinge",
+   "chave": "salambabhujangasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "ardha = metade; bhujaṅga = cobra.",
+    "familia": "extensão baixa da coluna em decúbito ventral.",
+    "descricao": "preparação de Cobra em que o peito se eleva apenas parcialmente, geralmente com cotovelos dobrados e próximos ao tronco. O nome pode ser usado de modo variável para formas de Cobra baixa.",
+    "acoes": "ativação leve dos extensores da coluna, mobilidade torácica, estabilidade das escápulas e controle da pelve.",
+    "adaptacoes": "elevar poucos centímetros; manter a testa próxima ao chão entre movimentos; usar apoio sob o peito se necessário; não buscar altura pela força dos braços.",
+    "simbolismo": "crescimento gradual e atenção; Anāhata como tema simbólico."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Ardha Bhujangasana",
+   "traducao": "Meia-cobra ou Cobra baixa",
+   "chave": "ardhabhujangasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "śalabha = gafanhoto.",
+    "familia": "extensão posterior em decúbito ventral.",
+    "descricao": "de bruços, ativar as costas e elevar uma ou mais partes do corpo, como peito, braços ou pernas, conforme a variante. A forma básica pode manter as mãos no chão e elevar apenas o peito ou uma perna.",
+    "acoes": "extensores da coluna, glúteos, músculos posteriores das pernas, estabilização pélvica e atividade da parte posterior dos ombros.",
+    "adaptacoes": "elevar apenas um membro por vez; manter mãos no chão; colocar manta sob a pelve; usar amplitude pequena e manter o pescoço longo.",
+    "simbolismo": "esforço consciente, vigor e sustentação; Maṇipūra como referência simbólica de força central."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Salabhasana",
+   "traducao": "Gafanhoto",
+   "chave": "salabhasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "ardha = metade; śalabha = gafanhoto.",
+    "familia": "extensão unilateral em decúbito ventral.",
+    "descricao": "de bruços, elevar uma perna de cada vez, mantendo a pelve estável e evitando girar o tronco. Algumas escolas usam o nome para uma preparação com elevação parcial do peito ou dos membros.",
+    "acoes": "extensores do quadril, glúteos, musculatura posterior da perna, estabilização da pelve e controle lombar.",
+    "adaptacoes": "deslizar a perna pelo chão antes de elevá-la; elevar pouco; manter a testa apoiada; alternar lados sem prender a respiração.",
+    "simbolismo": "equilíbrio entre esforço e controle; Maṇipūra como tema simbólico."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Ardha Salabhasana",
+   "traducao": "Meio-gafanhoto",
+   "chave": "ardhasalabhasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "dhanus = arco.",
+    "familia": "extensão da coluna e dos quadris em decúbito ventral.",
+    "descricao": "de bruços, dobrar os joelhos e segurar os tornozelos ou usar uma faixa. A postura combina extensão do tronco e dos quadris com flexão dos joelhos; a amplitude deve permanecer confortável.",
+    "acoes": "extensores da coluna, glúteos e músculos posteriores das pernas; alongamento da parte anterior do tronco, ombros e coxas.",
+    "adaptacoes": "praticar primeiro Salabhasana ou Ardha Bhekasana; usar faixa nos tornozelos; segurar um pé por vez; manter a testa no chão e trabalhar apenas a posição das pernas.",
+    "simbolismo": "energia, direção e expansão; Maṇipūra e Anāhata como referências simbólicas possíveis."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Dhanurasana",
+   "traducao": "Arco",
+   "chave": "dhanurasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "pārśva = lado; dhanus = arco.",
+    "familia": "extensão em decúbito ventral com deslocamento lateral.",
+    "descricao": "variante de Dhanurasana em que o corpo rola ou se orienta lateralmente, conforme a escola. O nome e a execução não são uniformes; esta ficha registra a família de arco lateral, sem prescrever uma rolagem ampla.",
+    "acoes": "extensão da coluna, mobilidade dos ombros e quadris, controle lateral do tronco e estabilidade durante a mudança de orientação.",
+    "adaptacoes": "estudar primeiro a extensão básica sem rolar; manter uma perna apoiada; usar faixa; realizar apenas uma inclinação lateral pequena e controlada, sem tracionar o joelho ou o ombro.",
+    "simbolismo": "flexibilidade e adaptação; Anāhata como tema contemplativo, sem vínculo fixo."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parsva Dhanurasana",
+   "traducao": "Arco lateral",
+   "chave": "parsvadhanurasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "uṣṭra = camelo.",
+    "familia": "extensão ajoelhada; abertura anterior do corpo.",
+    "descricao": "ajoelhado, elevar o peito e realizar extensão da coluna com quadris organizados sobre ou ligeiramente à frente dos joelhos. As mãos podem permanecer na cintura ou alcançar apoios atrás, conforme a variante.",
+    "acoes": "extensores da coluna, mobilidade torácica, extensão dos quadris, alongamento dos flexores do quadril e abertura anterior dos ombros.",
+    "adaptacoes": "mãos na cintura; dedos dos pés apoiados para elevar os calcanhares; blocos ao lado dos pés; manter o queixo neutro e não deixar o peso cair no pescoço.",
+    "simbolismo": "coragem, receptividade e abertura; Anāhata como associação simbólica."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Ustrasana",
+   "traducao": "Camelo",
+   "chave": "ustrasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "setu = ponte; bandha = ligação/fechamento; sarvāṅga = corpo inteiro.",
+    "familia": "extensão supina; elevação da pelve.",
+    "descricao": "deitado de costas, joelhos dobrados e pés apoiados, elevar a pelve de forma confortável. A postura pode ser dinâmica, sustentada ou apoiada por um bloco sob o sacro.",
+    "acoes": "glúteos e extensores dos quadris, parte posterior das pernas, extensores da coluna e abertura anterior do tronco e dos ombros.",
+    "adaptacoes": "elevar pouco; manter braços ao lado do corpo; usar bloco baixo sob a pelve para versão restaurativa; manter joelhos alinhados e não virar a cabeça enquanto estiver sustentado.",
+    "simbolismo": "integração e conexão; Anāhata como tema simbólico pela abertura do peito."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Setu Bandha Sarvangasana",
+   "traducao": "Ponte",
+   "chave": "setubandhasarvangasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "ūrdhva = para cima; dhanus = arco.",
+    "familia": "extensão profunda da coluna; apoio em mãos e pés.",
+    "descricao": "extensão ampla em que o tronco e a pelve se elevam, formando um arco. É uma postura avançada que exige preparação de ombros, coluna, quadris e força de apoio; a descrição não implica que a forma completa seja necessária ou adequada a todos.",
+    "acoes": "extensores da coluna e quadris, força de braços e pernas, mobilidade dos ombros, extensão torácica e controle do tronco.",
+    "adaptacoes": "trabalhar Setu Bandha; praticar extensão torácica apoiada em bolster; usar parede ou supervisão qualificada; evitar tentativas de entrar ou sair sem preparação. Não forçar punhos, ombros, pescoço ou lombar.",
+    "simbolismo": "expansão, vitalidade e abertura; Anāhata e Maṇipūra como temas simbólicos, não como efeitos garantidos."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Urdhva Dhanurasana",
+   "traducao": "Arco elevado ou Roda",
+   "chave": "urdhvadhanurasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "matsya = peixe.",
+    "familia": "extensão supina; abertura do peito.",
+    "descricao": "deitado de costas, elevar o peito com apoio dos antebraços ou mãos e permitir uma extensão confortável da parte superior da coluna. A cabeça pode tocar ou não o chão; não deve receber peso excessivo.",
+    "acoes": "extensores torácicos, retração das escápulas, abertura anterior do peito e mobilidade dos ombros.",
+    "adaptacoes": "apoiar a cabeça e a parte superior das costas em manta ou bolster; manter o pescoço neutro; usar uma versão apoiada sem arquear profundamente.",
+    "simbolismo": "abertura, respiração e receptividade; Anāhata como associação simbólica."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Matsyasana",
+   "traducao": "Peixe",
+   "chave": "matsyasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "dvi = dois; pāda = pé; viparīta = invertido; daṇḍa = bastão.",
+    "familia": "extensão profunda e inversão; apoio nos pés e nos braços/antebraços, conforme a variante.",
+    "descricao": "postura avançada de extensão em que o tronco forma um arco invertido e os pés sustentam a base. Há variações com apoio da cabeça, antebraços ou braços; por isso, o nome pode descrever formas diferentes entre escolas.",
+    "acoes": "extensão torácica e dos quadris, mobilidade dos ombros, força dos braços e pernas e controle do tronco.",
+    "adaptacoes": "substituir por Ponte apoiada ou extensão torácica com bolster; estudar a mobilidade de ombros separadamente; praticar apenas sob orientação presencial qualificada. Não colocar carga ou pressão no pescoço.",
+    "simbolismo": "perspectiva, expansão e sustentação; Anāhata como tema simbólico."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Dwi Pada Viparita Dandasana",
+   "traducao": "Bastão invertido com dois apoios dos pés",
+   "chave": "dwipadaviparitadandasana"
+  },
+  {
+   "n": 13,
+   "campos": {
+    "significado": "camatkāra = maravilha, surpresa ou encantamento; tradução moderna comum: “Wild Thing”.",
+    "familia": "extensão lateral; equilíbrio com apoio de uma mão e dos pés.",
+    "descricao": "a partir de uma prancha lateral ou variação, abrir o peito e elevar a pelve, com um braço livre. O posicionamento exato dos pés e a amplitude da extensão variam.",
+    "acoes": "estabilidade do ombro de apoio, força lateral do tronco, extensão torácica, mobilidade dos quadris e equilíbrio.",
+    "adaptacoes": "praticar Vasisthasana com joelho apoiado; manter a mão livre na cintura; usar parede; evitar deixar o ombro de apoio colapsar ou forçar a extensão do pescoço.",
+    "simbolismo": "liberdade, expressão e abertura; Anāhata como associação simbólica contemporânea."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Camatkarasana",
+   "traducao": "Coisa selvagem ou coração aberto",
+   "chave": "camatkarasana"
+  },
+  {
+   "n": 14,
+   "campos": {
+    "significado": "bheka = sapo.",
+    "familia": "extensão prona; flexão dos joelhos e abertura anterior das coxas.",
+    "descricao": "de bruços, dobrar os joelhos e aproximar os pés da região dos quadris, com uma forma de apoio das mãos nos pés que varia entre métodos. A versão completa exige mobilidade de ombros e joelhos.",
+    "acoes": "flexão dos joelhos, extensão dos quadris, alongamento dos quadríceps, mobilidade dos ombros e extensão da coluna.",
+    "adaptacoes": "estudar Ardha Bhekasana; usar faixa; manter um pé por vez; apoiar a testa; não pressionar o pé para baixo nem torcer o joelho.",
+    "simbolismo": "transformação e adaptação; Svādhiṣṭhāna como referência simbólica."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Bhekasana",
+   "traducao": "Sapo",
+   "chave": "bhekasana"
+  },
+  {
+   "n": 15,
+   "campos": {
+    "significado": "ardha = metade; bheka = sapo.",
+    "familia": "extensão prona unilateral; flexão de um joelho.",
+    "descricao": "de bruços, dobrar um joelho e aproximar o pé da coxa, com ou sem segurar o pé. O peito pode permanecer baixo ou elevar-se suavemente.",
+    "acoes": "flexão do joelho, extensão do quadril, alongamento anterior da coxa, mobilidade do ombro e controle da pelve.",
+    "adaptacoes": "usar faixa no pé; manter a mão no chão; não elevar o cotovelo se o ombro não permitir; reduzir a flexão do joelho e manter a pelve apoiada.",
+    "simbolismo": "abertura gradual e paciência; Svādhiṣṭhāna como tema simbólico."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Ardha Bhekasana",
+   "traducao": "Meio-sapo",
+   "chave": "ardhabhekasana"
+  },
+  {
+   "n": 16,
+   "campos": {
+    "significado": "laghu = pequeno/leve; vajra = raio ou diamante.",
+    "familia": "extensão ajoelhada profunda; variação de Vajrasana.",
+    "descricao": "postura avançada de extensão ajoelhada, na qual o tronco se inclina para trás a partir de uma base ajoelhada. A forma pode incluir apoio das mãos ou da cabeça, conforme a escola; não é uma postura para explorar sem supervisão.",
+    "acoes": "extensão da coluna e dos quadris, flexibilidade anterior das coxas, mobilidade dos ombros e controle do tronco.",
+    "adaptacoes": "permanecer em Ustrasana preparatória com mãos na cintura; usar parede ou apoios firmes; reduzir a inclinação; não levar peso ao pescoço nem comprimir os joelhos.",
+    "simbolismo": "firmeza, coragem e disciplina; Mūlādhāra e Anāhata como leituras simbólicas possíveis."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Laghu Vajrasana",
+   "traducao": "Pequeno raio",
+   "chave": "laghuvajrasana"
+  },
+  {
+   "n": 17,
+   "campos": {
+    "significado": "kapota = pombo.",
+    "familia": "extensão profunda ajoelhada; abertura anterior do corpo.",
+    "descricao": "nome usado para uma família de extensões profundas, frequentemente com base ajoelhada e arco amplo do tronco. A forma completa varia entre tradições e exige grande mobilidade e força coordenada.",
+    "acoes": "extensão torácica e dos quadris, mobilidade dos ombros, alongamento dos flexores do quadril e força dos extensores da coluna.",
+    "adaptacoes": "trabalhar Ustrasana e extensões apoiadas; usar bolster ou parede; manter a forma preparatória sem buscar alcançar os pés. Não forçar a lombar, os ombros ou o pescoço.",
+    "simbolismo": "abertura, entrega e expansão; Anāhata como associação simbólica."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Kapotasana",
+   "traducao": "Pombo",
+   "chave": "kapotasana"
+  },
+  {
+   "n": 18,
+   "campos": {
+    "significado": "eka = um; pāda = pé/perna; rāja = rei; kapota = pombo.",
+    "familia": "extensão profunda com uma perna; abertura de quadril e peito.",
+    "descricao": "nome de uma família de posturas em que uma perna se posiciona à frente e a outra atrás, com extensão do tronco e, em formas avançadas, aproximação do pé traseiro. A preparação de Pombo com tronco erguido não é a mesma que a forma completa.",
+    "acoes": "rotação externa do quadril dianteiro, extensão do quadril posterior, alongamento dos flexores da coxa, extensão torácica e mobilidade dos ombros.",
+    "adaptacoes": "apoio sob a pelve; manter o tronco erguido sem pegar o pé; usar faixa apenas em preparação orientada; alternativa supina Figura Quatro para o foco no quadril. Não torcer o joelho dianteiro.",
+    "simbolismo": "paciência, abertura e integração; Svādhiṣṭhāna e Anāhata como temas simbólicos."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Eka Pada Rajakapotasana",
+   "traducao": "Pombo-rei com uma perna",
+   "chave": "ekapadarajakapotasana"
+  },
+  {
+   "n": 19,
+   "campos": {
+    "significado": "dvi = dois; pāda = pé/perna; rāja = rei; kapota = pombo.",
+    "familia": "extensão profunda; abertura dos ombros e quadris.",
+    "descricao": "nome usado para formas avançadas de Pombo-rei em que ambos os pés participam da posição de arco, frequentemente com grande extensão da coluna. As variantes não têm uma única execução universal.",
+    "acoes": "extensão da coluna, mobilidade dos ombros, flexão dos joelhos, extensão dos quadris e força de sustentação do tronco.",
+    "adaptacoes": "estudar separadamente mobilidade de ombros e extensões apoiadas; permanecer em preparações de Pombo ou Ustrasana; não tentar capturar os dois pés nem buscar a forma completa sem orientação qualificada.",
+    "simbolismo": "integração, abertura e presença; Anāhata como leitura simbólica."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Dwi Pada Rajakapotasana",
+   "traducao": "Pombo-rei com duas pernas",
+   "chave": "dwipadarajakapotasana"
+  },
+  {
+   "n": 20,
+   "campos": {
+    "significado": "chakravāka é o nome de uma ave, frequentemente identificada como ganso ou pato ruddy shelduck em traduções; a associação e a forma do ásana variam.",
+    "familia": "postura de quatro apoios ou movimento de extensão; nomenclatura variável.",
+    "descricao": "em algumas escolas, Chakravakasana designa movimentos entre uma posição de recolhimento e uma extensão suave da coluna; em outras, é usada para uma forma de equilíbrio ou postura do pássaro. Não há uma forma única confirmada em todas as tradições.",
+    "acoes": "dependendo da variante, mobilidade da coluna, coordenação respiratória, estabilidade de ombros e quadris e controle do tronco.",
+    "adaptacoes": "confirmar a versão no método estudado; usar quatro apoios com amplitude pequena; manter mãos e joelhos confortáveis; evitar extensão cervical forçada.",
+    "simbolismo": "movimento cíclico, equilíbrio e adaptação; associação simbólica livre, sem chakra fixo."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Chakravakasana",
+   "traducao": "Postura do pássaro",
+   "chave": "chakravakasana"
+  },
+  {
+   "n": 21,
+   "campos": {
+    "significado": "eka = um; pāda = pé/perna; setu = ponte; bandha = ligação; sarvāṅga = corpo inteiro.",
+    "familia": "extensão supina; equilíbrio unilateral.",
+    "descricao": "variação de Ponte em que a pelve se mantém elevada enquanto uma perna se estende ou eleva. A altura e a posição da perna variam; a estabilidade pélvica é o foco.",
+    "acoes": "extensores dos quadris, glúteos, musculatura posterior das pernas, estabilização abdominal e controle da pelve.",
+    "adaptacoes": "manter os dois pés no chão e apenas transferir o peso; elevar a perna pouco; usar Ponte apoiada; reduzir a altura da pelve se ela girar ou houver desconforto lombar.",
+    "simbolismo": "equilíbrio, integração e sustentação; Maṇipūra como símbolo de centro e Mūlādhāra como base."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Eka Pada Setu Bandha Sarvangasana",
+   "traducao": "Ponte com uma perna elevada",
+   "chave": "ekapadasetubandhasarvangasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "postura dedicada ao sábio Bharadvaja; o nome indica uma forma de torção associada a essa tradição.",
+    "familia": "torção sentada.",
+    "descricao": "sentar com as pernas dobradas para um lado, organizar a pelve e girar o tronco suavemente, mantendo a coluna erguida.",
+    "acoes": "rotação principalmente do tronco, estabilização abdominal e mobilidade da cintura escapular; envolve músculos paravertebrais e oblíquos.",
+    "adaptacoes": "manta sob a pelve; sentar em cadeira; manter as pernas em posição confortável sem comprimir joelhos ou tornozelos.",
+    "simbolismo": "pode ser relacionada simbolicamente ao Manipura, pela ideia de centro e organização; não é uma correspondência universal."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Bharadvajasana I",
+   "traducao": "Torção de Bharadvaja I",
+   "chave": "bharadvajasanai"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "segunda variação da postura dedicada a Bharadvaja.",
+    "familia": "torção sentada, frequentemente com uma perna em posição semelhante ao meio-lótus.",
+    "descricao": "combina rotação do tronco com uma configuração mais exigente das pernas; a forma varia entre linhagens.",
+    "acoes": "rotação axial, estabilização do tronco e flexão/rotação externa de quadril; exige atenção às articulações dos joelhos.",
+    "adaptacoes": "substituir a posição de meio-lótus por pernas cruzadas simples ou sentar em cadeira; não pressionar o pé contra a coxa.",
+    "simbolismo": "leitura simbólica possível com Manipura, como foco e estabilidade; interpretação tradicional variável."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Bharadvajasana II",
+   "traducao": "Torção de Bharadvaja II",
+   "chave": "bharadvajasanaii"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "“meio Matsyendra”; nome associado ao mestre Matsyendra.",
+    "familia": "torção sentada.",
+    "descricao": "uma perna pode ficar dobrada no chão e a outra cruzada, com o tronco girando em direção à perna elevada; existem versões simplificadas e completas.",
+    "acoes": "rotação do tronco, estabilização abdominal, mobilidade torácica e trabalho dos músculos das costas e oblíquos.",
+    "adaptacoes": "manter a perna inferior estendida; abraçar a perna dobrada sem usar o braço para puxar; elevar a pelve sobre manta.",
+    "simbolismo": "frequentemente associada simbolicamente ao Manipura, ligado à transformação e ao centro; não é um efeito fisiológico comprovado."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Ardha Matsyendrasana",
+   "traducao": "Meio-senhor dos peixes",
+   "chave": "ardhamatsyendrasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "parivrtta significa girado ou revolvido; sukhasana é a postura fácil.",
+    "familia": "torção sentada simples.",
+    "descricao": "sentar de pernas cruzadas, alongar o tronco e girar de modo confortável para um lado, retornando ao centro antes de trocar.",
+    "acoes": "rotação suave do tronco, mobilidade torácica e ativação postural leve.",
+    "adaptacoes": "sentar sobre manta ou em cadeira; manter as mãos no próprio corpo em vez de apoiar atrás.",
+    "simbolismo": "pode representar centramento e observação; associação simbólica livre, sem consenso específico."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parivrtta Sukhasana",
+   "traducao": "Postura fácil com torção",
+   "chave": "parivrttasukhasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "parivrtta indica rotação; Anjaneyasana é uma forma de afundo baixo.",
+    "familia": "torção em afundo.",
+    "descricao": "partir de um afundo, estabilizar a base e girar o tronco em direção à perna da frente; o braço pode permanecer junto ao peito ou apoiar-se em bloco.",
+    "acoes": "rotação torácica, estabilidade de quadris e pernas, trabalho de equilíbrio e alongamento dos flexores do quadril da perna posterior.",
+    "adaptacoes": "apoiar o joelho posterior em manta; usar bloco sob a mão; manter a mão no peito e não buscar a ligação cotovelo-coxa.",
+    "simbolismo": "pode ser interpretada com Manipura pela estabilidade e direção; simbolismo não universal."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parivrtta Anjaneyasana",
+   "traducao": "Afundo com torção",
+   "chave": "parivrttaanjaneyasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "postura do ângulo lateral revolvido.",
+    "familia": "torção em pé, em base de afundo.",
+    "descricao": "a partir de uma base de pernas afastadas, flexionar o joelho da frente e girar o tronco em direção à perna anterior; a posição dos braços varia.",
+    "acoes": "estabilidade dos membros inferiores, rotação torácica, força postural e coordenação.",
+    "adaptacoes": "joelho posterior apoiado; mão sobre bloco ou cadeira; manter o braço superior no peito se elevar o braço comprometer a respiração ou o equilíbrio.",
+    "simbolismo": "leitura simbólica possível com Manipura e Muladhara, como eixo e enraizamento; associações variam."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parivrtta Parsvakonasana",
+   "traducao": "Ângulo lateral com torção",
+   "chave": "parivrttaparsvakonasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "jathara refere-se à região abdominal; parivartana indica revolução ou rotação.",
+    "familia": "torção supina.",
+    "descricao": "deitar de costas e levar as pernas dobradas para um lado, mantendo ombros confortavelmente apoiados; a amplitude pode ser pequena.",
+    "acoes": "rotação suave do tronco, controle abdominal e mobilidade da região toracolombar e dos quadris.",
+    "adaptacoes": "colocar almofada ou bloco sob os joelhos; manter os pés no chão e mover apenas os joelhos alguns centímetros; cabeça voltada para cima.",
+    "simbolismo": "pode ser relacionada simbolicamente ao Manipura pela referência ao abdômen; não implica “desintoxicação” nem efeito médico."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Jathara Parivartanasana",
+   "traducao": "Torção abdominal deitada",
+   "chave": "jatharaparivartanasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "postura reclinada associada a Matsyendra; frequentemente usada como nome de torção deitada.",
+    "familia": "torção supina/restaurativa.",
+    "descricao": "deitar de costas, dobrar uma ou ambas as pernas e deixá- las cair lateralmente em uma amplitude confortável.",
+    "acoes": "rotação leve do tronco, relaxamento postural e mobilidade de quadris e coluna.",
+    "adaptacoes": "apoiar completamente as pernas em almofadas; manter os joelhos juntos; não girar a cabeça em sentido contrário se houver tensão cervical.",
+    "simbolismo": "simbolismo de recolhimento e integração; não há associação de chakra fixa."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Supta Matsyendrasana",
+   "traducao": "Torção reclinada",
+   "chave": "suptamatsyendrasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "pasa significa laço ou corda.",
+    "familia": "agachamento com torção e, em versões tradicionais, ligação dos braços.",
+    "descricao": "agachar, girar o tronco e aproximar os braços ao redor das pernas; a versão completa exige mobilidade de tornozelos, quadris e ombros.",
+    "acoes": "rotação do tronco, flexão de joelhos e quadris, equilíbrio e mobilidade dos ombros.",
+    "adaptacoes": "sentar em cadeira ou bloco alto; manter os braços sem enlace; usar parede como apoio. A forma completa é avançada e não deve ser forçada.",
+    "simbolismo": "pode simbolizar contenção e vínculo; associação interpretativa, sem correspondência universal."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Pasasana",
+   "traducao": "Laço",
+   "chave": "pasasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "postura sentada de ângulo amplo com rotação.",
+    "familia": "torção sentada combinada com abertura de pernas.",
+    "descricao": "sentar com as pernas afastadas em amplitude confortável, alongar o tronco e girar em direção a uma perna; algumas versões incluem inclinação lateral.",
+    "acoes": "rotação do tronco, mobilidade dos quadris e adutores, estabilidade da pelve.",
+    "adaptacoes": "reduzir a abertura das pernas; elevar a pelve; dobrar levemente os joelhos; manter a rotação sem inclinar profundamente.",
+    "simbolismo": "pode ser associada simbolicamente a Svadhisthana pela região pélvica; interpretação não padronizada."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parivrtta Upavistha Konasana",
+   "traducao": "Abertura sentada com rotação",
+   "chave": "parivrttaupavisthakonasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "parivrtta indica revolvido; Marichi é o nome de um sábio. A expressão pode abranger variações, e não uma única forma padronizada.",
+    "familia": "torção sentada.",
+    "descricao": "versões de Marichyasana combinam uma perna flexionada com rotação do tronco; algumas incluem enlace dos braços ou inclinação para frente.",
+    "acoes": "rotação torácica, flexão de quadril, estabilização abdominal e mobilidade de ombros.",
+    "adaptacoes": "usar a versão sem enlace; manter a perna estendida; apoiar a mão em bloco; não comprimir o abdômen contra a coxa para obter mais rotação.",
+    "simbolismo": "pode ser interpretada com Manipura, como foco e disciplina; significado simbólico variável."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parivrtta Marichyasana",
+   "traducao": "Variações de torção de Marichi",
+   "chave": "parivrttamarichyasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "postura de lótus com rotação; a denominação é usada em algumas linhagens e não descreve uma forma única universal.",
+    "familia": "torção sentada avançada, combinada com Padmasana.",
+    "descricao": "parte de uma posição de lótus e acrescenta rotação do tronco; a posição completa exige mobilidade específica de quadris e joelhos.",
+    "acoes": "rotação do tronco e flexão/rotação externa intensa dos quadris; os joelhos podem receber carga se a posição for imposta.",
+    "adaptacoes": "não entrar em lótus para alcançar a torção; usar pernas cruzadas simples ou cadeira e executar uma rotação leve. Evitar a forma completa sem preparo e orientação qualificada.",
+    "simbolismo": "o lótus pode representar contemplação e integração; associações de chakra dependem da tradição."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Parivrtta Padmasana",
+   "traducao": "Lótus com torção",
+   "chave": "parivrttapadmasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "viparita = invertido/reverso; karani = ação ou forma de fazer. Tradução aproximada: “ação invertida”.",
+    "familia": "inversão suave/restaurativa; pernas elevadas.",
+    "descricao": "deitar próximo à parede e apoiar as pernas elevadas, frequentemente com a pelve no chão ou sobre um suporte baixo. A postura pode ser feita com joelhos levemente flexionados.",
+    "acoes": "apoio passivo das pernas, relaxamento muscular, posição supina e redução da exigência de equilíbrio; não é um equilíbrio sobre a cabeça.",
+    "adaptacoes": "afastar a pelve da parede; apoiar joelhos sobre almofada; usar uma cadeira para repousar as panturrilhas; sair lentamente.",
+    "simbolismo": "repouso, recolhimento e inversão de perspectiva; leitura contemplativa livre, sem chakra universalmente atribuído."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Viparita Karani",
+   "traducao": "Pernas elevadas",
+   "chave": "viparitakarani"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "sarva = todo; anga = membro/parte do corpo; asana = postura. “Postura de todos os membros”.",
+    "familia": "inversão sobre os ombros; postura avançada.",
+    "descricao": "o corpo é elevado em posição invertida, com apoio principal na cintura escapular e braços; a forma clássica mantém as pernas elevadas. A versão apoiada é chamada Salamba Sarvangasana.",
+    "acoes": "controle do tronco, estabilização dos ombros e braços, alinhamento corporal e flexão cervical significativa, que requer cuidado especial.",
+    "adaptacoes": "estudar primeiro alternativas menos exigentes e versões restaurativas com suporte apropriado, sob orientação. Não improvisar apoios diretamente sob o pescoço nem girar a cabeça durante a postura.",
+    "simbolismo": "pode ser interpretada como integração do corpo inteiro; algumas tradições associam inversões a Vishuddha, mas não há correspondência universal nem efeito fisiológico demonstrado."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Sarvangasana",
+   "traducao": "Postura sobre os ombros",
+   "chave": "sarvangasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "hala = arado.",
+    "familia": "inversão com flexão do tronco; postura avançada.",
+    "descricao": "a partir de uma posição invertida, as pernas se deslocam para além da cabeça, podendo os pés aproximar-se do chão atrás do corpo. A forma varia conforme mobilidade e escola.",
+    "acoes": "flexão do tronco e quadris, controle abdominal, mobilidade dos ombros e demanda significativa sobre a região cervical.",
+    "adaptacoes": "versões apoiadas e preparatórias somente com orientação; manter pernas em posição menos profunda, sem buscar tocar o chão. Não puxar os pés nem pressionar a cabeça.",
+    "simbolismo": "imagem do arado como preparação e cultivo interior; associação simbólica variável."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Halasana",
+   "traducao": "Arado",
+   "chave": "halasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "karna = orelha; pida = pressão.",
+    "familia": "inversão com flexão profunda; variação de Halasana.",
+    "descricao": "as pernas se dobram em direção ao chão ao lado da cabeça, em uma forma compacta de arado. A posição completa é avançada.",
+    "acoes": "flexão acentuada do tronco e quadris, controle das pernas e exigência elevada de mobilidade dos ombros e cuidado cervical.",
+    "adaptacoes": "não pressionar as orelhas ou a cabeça; estudar apenas formas preparatórias orientadas, sem colocar peso sobre o pescoço. Uma versão sem inversão pode explorar a flexão deitada com apoio.",
+    "simbolismo": "recolhimento sensorial e quietude como metáforas; associação específica não universal."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Karnapidasana",
+   "traducao": "Pressão nas orelhas",
+   "chave": "karnapidasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "sirsa = cabeça; asana = postura.",
+    "familia": "inversão e equilíbrio sobre a cabeça; avançada.",
+    "descricao": "equilíbrio invertido tradicionalmente com antebraços e mãos formando uma base, enquanto o corpo se eleva verticalmente. Existem diferentes versões e nomenclaturas, como Salamba Sirsasana (apoiada).",
+    "acoes": "controle do tronco, força de ombros e braços, equilíbrio e carga potencial sobre cabeça e pescoço; o alinhamento e a distribuição de peso são críticos.",
+    "adaptacoes": "não usar a cabeça como ponto de carga sem ensino presencial especializado; preparar força e estabilidade em posturas não invertidas. A parede não substitui orientação nem garante segurança.",
+    "simbolismo": "foco e mudança de perspectiva; frequentemente associada simbolicamente a Ajna ou Sahasrara em algumas tradições, não como efeito comprovado."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Sirsasana",
+   "traducao": "Postura sobre a cabeça",
+   "chave": "sirsasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "pincha = pena; mayura = pavão. “Pavão emplumado”.",
+    "familia": "equilíbrio invertido sobre antebraços; avançada.",
+    "descricao": "o corpo se equilibra com antebraços apoiados e pernas elevadas; variações incluem apoio na parede e diferentes posições das pernas.",
+    "acoes": "força e estabilidade dos ombros, braços e escápulas, controle abdominal, equilíbrio e orientação espacial.",
+    "adaptacoes": "trabalhar preparações de antebraços no chão e força escapular; versões na parede apenas com supervisão qualificada e espaço seguro. Não tentar chutes repetidos sem controle.",
+    "simbolismo": "leveza, concentração e equilíbrio como imagens simbólicas; sem chakra fixo."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Pincha Mayurasana",
+   "traducao": "Equilíbrio sobre antebraços",
+   "chave": "pinchamayurasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "adho mukha = voltado para baixo; vrksa = árvore. “Árvore invertida”.",
+    "familia": "equilíbrio invertido sobre as mãos; avançada.",
+    "descricao": "equilíbrio com as mãos no chão e pernas elevadas, geralmente com braços estendidos. Pode ser chamada de Handstand.",
+    "acoes": "força e mobilidade de punhos, ombros e braços, estabilidade escapular, controle do tronco e equilíbrio.",
+    "adaptacoes": "desenvolver força e alinhamento em posições de apoio não invertidas; usar a parede apenas em aprendizagem supervisionada e com espaço livre. Evitar tentativas sem saber sair da postura.",
+    "simbolismo": "perspectiva, coragem e concentração; associação contemplativa livre, frequentemente relacionada a Ajna por foco visual."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Adho Mukha Vrksasana",
+   "traducao": "Parada de mãos",
+   "chave": "adhomukhavrksasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "vrischika = escorpião.",
+    "familia": "inversão combinada com extensão profunda da coluna; avançada.",
+    "descricao": "equilíbrio invertido, geralmente sobre antebraços ou mãos, com as pernas arqueadas em direção à cabeça. Há várias versões, inclusive Escorpião em Pincha Mayurasana.",
+    "acoes": "força de ombros e braços, equilíbrio, extensão da coluna, mobilidade dos quadris e controle abdominal; exige grande coordenação.",
+    "adaptacoes": "estudar separadamente a estabilidade de antebraços e extensões suaves; não aproximar os pés da cabeça nem buscar arco profundo sem orientação presencial. Evitar compressão cervical e lombar.",
+    "simbolismo": "transformação, vigilância e domínio do movimento como interpretações simbólicas; não há chakra universal."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Vrischikasana",
+   "traducao": "Escorpião",
+   "chave": "vrischikasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "padma = lótus; sarva-anga = corpo inteiro. Algumas linhagens usam também Urdhva Padma Sarvangasana.",
+    "familia": "inversão sobre os ombros combinada com posição de lótus; avançada.",
+    "descricao": "forma de Sarvangasana em que as pernas são organizadas em Padmasana. O nome e a configuração podem variar entre métodos.",
+    "acoes": "controle da inversão e estabilidade dos ombros, com flexão e rotação externa dos quadris; a posição de lótus pode transferir carga indesejada aos joelhos se imposta.",
+    "adaptacoes": "não combinar lótus com inversão para alcançar a forma; estudar separadamente posições de quadril sem carga e alternativas de pernas cruzadas. Não forçar joelhos ou pescoço.",
+    "simbolismo": "lótus como símbolo de contemplação e florescimento; leituras de chakra dependem da tradição."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Padma Sarvangasana",
+   "traducao": "Lótus sobre os ombros",
+   "chave": "padmasarvangasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "nir = sem; ālamba = apoio/sustentação. “Sem apoio”.",
+    "familia": "variação avançada de Sarvangasana; equilíbrio invertido.",
+    "descricao": "forma em que as mãos deixam de oferecer o apoio habitual ao tronco; a posição exata do corpo e dos braços varia entre linhagens.",
+    "acoes": "controle postural elevado, estabilidade de ombros e tronco, equilíbrio e exigência cervical significativa por se tratar de uma variação de Sarvangasana.",
+    "adaptacoes": "não retirar o apoio das mãos como tentativa autônoma; priorizar alternativas restaurativas e instrução presencial. Não usar a ficha como sequência de execução.",
+    "simbolismo": "autonomia e estabilidade como metáforas; nenhuma associação de chakra universal."
+   },
+   "secao": "Extensões da coluna e flexões para trás",
+   "titulo": "Niralamba Sarvangasana",
+   "traducao": "Postura sobre os ombros sem apoio das mãos",
+   "chave": "niralambasarvangasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "baka = garça ou grou; āsana = postura. Tradução literal aproximada: postura da garça.",
+    "familia": "equilíbrio sobre as mãos; flexão compacta e inversão parcial.",
+    "descricao": "equilíbrio em que os pés deixam o chão e as pernas se apoiam nos braços, com o tronco inclinado e o centro corporal elevado. A forma de braços estendidos é uma distinção comum, mas não universal.",
+    "acoes": "força de punhos, braços e cintura escapular; estabilização das escápulas; controle abdominal; coordenação entre tronco e pernas.",
+    "adaptacoes": "estudar equilíbrio e apoio de mãos em posições sem elevação dos pés; usar blocos ou apoio supervisionado conforme orientação. Não saltar para a postura nem insistir se houver desconforto nos punhos.",
+    "simbolismo": "concentração e elevação do centro; leitura simbólica associável a Maṇipūra e Ājñā."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Bakasana",
+   "traducao": "Garça (frequentemente chamada Corvo)",
+   "chave": "bakasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "kāka = corvo; āsana = postura.",
+    "familia": "equilíbrio sobre as mãos; forma compacta de apoio.",
+    "descricao": "postura semelhante a Bakasana, geralmente descrita em algumas escolas com cotovelos flexionados e pernas apoiadas nos braços. Outras tradições usam Kakasana para a forma de braços estendidos ou empregam apenas um dos nomes.",
+    "acoes": "carga sobre mãos e punhos, estabilização escapular, controle de cotovelos e tronco, equilíbrio e foco visual.",
+    "adaptacoes": "não buscar uma posição específica de braços por comparação com outra escola; estudar variantes sem carga e com orientação. Evitar apoiar os joelhos diretamente sobre articulações sensíveis.",
+    "simbolismo": "atenção, adaptação e percepção; associação livre a Ājñā."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Kakasana",
+   "traducao": "Corvo",
+   "chave": "kakasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "pārśva = lado/lateral; baka = garça. “Garça lateral”.",
+    "familia": "equilíbrio lateral sobre as mãos; torção combinada.",
+    "descricao": "equilíbrio em que as pernas ficam agrupadas para um lado do corpo e o tronco apresenta rotação. A configuração exata varia entre escolas.",
+    "acoes": "carga assimétrica em mãos e braços, estabilidade escapular, rotação do tronco, controle abdominal e coordenação lateral.",
+    "adaptacoes": "estudar primeiro torções sentadas ou deitadas sem carga nos braços; não forçar a rotação para “encaixar” as pernas. Evitar pressão dolorosa nos punhos ou ombros.",
+    "simbolismo": "equilíbrio entre lados e discernimento; leitura simbólica de Maṇipūra e Ājñā."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Parsva Bakasana",
+   "traducao": "Corvo lateral",
+   "chave": "parsvabakasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "eka = um/uma; pāda = pé ou perna; baka = garça.",
+    "familia": "equilíbrio assimétrico sobre as mãos; variação avançada de Bakasana.",
+    "descricao": "variação em que uma perna mantém uma configuração semelhante à postura-base e a outra se estende ou se posiciona de modo distinto. Existem versões numeradas e diferentes convenções.",
+    "acoes": "estabilidade escapular e dos punhos, controle abdominal, extensão de quadril e coordenação assimétrica das pernas.",
+    "adaptacoes": "tratar as versões como variações distintas e não presumir que a mesma descrição se aplique a todas. Preparar equilíbrio e mobilidade sem carga; não tentar a extensão da perna sem orientação presencial.",
+    "simbolismo": "integração entre estabilidade e movimento; Maṇipūra como metáfora de centro e direção."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Eka Pada Bakasana",
+   "traducao": "Garça com uma perna",
+   "chave": "ekapadabakasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "tittibha = pequeno inseto, frequentemente traduzido como vagalume; āsana = postura.",
+    "familia": "equilíbrio sobre as mãos; extensão das pernas e flexão dos quadris.",
+    "descricao": "equilíbrio com as mãos apoiadas e as pernas elevadas e estendidas para a frente, formando uma figura aberta. A forma exige combinação de mobilidade e controle.",
+    "acoes": "força de mãos, punhos, braços e ombros; estabilização escapular; ativação do tronco; mobilidade dos quadris e parte posterior das pernas.",
+    "adaptacoes": "estudar flexões de quadril e mobilidade de pernas sem transferir peso aos braços; versões preparatórias podem manter os pés apoiados. Não puxar as pernas para amplitude extrema.",
+    "simbolismo": "leveza e clareza; associação contemplativa a Maṇipūra e Ājñā."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Tittibhasana",
+   "traducao": "Vagalume",
+   "chave": "tittibhasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "Aṣṭāvakra é o nome de um sábio; o nome também é interpretado tradicionalmente como “oito curvaturas” ou “oito ângulos”.",
+    "familia": "equilíbrio lateral sobre as mãos; torção e extensão das pernas.",
+    "descricao": "equilíbrio em que as pernas se organizam lateralmente em relação ao tronco, com uma configuração de braços flexionados e corpo suspenso. A postura é dedicada ao sábio Astavakra.",
+    "acoes": "força de braços e cintura escapular, estabilidade dos punhos, controle abdominal, adução das pernas e mobilidade dos quadris.",
+    "adaptacoes": "estudar separadamente mobilidade de quadris e força de braços sem combinar os elementos em equilíbrio. Evitar forçar a posição das pernas ou manter carga se houver dor articular.",
+    "simbolismo": "adaptação diante de limites e integração; leitura simbólica de Maṇipūra."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Astavakrasana",
+   "traducao": "Postura do sábio Astavakra (Oito Ângulos)",
+   "chave": "astavakrasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "bhuja = braço ou ombro; pīḍa = pressão; tradução aproximada: postura de pressão nos braços.",
+    "familia": "equilíbrio sobre as mãos; compressão das pernas em torno dos braços.",
+    "descricao": "equilíbrio em que as pernas envolvem ou pressionam a região superior dos braços e o corpo se eleva sobre as mãos. A forma pode incluir diferentes configurações dos pés.",
+    "acoes": "força de punhos, braços e ombros; estabilidade escapular; adução das pernas; controle do centro corporal.",
+    "adaptacoes": "não comprimir articulações para manter as pernas no lugar; estudar mobilidade de quadris e apoio de mãos separadamente. Usar alternativas sem elevação e orientação qualificada.",
+    "simbolismo": "firmeza e contenção consciente; Maṇipūra como símbolo de disciplina."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Bhujapidasana",
+   "traducao": "Pressão nos braços/ombros",
+   "chave": "bhujapidasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "mayūra = pavão; āsana = postura.",
+    "familia": "equilíbrio horizontal sobre as mãos; apoio concentrado nos braços.",
+    "descricao": "postura em que o corpo se mantém aproximadamente horizontal, sustentado pelas mãos e pelos braços posicionados junto ao tronco. É uma forma avançada e a distribuição de carga exige instrução cuidadosa.",
+    "acoes": "força de punhos, cotovelos, braços e ombros; estabilização escapular e abdominal; controle de tronco e pernas.",
+    "adaptacoes": "estudar força de braços e estabilidade do tronco em exercícios sem equilíbrio avançado; não pressionar o abdômen ou cotovelos para reproduzir a forma. Evitar a postura com dor, lesão ou desconforto abdominal.",
+    "simbolismo": "presença, precisão e transformação; frequentemente interpretada simbolicamente por Maṇipūra, sem atribuição universal."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Mayurasana",
+   "traducao": "Pavão",
+   "chave": "mayurasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "haṃsa = cisne; āsana = postura.",
+    "familia": "preparação de Mayurasana; apoio nos braços em posição baixa.",
+    "descricao": "em descrições comuns, o corpo se inclina para a frente com os cotovelos junto ao tronco e os pés permanecem apoiados no chão. É apresentada como preparação para Mayurasana, não como a forma completa com pernas elevadas.",
+    "acoes": "adaptação gradual dos punhos, braços e cintura escapular; controle do tronco e percepção da distribuição de apoio.",
+    "adaptacoes": "manter apoio amplo dos pés e reduzir a inclinação; usar apenas variantes ensinadas presencialmente. Não tratar Hamsasana como etapa obrigatória nem elevar as pernas por conta própria.",
+    "simbolismo": "serenidade e transição gradual; leitura contemplativa livre, sem chakra fixo."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Hamsasana",
+   "traducao": "Cisne",
+   "chave": "hamsasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "eka = um; pāda = pé/perna; Koundinya é o nome de um sábio; “segunda postura dedicada a Koundinya, com uma perna”.",
+    "familia": "equilíbrio sobre as mãos; torção e abertura assimétrica das pernas.",
+    "descricao": "equilíbrio em que as pernas se estendem em direções opostas, numa configuração frequentemente descrita como “espargata voadora”. A forma é avançada e pode variar de escola para escola.",
+    "acoes": "força de braços e ombros, estabilidade escapular, controle abdominal, rotação do tronco e mobilidade dos quadris.",
+    "adaptacoes": "estudar mobilidade de quadris e torções sem carga; não forçar abertura das pernas nem buscar amplitude máxima. O equilíbrio completo requer instrução presencial e preparo específico.",
+    "simbolismo": "direção, coordenação e integração dos lados; Maṇipūra e Ājñā como referências simbólicas."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Eka Pada Koundinyasana II",
+   "traducao": "Equilíbrio de Koundinya II",
+   "chave": "ekapadakoundinyasanaii"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "Galava é o nome de um sábio; āsana = postura. O nome é uma dedicação, não uma descrição literal do movimento.",
+    "familia": "equilíbrio sobre as mãos; frequentemente classificado como equilíbrio de “pombo voador”.",
+    "descricao": "em muitos catálogos, Galavasana designa uma postura assimétrica de apoio nos braços associada à figura de pombo. O nome pode ser usado como forma abreviada de Eka Pada Galavasana.",
+    "acoes": "estabilidade de punhos, braços e escápulas; controle abdominal; mobilidade e rotação externa do quadril; coordenação assimétrica.",
+    "adaptacoes": "confirmar qual forma a escola chama de Galavasana; estudar mobilidade de quadril e apoio de mãos separadamente. Não forçar o joelho da perna cruzada nem tentar o equilíbrio sem supervisão.",
+    "simbolismo": "concentração e discernimento; leitura simbólica de Ājñā."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Galavasana",
+   "traducao": "Postura do sábio Galava",
+   "chave": "galavasana"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "eka = um; pāda = pé/perna; Galava = nome do sábio. “Postura de Galava com uma perna”.",
+    "familia": "equilíbrio assimétrico sobre as mãos; frequentemente chamado Flying Pigeon.",
+    "descricao": "forma em que uma perna se organiza em posição semelhante à figura de quatro, enquanto a outra se estende; a orientação da canela e das pernas ajuda a distingui-la de Eka Pada Bakasana. Algumas fontes usam os nomes como sinônimos.",
+    "acoes": "carga sobre punhos e braços, estabilidade escapular, controle abdominal, mobilidade do quadril e coordenação.",
+    "adaptacoes": "não assumir que todas as fontes mostram a mesma variante; confirmar a configuração pelo nome e imagem de referência. Trabalhar a mobilidade do quadril sem carga e não pressionar o joelho para obter a posição.",
+    "simbolismo": "equilíbrio entre estabilidade e abertura; Maṇipūra como símbolo de centro e Ājñā como foco."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Eka Pada Galavasana",
+   "traducao": "Galava com uma perna (Pombo voador)",
+   "chave": "ekapadagalavasana"
+  },
+  {
+   "n": 13,
+   "campos": {
+    "significado": "kukkuṭa = galo; āsana = postura.",
+    "familia": "equilíbrio sentado sobre as mãos; tradicionalmente combinado com Padmasana (Lótus).",
+    "descricao": "equilíbrio em que o corpo se eleva sobre as mãos enquanto as pernas permanecem organizadas em posição de lótus. Existem variações e nomes relacionados, como Urdhva Kukkutasana.",
+    "acoes": "força e estabilidade de punhos, braços e ombros; controle abdominal; mobilidade de quadris. A posição de lótus exige cuidado especial com os joelhos.",
+    "adaptacoes": "não forçar Padmasana nem usar Kukkutasana para testar a flexibilidade dos joelhos. Estudar equilíbrio sentado com pernas cruzadas simples e apoio, sem carga elevada; a forma tradicional avançada exige orientação presencial.",
+    "simbolismo": "despertar, vigilância e firmeza; leitura simbólica de Maṇipūra."
+   },
+   "secao": "Equilíbrios sobre os braços",
+   "titulo": "Kukkutasana",
+   "traducao": "Galo",
+   "chave": "kukkutasana"
+  },
+  {
+   "n": 1,
+   "campos": {
+    "significado": "śava = cadáver; āsana = postura. O nome refere-se à imobilidade completa da forma.",
+    "familia": "postura supina de relaxamento; encerramento ou pausa consciente.",
+    "descricao": "repouso deitado de costas, com braços e pernas em posição confortável e atenção não forçada à respiração e às sensações. O objetivo é descansar sem adormecer obrigatoriamente.",
+    "acoes": "diminuição voluntária do esforço muscular, acomodação do corpo ao apoio e observação tranquila da respiração; não há exigência de alongamento.",
+    "adaptacoes": "apoio sob os joelhos; manta sob a cabeça; coberta sobre o corpo; posição de lado se deitar de costas não for confortável.",
+    "simbolismo": "entrega, quietude e integração da prática; Mūlādhāra como símbolo de segurança e Ājñā como atenção serena."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Savasana",
+   "traducao": "Cadáver ou relaxamento final",
+   "chave": "savasana"
+  },
+  {
+   "n": 2,
+   "campos": {
+    "significado": "makara = crocodilo ou criatura aquática mítica; āsana = postura.",
+    "familia": "repouso em decúbito ventral; relaxamento de baixo esforço.",
+    "descricao": "deitar de bruços e apoiar a cabeça sobre os braços ou mãos, permitindo que o tronco descanse. Há variantes com braços dobrados e pernas em posição confortável.",
+    "acoes": "repouso da musculatura posterior, percepção do movimento respiratório nas costas e acomodação do abdômen ao chão.",
+    "adaptacoes": "colocar uma manta fina sob a cabeça ou o peito; afastar as pernas; usar posição de lado se o decúbito ventral não for confortável. Evitar pressão abdominal desconfortável.",
+    "simbolismo": "quietude e recolhimento; Mūlādhāra como metáfora de repouso e estabilidade."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Makarasana",
+   "traducao": "Crocodilo",
+   "chave": "makarasana"
+  },
+  {
+   "n": 3,
+   "campos": {
+    "significado": "apāna refere-se, na tradição do yoga, ao movimento descendente; āsana = postura. O nome é interpretado como postura relacionada a Apāna.",
+    "familia": "postura supina; flexão confortável dos quadris.",
+    "descricao": "deitado de costas, aproximar um ou ambos os joelhos do tronco, sem comprimir o corpo nem puxar com força. O nome pode designar uma perna de cada vez ou ambas.",
+    "acoes": "flexão dos quadris e joelhos, movimento suave da região lombar e percepção do abdômen.",
+    "adaptacoes": "segurar atrás das coxas em vez de sobre as canelas; manter um pé no chão e trazer apenas um joelho; usar faixa sem tracionar. Evitar compressão abdominal desconfortável.",
+    "simbolismo": "recolhimento e estabilidade; Mūlādhāra e Maṇipūra como referências contemplativas."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Apanasana",
+   "traducao": "Joelhos em direção ao tronco",
+   "chave": "apanasana"
+  },
+  {
+   "n": 4,
+   "campos": {
+    "significado": "pavana = vento; mukta = liberado; āsana = postura. Traduz-se tradicionalmente como postura de liberação do vento.",
+    "familia": "postura supina; flexão de quadris e joelhos.",
+    "descricao": "posição em que os joelhos são aproximados do tronco, frequentemente com as mãos envolvendo as pernas. Em algumas sequências, o nome é usado para movimentos repetidos de trazer e afastar as pernas.",
+    "acoes": "flexão dos quadris e joelhos, mobilidade confortável da região lombar e contato das coxas com o abdômen.",
+    "adaptacoes": "praticar com uma perna por vez; manter a cabeça apoiada; reduzir a aproximação dos joelhos. O nome não garante efeito digestivo específico, e não se deve pressionar o abdômen para obter resultado.",
+    "simbolismo": "liberação e descompressão como metáforas; Maṇipūra como foco simbólico, sem alegação de “desintoxicação”."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Pavanamuktasana",
+   "traducao": "Postura de liberação dos gases",
+   "chave": "pavanamuktasana"
+  },
+  {
+   "n": 5,
+   "campos": {
+    "significado": "supta = reclinado/deitado; vīra = herói; “Herói reclinado”.",
+    "familia": "postura ajoelhada reclinada; extensão anterior das coxas.",
+    "descricao": "a partir de Virasana, o tronco reclina para trás. A forma tradicional pode levar o corpo ao chão, mas a versão apoiada é mais apropriada para estudo restaurativo quando confortável.",
+    "acoes": "flexão dos joelhos e tornozelos, extensão dos quadris e alongamento da região anterior das coxas; a amplitude depende muito da anatomia individual.",
+    "adaptacoes": "usar bolster ou pilha firme de mantas atrás do tronco; manter o tronco mais elevado; sair da postura se houver pressão ou dor nos joelhos ou tornozelos. Não tentar a forma reclinada completa sem orientação.",
+    "simbolismo": "coragem serena e receptividade; Mūlādhāra como símbolo de base e Anāhata como abertura contemplativa."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Supta Virasana",
+   "traducao": "Herói reclinado",
+   "chave": "suptavirasana"
+  },
+  {
+   "n": 6,
+   "campos": {
+    "significado": "supta = reclinado; vajra = raio ou diamante; “Raio reclinado”.",
+    "familia": "postura ajoelhada reclinada; variante de repouso em Vajrasana.",
+    "descricao": "reclinar o tronco a partir de uma posição ajoelhada associada a Vajrasana. A definição e a amplitude variam entre tradições; algumas descrições se aproximam de Supta Virasana.",
+    "acoes": "flexão dos joelhos e tornozelos e extensão do quadril, com demanda variável sobre a região anterior das pernas.",
+    "adaptacoes": "não assumir que seja uma forma distinta e universal de Supta Virasana; confirmar a nomenclatura da escola. Usar apoio elevado e não reclinar se houver tensão nos joelhos, tornozelos ou lombar.",
+    "simbolismo": "firmeza e repouso; associação livre a Mūlādhāra."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Supta Vajrasana",
+   "traducao": "Raio reclinado",
+   "chave": "suptavajrasana"
+  },
+  {
+   "n": 7,
+   "campos": {
+    "significado": "matsya = peixe; krīḍā = brincar/jogar; “Peixe brincalhão”.",
+    "familia": "repouso de lado em decúbito ventral; posição relaxada.",
+    "descricao": "postura de descanso frequentemente realizada de bruços, com o corpo virado parcialmente para um lado, uma perna flexionada e a cabeça apoiada nos braços. Existem variações na orientação do tronco e da perna.",
+    "acoes": "acomodação do tronco, repouso do pescoço e dos ombros, flexão confortável de uma perna e percepção da respiração.",
+    "adaptacoes": "colocar manta sob a cabeça ou entre joelho e chão; mudar o lado; optar por repouso lateral se o abdômen ou a coluna não tolerarem a posição.",
+    "simbolismo": "fluidez e adaptação; Mūlādhāra como símbolo de apoio e segurança."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Matsya Kridasana",
+   "traducao": "Peixe brincalhão",
+   "chave": "matsyakridasana"
+  },
+  {
+   "n": 8,
+   "campos": {
+    "significado": "supta = reclinado; svastika = símbolo auspicioso; nome tradicional de uma posição sentada com pernas cruzadas, reclinada.",
+    "familia": "postura supina com pernas cruzadas; repouso apoiado.",
+    "descricao": "reclinar o tronco a partir de uma posição simples de pernas cruzadas. A forma pode ser feita no chão ou sobre suportes, sem exigir que os joelhos se aproximem do chão.",
+    "acoes": "flexão e rotação externa confortável dos quadris; repouso do tronco e percepção do alinhamento sem forçar a coluna.",
+    "adaptacoes": "elevar o tronco com bolster; apoiar os joelhos com mantas; cruzar as pernas de maneira simples e alternar o cruzamento em outra prática. Não pressionar os joelhos para baixo.",
+    "simbolismo": "auspiciosidade, estabilidade e equilíbrio; Mūlādhāra como referência contemplativa."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Supta Swastikasana",
+   "traducao": "Postura auspiciosa reclinada",
+   "chave": "suptaswastikasana"
+  },
+  {
+   "n": 9,
+   "campos": {
+    "significado": "supta = reclinado; baddha = unido/atado; koṇa = ângulo; “Ângulo fechado reclinado”.",
+    "familia": "postura supina; abertura confortável dos quadris.",
+    "descricao": "deitado de costas, aproximar as plantas dos pés e permitir que os joelhos se abram lateralmente, sem empurrá-los para o chão.",
+    "acoes": "rotação externa e abdução dos quadris, relaxamento das pernas e acomodação do tronco.",
+    "adaptacoes": "colocar blocos, almofadas ou mantas sob cada joelho; apoiar a coluna e a cabeça em bolster; afastar os pés do quadril para reduzir a abertura. Os suportes devem sustentar o peso das pernas.",
+    "simbolismo": "receptividade e espaço interior; Anāhata como símbolo de abertura, sem significado universal."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Supta Baddha Konasana",
+   "traducao": "Ângulo fechado reclinado",
+   "chave": "suptabaddhakonasana"
+  },
+  {
+   "n": 10,
+   "campos": {
+    "significado": "supta = reclinado; padma = lótus; “Lótus reclinado”.",
+    "familia": "postura supina com pernas em Padmasana; forma avançada de flexibilidade articular.",
+    "descricao": "reclinar mantendo as pernas organizadas em posição de Lótus. A postura depende de mobilidade específica dos quadris e pode transferir tensão aos joelhos se a posição for forçada.",
+    "acoes": "rotação externa dos quadris e flexão dos joelhos; a segurança depende de a rotação ocorrer nos quadris, sem torção forçada dos joelhos.",
+    "adaptacoes": "não praticar Padmasana nem sua versão reclinada se não for confortável e previamente estabelecida sob orientação. Substituir por pernas cruzadas simples ou Supta Swastikasana apoiada. Nunca usar as mãos para pressionar os pés ou joelhos para “fechar” o lótus.",
+    "simbolismo": "lótus como símbolo de contemplação e florescimento; associação tradicional livre a Sahasrāra, não exclusiva nem comprovada."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Supta Padmasana",
+   "traducao": "Lótus reclinado",
+   "chave": "suptapadmasana"
+  },
+  {
+   "n": 11,
+   "campos": {
+    "significado": "bāla = criança; “postura da criança”.",
+    "familia": "repouso ajoelhado; flexão anterior apoiada.",
+    "descricao": "posição de Balasana com o tronco e a cabeça descansando sobre bolster, almofadas ou mantas, para que o corpo não precise sustentar a flexão.",
+    "acoes": "flexão confortável dos quadris e joelhos, repouso dos braços, relaxamento das costas e respiração livre.",
+    "adaptacoes": "afastar os joelhos; colocar apoio entre coxas e tronco; usar cadeira ou posição de lado se ajoelhar não for confortável. Não pressionar os quadris em direção aos calcanhares.",
+    "simbolismo": "acolhimento, recolhimento e segurança; Mūlādhāra como metáfora de apoio."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Balasana com apoio",
+   "traducao": "Criança apoiada",
+   "chave": "balasanacomapoio"
+  },
+  {
+   "n": 12,
+   "campos": {
+    "significado": "mesma etimologia de Supta Baddha Konasana; a expressão “com apoio” descreve a adaptação restaurativa.",
+    "familia": "postura supina restaurativa; abertura de quadris com suporte.",
+    "descricao": "versão em que o tronco pode repousar sobre um bolster e as pernas são sustentadas por almofadas ou blocos, eliminando a necessidade de manter os joelhos suspensos pela força.",
+    "acoes": "repouso dos músculos das pernas e tronco, abertura passiva e confortável dos quadris, respiração natural.",
+    "adaptacoes": "ajustar a altura do apoio do tronco; sustentar completamente os joelhos; afastar os pés se houver tensão. Se a região lombar ficar arqueada ou desconfortável, reduzir a inclinação.",
+    "simbolismo": "receptividade e descanso; Anāhata como símbolo contemplativo."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Supta Baddha Konasana com apoio",
+   "traducao": "Ângulo reclinado com suportes",
+   "chave": "suptabaddhakonasanacomapoio"
+  },
+  {
+   "n": 13,
+   "campos": {
+    "significado": "setu = ponte; bandha = ligação/construção; “Construção da ponte”.",
+    "familia": "extensão supina apoiada; postura restaurativa.",
+    "descricao": "versão de Setu Bandha em que um suporte firme é colocado sob a pelve/sacro para que o corpo descanse sem sustentar ativamente a elevação. Não é a ponte muscular dinâmica.",
+    "acoes": "extensão suave dos quadris, apoio da pelve, repouso das pernas e acomodação do tronco.",
+    "adaptacoes": "usar suporte baixo e estável; joelhos dobrados ou pernas estendidas conforme conforto; retirar o apoio se houver pressão na lombar. O suporte não deve ficar sob a região cervical.",
+    "simbolismo": "sustentação e conexão; Mūlādhāra como símbolo de base e Anāhata como ponte metafórica."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Setu Bandha restaurativa",
+   "traducao": "Ponte apoiada",
+   "chave": "setubandharestaurativa"
+  },
+  {
+   "n": 14,
+   "campos": {
+    "significado": "matsya = peixe; “postura do peixe”.",
+    "familia": "extensão supina apoiada; abertura suave do peito.",
+    "descricao": "variação de Matsyasana em que o tronco e a cabeça repousam sobre suportes, criando uma extensão pequena e confortável. Diferencia-se da forma ativa, que pode exigir apoio dos braços e maior extensão cervical.",
+    "acoes": "extensão suave da coluna torácica, acomodação dos ombros e percepção da respiração no peito.",
+    "adaptacoes": "usar bolster longitudinal sob as costas e manta baixa sob a cabeça; manter o pescoço neutro e sem queda para trás. Retirar ou reduzir o apoio se houver desconforto cervical.",
+    "simbolismo": "espaço respiratório e abertura; Anāhata como leitura simbólica."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Matsyasana restaurativa",
+   "traducao": "Peixe apoiado",
+   "chave": "matsyasanarestaurativa"
+  },
+  {
+   "n": 15,
+   "campos": {
+    "significado": "viparīta = invertido/reverso; karaṇī = ação ou prática. O nome é interpretado como ação invertida.",
+    "familia": "repouso supino com pernas elevadas; inversão suave ou posição de pernas na parede.",
+    "descricao": "repouso de costas com as pernas apoiadas na parede, cadeira ou bolster. A versão restaurativa prioriza conforto e não exige elevação intensa da pelve.",
+    "acoes": "repouso das pernas, mudança da posição dos membros em relação à gravidade e acomodação da região lombar.",
+    "adaptacoes": "apoiar as pernas em uma cadeira com joelhos dobrados; manter quadris afastados da parede; usar manta fina sob a pelve somente se confortável. Não insistir se houver pressão na cabeça, desconforto ocular, tontura ou sensação desagradável.",
+    "simbolismo": "pausa, perspectiva e recolhimento; Mūlādhāra como símbolo de segurança e Ājñā como atenção."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Viparita Karani com apoio",
+   "traducao": "Pernas elevadas com suporte",
+   "chave": "viparitakaranicomapoio"
+  },
+  {
+   "n": 16,
+   "campos": {
+    "significado": "Savasana significa “postura do cadáver”; “com apoio” descreve uma adaptação para repouso.",
+    "familia": "relaxamento supino restaurativo.",
+    "descricao": "versão de Savasana em que partes do corpo recebem suporte individual, como manta sob a cabeça, bolster sob os joelhos ou coberta sobre o corpo.",
+    "acoes": "redução do esforço muscular, apoio das articulações e observação tranquila da respiração.",
+    "adaptacoes": "apoiar os joelhos para aliviar a região lombar; manter o pescoço em posição confortável; usar repouso lateral com almofada entre as pernas se deitar de costas não for adequado. Evitar suportes instáveis ou excessivamente altos.",
+    "simbolismo": "integração e repouso consciente; Mūlādhāra e Ājñā como símbolos de segurança e atenção."
+   },
+   "secao": "Relaxamento e posturas restaurativas",
+   "titulo": "Savasana com apoio",
+   "traducao": "Relaxamento com almofadas ou mantas",
+   "chave": "savasanacomapoio"
+  }
+ ],
+ "notas": [
+  {
+   "tipo": "Foco de estudo",
+   "texto": "estabilidade, coordenação, força, mobilidade e presença corporal.",
+   "secao": "Posturas em pé e de equilíbrio"
+  },
+  {
+   "tipo": "Como ler as fichas",
+   "texto": "traduções são aproximações dos componentes sânscritos; nomes e formas variam entre escolas. “Ações e regiões” descreve o trabalho geral, não uma prescrição de alinhamento rígido. Use parede, cadeira, blocos e faixa para apoio; adapte a amplitude ao conforto e não force articulações.",
+   "secao": "Posturas em pé e de equilíbrio"
+  },
+  {
+   "tipo": "Chakras e simbolismo",
+   "texto": "não existe uma correspondência universal, historicamente fixa, entre cada ásana moderno e um chakra. As associações abaixo são apresentadas como leituras simbólicas de algumas abordagens contemporâneas, não como anatomia nem como efeitos comprovados. Para este grupo, temas recorrentes são enraizamento (Mūlādhāra), centro/estabilidade (Maṇipūra), abertura do peito (Anāhata) e foco (Ājñā).",
+   "secao": "Posturas em pé e de equilíbrio"
+  },
+  {
+   "tipo": "Princípio de segurança",
+   "texto": "adaptar é parte legítima da prática. Apoios servem para estabilidade e conforto, não para empurrar o corpo além da amplitude disponível. Evitar dor, pressão articular, perda de equilíbrio ou prender a respiração; posições que exigem equilíbrio ou mobilidade intensa devem ser estudadas com orientação qualificada.",
+   "secao": "Posturas em pé e de equilíbrio"
+  },
+  {
+   "tipo": "Foco de estudo",
+   "texto": "meditação, mobilidade dos quadris, alongamentos e estabilidade do tronco.",
+   "secao": "Posturas sentadas"
+  },
+  {
+   "tipo": "Como ler as fichas",
+   "texto": "nomes e formas podem variar por tradição. A família descreve a função predominante, não uma classificação rígida. Adapte a posição com manta, blocos, faixa, parede ou cadeira. Em posturas de lótus, torções e posições profundas, não force joelhos ou tornozelos; a rotação deve vir principalmente do quadril e permanecer confortável.",
+   "secao": "Posturas sentadas"
+  },
+  {
+   "tipo": "Chakras e simbolismo",
+   "texto": "as associações abaixo são interpretações contemplativas de algumas abordagens contemporâneas, não correspondências universais nem efeitos fisiológicos comprovados. Temas recorrentes nesta categoria: estabilidade e enraizamento (Mūlādhāra), centro e esforço equilibrado (Maṇipūra), abertura (Anāhata) e atenção (Ājñā).",
+   "secao": "Posturas sentadas"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "assentos de lótus e variantes avançadas de Kurmasana, Yogadandasana e Akarnadhanurasana não devem ser alcançados por tração ou pressão sobre os joelhos. Para meditação, qualquer assento estável e confortável é válido. Apoios ajudam a acomodar o corpo; não devem ser usados para empurrá-lo além da amplitude disponível.",
+   "secao": "Posturas sentadas"
+  },
+  {
+   "tipo": "Foco de estudo",
+   "texto": "mobilidade, controle corporal, flexibilidade funcional e relaxamento.",
+   "secao": "Posturas ajoelhadas, flexões e abertura"
+  },
+  {
+   "tipo": "Como ler as fichas",
+   "texto": "várias posturas têm variantes entre estilos e linhagens. As descrições indicam a família e as ações predominantes, não um alinhamento único obrigatório. Use apoios e amplitude confortável; alongamento pode ser percebido como tensão suave, mas não deve provocar dor articular, formigamento ou pressão intensa.",
+   "secao": "Posturas ajoelhadas, flexões e abertura"
+  },
+  {
+   "tipo": "Chakras e simbolismo",
+   "texto": "as associações são leituras contemplativas contemporâneas, não correspondências universais nem efeitos fisiológicos comprovados. Nesta categoria aparecem temas de base e recolhimento (Mūlādhāra), mobilidade e região pélvica (Svādhiṣṭhāna), centro (Maṇipūra), abertura do peito (Anāhata) e atenção (Ājñā).",
+   "secao": "Posturas ajoelhadas, flexões e abertura"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "Hanumanasana, Samakonasana, Mandukasana profunda e preparações de Pombo ou Sapo podem exigir amplitude elevada. Não use impulso, peso corporal ou pressão manual para aprofundar a posição. Em posturas ajoelhadas, coloque apoio sob os joelhos e saia se houver dor, formigamento ou pressão articular. Para mobilidade funcional, versões menores e consistentes são válidas.",
+   "secao": "Posturas ajoelhadas, flexões e abertura"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "Chaturanga, Vasisthasana completa, Tolasana e Purvottanasana podem concentrar carga nos punhos, ombros e braços. Use versões elevadas ou com joelhos apoiados, não force a amplitude e mantenha a respiração contínua. Em extensões, distribua o movimento pela coluna e evite comprimir a lombar. Pare diante de dor articular, dormência ou desconforto agudo. As associações de chakras são interpretativas e variam entre tradições.",
+   "secao": "Apoios, extensões e estabilidade no solo"
+  },
+  {
+   "tipo": "Foco de estudo",
+   "texto": "força dos extensores, mobilidade da coluna, abertura da região anterior do corpo e consciência postural.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Como ler as fichas",
+   "texto": "as extensões não devem ser produzidas apenas pela compressão da região lombar. O trabalho pode envolver extensão torácica, estabilidade abdominal, força das pernas e mobilidade dos ombros. Nomes e formas variam entre escolas; preparações e versões apoiadas são formas válidas de estudo. Nota sobre segurança: as posturas profundas, como Urdhva Dhanurasana, Laghu Vajrasana, Kapotasana e variantes de Pombo-rei, não devem ser forçadas nem aprendidas por tentativa de amplitude máxima. Use orientação qualificada, progressão gradual e apoios. Evite pressão sobre o pescoço e interrompa diante de dor, tontura, formigamento ou desconforto agudo.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "extensões profundas podem exigir mobilidade significativa de ombros, quadris e coluna. Priorize versões preparatórias e apoiadas, mantenha a respiração natural e não use impulso ou pressão externa para aprofundar. Em Ponte, Peixe e extensões com apoio, evite girar a cabeça quando houver carga. Para posturas avançadas, a ficha é referência de estudo, não substitui instrução presencial qualificada.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Foco",
+   "texto": "rotação consciente do tronco, mobilidade torácica, organização postural, coordenação entre respiração e movimento e percepção das relações entre coluna, pelve e cintura escapular.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Nota de nomenclatura e prática",
+   "texto": "as formas e os nomes variam entre escolas. A rotação deve ser gradual, com a coluna alongada e sem puxar o corpo para alcançar uma torção maior. Em posições sentadas, elevar a pelve sobre uma manta pode ajudar; em posturas com apoio no chão, usar bloco ou cadeira reduz a necessidade de inclinação. Evitar torcer sobre dor, forçar o pescoço ou usar os braços como alavanca. Em caso de condição médica, lesão recente ou desconforto persistente, buscar orientação profissional.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Foco",
+   "texto": "orientação espacial, equilíbrio, força e controle corporal. As inversões incluem desde posições restaurativas com as pernas elevadas até equilíbrios exigentes com o corpo invertido.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "nem todas as inversões colocam peso sobre a cabeça. Viparita Karani, com apoio, é uma opção restaurativa; Sirsasana e Sarvangasana exigem atenção especial à região cervical. Equilíbrios sobre mãos e antebraços demandam preparo de ombros, punhos, tronco e consciência de saída segura. Posturas avançadas, incluindo Vrischikasana, Padma Sarvangasana e Niralamba Sarvangasana, são fichas de referência e não devem ser tentadas sem instrução presencial qualificada. Não pratique inversões extremas sozinho. Evite pressão ou carga no pescoço, não force amplitude e interrompa diante de dor, tontura, alteração visual ou mal-estar. Pessoas com condições médicas, lesões, problemas cervicais, glaucoma ou pressão arterial não controlada devem buscar orientação clínica e de instrutor qualificado antes de praticar inversões.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Nota de nomenclatura",
+   "texto": "nomes, variantes e classificações diferem entre escolas. Viparita Karani pode ser descrita como postura restaurativa com pernas elevadas, embora também apareça em catálogos de inversões. Padma Sarvangasana é também chamada, em algumas linhagens, de Urdhva Padma Sarvangasana. Niralamba Sarvangasana refere-se a uma forma sem o apoio habitual das mãos, mas a configuração exata varia.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Nota de segurança complementar",
+   "texto": "as inversões não são requisito para uma prática completa de yoga. Posições restaurativas, equilíbrio em pé, fortalecimento gradual e consciência respiratória podem desenvolver habilidades relacionadas sem assumir os riscos de posturas extremas.",
+   "secao": "Extensões da coluna e flexões para trás"
+  },
+  {
+   "tipo": "Foco",
+   "texto": "força, estabilidade escapular, equilíbrio, coordenação e concentração. Este grupo reúne equilíbrios em que as mãos ou os antebraços sustentam parte significativa do peso corporal. A classificação é funcional; algumas posturas são preparatórias ou aparecem em outras famílias dependendo da escola.",
+   "secao": "Equilíbrios sobre os braços"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "os equilíbrios sobre os braços exigem preparação progressiva e orientação presencial qualificada. As fichas abaixo são referências de nomenclatura e estudo, não instruções para experimentar as posturas. Não tente formas avançadas sozinho, nem use impulso para “saltar” ao equilíbrio. Dor em punhos, cotovelos, ombros ou joelhos não deve ser ignorada. Respeite lesões e limitações articulares e use alternativas sem carga quando necessário. A capacidade de executar uma postura não é medida de valor nem requisito para uma prática completa de yoga.",
+   "secao": "Equilíbrios sobre os braços"
+  },
+  {
+   "tipo": "Nota de nomenclatura",
+   "texto": "Bakasana e Kakasana são frequentemente diferenciadas como Garça (braços mais estendidos) e Corvo (braços flexionados), mas muitas escolas usam os nomes de modo intercambiável ou até os invertem. Eka Pada Bakasana e Eka Pada Galavasana também podem receber nomes semelhantes em catálogos; a orientação das pernas e a forma representada precisam ser conferidas. Hamsasana é geralmente uma preparação de Mayurasana, com os pés ainda apoiados, e não um equilíbrio completo com as pernas elevadas.",
+   "secao": "Equilíbrios sobre os braços"
+  },
+  {
+   "tipo": "Chakras e simbolismo",
+   "texto": "as associações abaixo são leituras contemplativas, não correspondências universais nem efeitos fisiológicos comprovados. Neste grupo, força e centro corporal podem ser usados como metáforas de Maṇipūra; atenção e coordenação, de Ājñā; apoio e estabilidade, de Mūlādhāra.",
+   "secao": "Equilíbrios sobre os braços"
+  },
+  {
+   "tipo": "Foco de estudo",
+   "texto": "repouso consciente, redução do esforço muscular, conforto, respiração natural, recuperação e atenção introspectiva.",
+   "secao": "Relaxamento e posturas restaurativas"
+  },
+  {
+   "tipo": "Como ler as fichas",
+   "texto": "a postura restaurativa é definida tanto pela forma quanto pela maneira de sustentá-la. Almofadas, mantas, bolsters e blocos devem diminuir esforço e desconforto, não aprofundar a amplitude. Em geral, a posição deve permitir respiração livre e permanência tranquila; não é necessário alongar intensamente nem suportar dor.",
+   "secao": "Relaxamento e posturas restaurativas"
+  },
+  {
+   "tipo": "Nota de segurança",
+   "texto": "posições reclinadas com flexão profunda dos joelhos, como Supta Virasana, Supta Vajrasana e Supta Padmasana, não são adequadas a todas as pessoas. Nunca force os joelhos ou tornozelos para reproduzir uma forma tradicional. Use versões apoiadas apenas quando forem confortáveis e, em caso de restrição articular, lesão ou dúvida, procure orientação presencial qualificada. Saia da posição se houver dor, dormência, formigamento, tontura ou dificuldade respiratória. Em repouso prolongado de costas, ajuste a posição ou vire de lado se ficar desconfortável. Nomenclatura: Apanasana e Pavanamuktasana são frequentemente usados para posições semelhantes de joelhos em direção ao tronco, embora algumas escolas diferenciem a forma, o movimento ou a sequência. “Restaurativa” descreve uma abordagem apoiada e de baixo esforço, não necessariamente um ásana tradicional independente.",
+   "secao": "Relaxamento e posturas restaurativas"
+  },
+  {
+   "tipo": "Chakras e simbolismo",
+   "texto": "as associações são interpretações contemplativas, não efeitos fisiológicos comprovados nem correspondências universais. Neste grupo, repouso e enraizamento podem ser contemplados simbolicamente por Mūlādhāra; respiração e espaço no peito, por Anāhata; atenção silenciosa, por Ājñā.",
+   "secao": "Relaxamento e posturas restaurativas"
+  }
+ ],
+ "refs": {
+  "Posturas em pé e de equilíbrio": [
+   "Yoga Medicine — glossário sânscrito para ásanas",
+   "Yoga Connection — Sanskrit Posture Names: Structure and Meaning",
+   "Yoga.pro.br — nomenclatura de ásanas na primeira série de Ashtanga",
+   "YogaUOnline — decodificando nomes sânscritos de ásanas",
+   "yoga.org — catálogo de posturas, nomes e famílias",
+   "NCCIH — Yoga: eficácia e segurança",
+   "Cangussu, 2023 — Noções introdutórias sobre os chakras no Hinduísmo,",
+   "Cleveland Clinic — chakras e suas interpretações contemporâneas"
+  ],
+  "Posturas sentadas": [
+   "NC State University — Seated Poses: catálogo e adaptações de",
+   "Yoga.org — catálogo de ásanas e famílias de posturas",
+   "Yoga Mandir — repertório ilustrado de posturas sentadas de Ashtanga",
+   "YTT Asana — Seated Asanas: nomenclatura de Paschimottanasana, Triang",
+   "Ananda Wiki — fontes tradicionais sobre Siddhasana, Padmasana,",
+   "IGNCA — estudo de ásanas e mudrās na iconografia Jainista, incluindo"
+  ],
+  "Posturas ajoelhadas, flexões e abertura": [
+   "Yoga.org — catálogo de ásanas, famílias e variantes, incluindo Balasana,",
+   "Yoga Journal — orientação sobre abertura de adutores e diferença entre",
+   "NCCIH — Yoga: Effectiveness and Safety; prática gradual, orientação",
+   "MedlinePlus — Yoga: prevenção de lesões, progressão gradual e respeito"
+  ],
+  "Apoios, extensões e estabilidade no solo": [
+   "NC State Yoga — Arm Balances: Adho Mukha Svanasana e Ardha Pincha",
+   "Yoga Medicine — Adho Mukha Svanasana: alinhamento, modificações e",
+   "Yoga Medicine — Vasisthasana: alinhamento e modificações, incluindo",
+   "Yoga.org — catálogo de ásanas: Phalakasana, Vasisthasana, Adho Mukha",
+   "Fountain Yoga — Dandayamana Bharmanasana: posição de mesa",
+   "Yoga Medicine / NCCIH — segurança e prática gradual de yoga"
+  ],
+  "Extensões da coluna e flexões para trás": [
+   "NC State Yoga — Backbends: Bhujangasana, Dhanurasana, Matsyasana,",
+   "Wellness Resource Center — Asana Category: Backbending; repertório de",
+   "Yoga.org — catálogo de ásanas e famílias de backbend, incluindo",
+   "NCCIH — Yoga: Effectiveness and Safety; prática gradual, adaptações e",
+   "MedlinePlus — Yoga: prevenção de lesões e recomendações de segurança",
+   "Wellness Resource Center — Twisting Asana Category — princípios de",
+   "Ashtanga Tech — Twisting Poses — catálogo de torções e variações de",
+   "Yoga.org — Poses — índice de nomes e famílias de ásanas.",
+   "Yoga Vijnana, Ministry of AYUSH — referência institucional sobre torções",
+   "NCCIH — Yoga: Effectiveness and Safety — informações gerais de",
+   "NC State Yoga — Inversions — catálogo de inversões e nomes de Viparita",
+   "International Yoga Council — Approved List of Asanas — lista de",
+   "Yoga.org — Poses — catálogo de nomes e níveis aproximados, incluindo",
+   "NCCIH — Yoga: Effectiveness and Safety — recomendações para evitar"
+  ],
+  "Equilíbrios sobre os braços": [
+   "International Yoga Council — Approved List of Asanas — inclui Bakasana,",
+   "NC State Yoga — Arm Balances — catálogo e descrição geral de",
+   "Yoga International — Crow Pose and Crane Pose — distinções de",
+   "Wellness Resource Center — Bakasana & Kakasana — comparação de",
+   "Ashtanga Tech — Arm Balancing — catálogo de nomes e famílias de",
+   "Yoga.org — Poses — índice de nomes, famílias e níveis aproximados de",
+   "Ministry of AYUSH — Yoga: A Healthy Way of Living — descrição de",
+   "Sanskrit Dictionary — Yogi Flight School — glossário de nomes, incluindo",
+   "NCCIH — Yoga: Effectiveness and Safety — orientações gerais de"
+  ],
+  "Relaxamento e posturas restaurativas": [
+   "Cleveland Clinic — Restorative Yoga: Benefits and Poses To Try —",
+   "Iyengar Yoga UK — Restorative Poses Handout — sequência restaurativa",
+   "NC State Yoga — Reclining Poses — referências de Apanasana, Savasana,",
+   "ACE Fitness — Relaxation-promoting Restorative Yoga Routine —",
+   "Yoga Education — Teaching and Practicing Restorative Yoga and Savasana",
+   "NCCIH — Yoga: Effectiveness and Safety — informações gerais sobre"
+  ]
+ }
+}

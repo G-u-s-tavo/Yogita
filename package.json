@@ -1,0 +1,42 @@
+{
+  "name": "yogita",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "ingest": "node scripts/ingest-content.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "contrast": "node scripts/check-contrast.mjs",
+    "check:images": "node scripts/check-images.mjs",
+    "curate:images": "node scripts/curate-images.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource/dm-mono": "^5.3.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "dexie": "^4.4.7",
+    "fflate": "^0.8.3",
+    "minisearch": "^7.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

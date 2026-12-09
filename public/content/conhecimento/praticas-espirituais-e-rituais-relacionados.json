@@ -1,0 +1,38 @@
+{
+ "slug": "praticas-espirituais-e-rituais-relacionados",
+ "numero": 11,
+ "titulo": "Práticas espirituais e rituais relacionados",
+ "grupo": "praticas",
+ "blocos": [
+  {
+   "t": "ul",
+   "itens": [
+    "Sankalpa: intenção ou resolução.",
+    "Puja: prática ritual de reverência ou devoção.",
+    "Japa Mala: rosário tradicional para repetição de mantras.",
+    "Satsang: convivência e estudo em comunidade espiritual.",
+    "Seva: serviço dedicado aos outros.",
+    "Svadhyaya: estudo de si e dos textos.",
+    "Mauna: prática de silêncio.",
+    "Cantos devocionais e kirtan.",
+    "Símbolos sagrados e yantras.",
+    "Mandalas e visualizações contemplativas.",
+    "Relações entre yoga, Tantra e rituais tradicionais.",
+    "Ética espiritual, humildade e responsabilidade.",
+    "Construção de um espaço pessoal para contemplação.",
+    "Diário de prática e registro de experiências."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Essas práticas variam bastante entre linhagens. Algumas têm forte caráter devocional ou ritual; outras dão mais ênfase à filosofia, meditação ou exercício corporal."
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

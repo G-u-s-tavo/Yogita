@@ -1,0 +1,786 @@
+[
+ {
+  "slug": "acao",
+  "termo": "Ação",
+  "definicao": "Karma, intenção, consequência e responsabilidade.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "agni",
+  "termo": "Agni",
+  "definicao": "fogo, relacionado à transformação e à digestão em determinadas tradições.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "ajna",
+  "termo": "Ājñā",
+  "definicao": "terceiro olho: intuição, percepção interior, concentração e discernimento.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "anahata",
+  "termo": "Anāhata",
+  "definicao": "coração: amor, compaixão, equilíbrio afetivo e abertura emocional.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "anandamaya-kosha",
+  "termo": "Anandamaya Kosha",
+  "definicao": "dimensão da bem-aventurança.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "anjali-mudra",
+  "termo": "Anjali Mudra",
+  "definicao": "reverência e saudação",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "annamaya-kosha",
+  "termo": "Annamaya Kosha",
+  "definicao": "dimensão física, sustentada pelo alimento.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "anulom-vilom",
+  "termo": "Anulom Vilom",
+  "definicao": "respiração alternada em tradições que utilizam esse nome.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "apana-mudra",
+  "termo": "Apana Mudra",
+  "definicao": "descenso e eliminação (relacionado ao Apana Vayu)",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "apana-vayu",
+  "termo": "Apana Vayu",
+  "definicao": "eliminação, enraizamento e movimento descendente.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "asana",
+  "termo": "Asana",
+  "definicao": "postura: estabilidade, conforto, presença corporal e preparação para a prática contemplativa.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "ashtanga-vinyasa",
+  "termo": "Ashtanga Vinyasa",
+  "definicao": "séries definidas, respiração e prática disciplinada.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "atencao-e-concentracao",
+  "termo": "Atenção e concentração",
+  "definicao": "sustentar o foco em respiração, mantra, ponto de observação ou movimento.",
+  "pronuncia": "",
+  "capitulo": "beneficios-psicologicos-e-emocionais-para-investigar"
+ },
+ {
+  "slug": "autoconhecimento",
+  "termo": "Autoconhecimento",
+  "definicao": "investigar hábitos, reações automáticas, limites, pensamentos recorrentes e padrões de comportamento.",
+  "pronuncia": "",
+  "capitulo": "beneficios-psicologicos-e-emocionais-para-investigar"
+ },
+ {
+  "slug": "bem-estar-geral-e-algumas-formas-de-dor",
+  "termo": "Bem-estar geral e algumas formas de dor",
+  "definicao": "estudar especialmente a região lombar e as condições em que a yoga pode ajudar.",
+  "pronuncia": "",
+  "capitulo": "beneficios-fisicos-para-investigar"
+ },
+ {
+  "slug": "bhagavad-gita",
+  "termo": "Bhagavad Gita",
+  "definicao": "ação correta, dever, desapego, devoção, conhecimento e caminhos da yoga.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "bhairava-mudra",
+  "termo": "Bhairava Mudra",
+  "definicao": "contemplação",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "bhakti-yoga",
+  "termo": "Bhakti Yoga",
+  "definicao": "devoção, amor ao divino, cânticos, orações e entrega.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "bhastrika",
+  "termo": "Bhastrika",
+  "definicao": "respiração vigorosa que lembra um fole.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "bhramari",
+  "termo": "Bhramari",
+  "definicao": "expiração acompanhada de um zumbido.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "bindu",
+  "termo": "Bindu",
+  "definicao": "ponto, essência ou princípio sutil, conforme o contexto textual.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "chandra-bhedana",
+  "termo": "Chandra Bhedana",
+  "definicao": "respiração iniciada pela narina esquerda.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "chin-mudra",
+  "termo": "Chin Mudra",
+  "definicao": "gesto contemplativo",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "ciclo-da-existencia",
+  "termo": "Ciclo da existência",
+  "definicao": "Samsara, renascimento e libertação.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "conhecimento",
+  "termo": "Conhecimento",
+  "definicao": "autoconhecimento, discernimento e sabedoria.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "consciencia",
+  "termo": "Consciência",
+  "definicao": "Purusha, testemunha interior e consciência.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "consciencia-corporal",
+  "termo": "Consciência corporal",
+  "definicao": "percepção das sensações, posicionamento das articulações e relação entre esforço, tensão e conforto.",
+  "pronuncia": "",
+  "capitulo": "beneficios-fisicos-para-investigar"
+ },
+ {
+  "slug": "cuidados",
+  "termo": "Cuidados",
+  "definicao": "adaptar a prática ao corpo e ao nível de experiência. Interromper diante de dor aguda, tontura ou falta de ar. Respirações vigorosas, retenções prolongadas, bandhas avançados e posturas extremas não são pontos de partida. Inversões e posições que colocam carga relevante no pescoço ou nos ombros devem ser aprendidas presencialmente com orientação qualificada.",
+  "pronuncia": "",
+  "capitulo": "registro-e-cuidados"
+ },
+ {
+  "slug": "dharana",
+  "termo": "Dharana",
+  "definicao": "concentração: sustentar a atenção em um objeto, mantra, sensação, imagem ou princípio.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "dhyana",
+  "termo": "Dhyana",
+  "definicao": "meditação: continuidade e aprofundamento do fluxo de atenção contemplativa.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "dhyana-mudra",
+  "termo": "Dhyana Mudra",
+  "definicao": "gesto meditativo",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "disciplina",
+  "termo": "Disciplina",
+  "definicao": "prática constante, desapego e domínio dos hábitos.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "equilibrio-e-coordenacao",
+  "termo": "Equilíbrio e coordenação",
+  "definicao": "propriocepção, consciência espacial e organização dos movimentos.",
+  "pronuncia": "",
+  "capitulo": "beneficios-fisicos-para-investigar"
+ },
+ {
+  "slug": "estresse-e-relaxamento",
+  "termo": "Estresse e relaxamento",
+  "definicao": "alternar atividade e descanso, perceber sinais de tensão e desacelerar.",
+  "pronuncia": "",
+  "capitulo": "beneficios-psicologicos-e-emocionais-para-investigar"
+ },
+ {
+  "slug": "forca-e-resistencia-muscular",
+  "termo": "Força e resistência muscular",
+  "definicao": "estabilidade do tronco, força de membros superiores e inferiores e resistência nas permanências.",
+  "pronuncia": "",
+  "capitulo": "beneficios-fisicos-para-investigar"
+ },
+ {
+  "slug": "gayatri-mantra",
+  "termo": "Gayatri Mantra",
+  "definicao": "luz, discernimento e iluminação da inteligência.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "gheranda-samhita",
+  "termo": "Gheranda Samhita",
+  "definicao": "purificação, posturas, gestos, respiração, meditação e desenvolvimento do praticante.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "granthis",
+  "termo": "Granthis",
+  "definicao": "nós ou impedimentos sutis descritos em certos sistemas.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "hatha-yoga",
+  "termo": "Hatha Yoga",
+  "definicao": "corpo, respiração, energia sutil, purificação e preparação contemplativa.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "hatha-yoga-pradipika",
+  "termo": "Hatha Yoga Pradipika",
+  "definicao": "ásanas, respiração, mudras, bandhas e práticas tradicionais de Hatha Yoga.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "ida",
+  "termo": "Ida",
+  "definicao": "canal associado, em certas interpretações, à energia lunar e à receptividade.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "iyengar-yoga",
+  "termo": "Iyengar Yoga",
+  "definicao": "alinhamento, precisão, permanência e utilização de apoios.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "jalandhara-bandha",
+  "termo": "Jalandhara Bandha",
+  "definicao": "relacionado à região da garganta.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "jnana-mudra",
+  "termo": "Jnana Mudra",
+  "definicao": "conhecimento",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "jnana-yoga",
+  "termo": "Jnana Yoga",
+  "definicao": "investigação filosófica, discernimento e conhecimento do Ser.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "kapalabhati",
+  "termo": "Kapalabhati",
+  "definicao": "expirações ativas e vigorosas, classificadas de maneiras diferentes entre escolas.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "karma-yoga",
+  "termo": "Karma Yoga",
+  "definicao": "ação consciente, serviço, responsabilidade e desapego dos resultados.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "kumbhaka",
+  "termo": "Kumbhaka",
+  "definicao": "retenção ou suspensão respiratória em práticas específicas.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "kundalini",
+  "termo": "Kundalini",
+  "definicao": "potencial espiritual descrito tradicionalmente como latente na base da coluna.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "kundalini-yoga",
+  "termo": "Kundalini Yoga",
+  "definicao": "despertar espiritual e trabalho com a energia kundalini, conforme as tradições que a ensinam.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "lam-vam-ram-yam-ham-e-om",
+  "termo": "Lam, Vam, Ram, Yam, Ham e Om",
+  "definicao": "sílabas associadas aos chakras em certos sistemas contemporâneos de correspondências.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "laya-yoga",
+  "termo": "Laya Yoga",
+  "definicao": "absorção contemplativa e dissolução da atenção em estados profundos.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "libertacao",
+  "termo": "Libertação",
+  "definicao": "Moksha e kaivalya.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "lokah-samastah-sukhino-bhavantu",
+  "termo": "Lokah Samastah Sukhino Bhavantu",
+  "definicao": "bem-estar e felicidade de todos os seres.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "maha-bandha",
+  "termo": "Maha Bandha",
+  "definicao": "combinação de bandhas.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "maha-mrityunjaya-mantra",
+  "termo": "Maha Mrityunjaya Mantra",
+  "definicao": "proteção, superação e transcendência da mortalidade na tradição devocional.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "manipura",
+  "termo": "Maṇipūra",
+  "definicao": "plexo solar: vontade, transformação, determinação e poder pessoal.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "manomaya-kosha",
+  "termo": "Manomaya Kosha",
+  "definicao": "dimensão da mente e das sensações.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "mantra-yoga",
+  "termo": "Mantra Yoga",
+  "definicao": "sons sagrados, repetição de mantras e concentração sonora.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "mente",
+  "termo": "Mente",
+  "definicao": "Citta, pensamentos, flutuações mentais e percepção.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "mobilidade-e-flexibilidade",
+  "termo": "Mobilidade e flexibilidade",
+  "definicao": "amplitude de movimento, mobilidade dos quadris e ombros, flexibilidade das pernas e controle da coluna.",
+  "pronuncia": "",
+  "capitulo": "beneficios-fisicos-para-investigar"
+ },
+ {
+  "slug": "mula-bandha",
+  "termo": "Mula Bandha",
+  "definicao": "associado à região do assoalho pélvico.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "muladhara",
+  "termo": "Mūlādhāra",
+  "definicao": "raiz: enraizamento, estabilidade, segurança e relação com a existência material.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "nadi-shodhana",
+  "termo": "Nadi Shodhana",
+  "definicao": "alternância das narinas e atenção respiratória.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "nadis",
+  "termo": "Nadis",
+  "definicao": "canais sutis pelos quais o prana é descrito como circulando.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "natureza",
+  "termo": "Natureza",
+  "definicao": "Prakriti e os três gunas.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "niyama",
+  "termo": "Niyama",
+  "definicao": "disciplina pessoal: Saucha (pureza), Santosha (contentamento), Tapas (disciplina), Svadhyaya (autoestudo) e Ishvara Pranidhana (entrega ao divino ou princípio superior).",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "om-aum",
+  "termo": "Om / Aum",
+  "definicao": "som primordial e integração.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "om-namah-shivaya",
+  "termo": "Om Namah Shivaya",
+  "definicao": "devoção a Shiva e transformação espiritual.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "pingala",
+  "termo": "Pingala",
+  "definicao": "canal associado à energia solar e à atividade.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "prakriti-e-purusha",
+  "termo": "Prakriti e Purusha",
+  "definicao": "natureza e consciência na filosofia Sāṃkhya.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "prana-mudra",
+  "termo": "Prana Mudra",
+  "definicao": "vitalidade",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "prana-vayu",
+  "termo": "Prana Vayu",
+  "definicao": "entrada, recepção, respiração e vitalidade.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "pranamaya-kosha",
+  "termo": "Pranamaya Kosha",
+  "definicao": "dimensão da energia vital.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "pranayama",
+  "termo": "Pranayama",
+  "definicao": "respiração e prana: cultivo e regulação da respiração, atenção ao sopro e práticas respiratórias.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "pratyahara",
+  "termo": "Pratyahara",
+  "definicao": "recolhimento dos sentidos: redução da dispersão dos estímulos externos e direcionamento da atenção para dentro.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "raja-yoga",
+  "termo": "Raja Yoga",
+  "definicao": "disciplina mental, meditação e realização interior.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "regulacao-emocional",
+  "termo": "Regulação emocional",
+  "definicao": "observar sensações e emoções sem reagir imediatamente; cultivar paciência.",
+  "pronuncia": "",
+  "capitulo": "beneficios-psicologicos-e-emocionais-para-investigar"
+ },
+ {
+  "slug": "resiliencia-e-presenca",
+  "termo": "Resiliência e presença",
+  "definicao": "desenvolver regularidade, tolerância às frustrações, atenção ao presente e compromisso com uma prática sustentável.",
+  "pronuncia": "",
+  "capitulo": "beneficios-psicologicos-e-emocionais-para-investigar"
+ },
+ {
+  "slug": "respiracao-completa-dirgha",
+  "termo": "Respiração completa (Dirgha)",
+  "definicao": "consciência das diferentes regiões da respiração.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "respiracao-e-relaxamento",
+  "termo": "Respiração e relaxamento",
+  "definicao": "percepção do ritmo respiratório, conforto e capacidade de desacelerar após tensão.",
+  "pronuncia": "",
+  "capitulo": "beneficios-fisicos-para-investigar"
+ },
+ {
+  "slug": "sahasrara",
+  "termo": "Sahasrāra",
+  "definicao": "coroa: consciência superior, transcendência e realização espiritual.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "sama-vritti",
+  "termo": "Sama Vritti",
+  "definicao": "ritmos respiratórios equilibrados.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "samadhi",
+  "termo": "Samadhi",
+  "definicao": "absorção contemplativa: estados profundos de integração da consciência, interpretados de maneiras diferentes pelas tradições.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "samana-vayu",
+  "termo": "Samana Vayu",
+  "definicao": "assimilação, digestão e integração.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "sheetali-e-sheetkari",
+  "termo": "Sheetali e Sheetkari",
+  "definicao": "técnicas tradicionalmente associadas ao resfriamento.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "shiva-samhita",
+  "termo": "Shiva Samhita",
+  "definicao": "texto tradicional para estudo comparativo.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "shuni-mudra",
+  "termo": "Shuni Mudra",
+  "definicao": "paciência e disciplina em certos sistemas",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "sivananda-yoga",
+  "termo": "Sivananda Yoga",
+  "definicao": "respiração, relaxamento, posturas fundamentais, pensamento positivo e meditação.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "so-hum",
+  "termo": "So Hum",
+  "definicao": "identidade entre o indivíduo e o princípio universal, conforme a interpretação contemplativa.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "sofrimento",
+  "termo": "Sofrimento",
+  "definicao": "Kleshas, apego, aversão e ignorância.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "sono-e-recuperacao",
+  "termo": "Sono e recuperação",
+  "definicao": "estudar como rotinas de relaxamento podem contribuir para um descanso adequado.",
+  "pronuncia": "",
+  "capitulo": "beneficios-psicologicos-e-emocionais-para-investigar"
+ },
+ {
+  "slug": "surya-bhedana",
+  "termo": "Surya Bhedana",
+  "definicao": "respiração iniciada pela narina direita em determinadas técnicas.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "surya-mudra",
+  "termo": "Surya Mudra",
+  "definicao": "energia solar em determinadas tradições",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "sushumna",
+  "termo": "Sushumna",
+  "definicao": "canal central ligado ao desenvolvimento espiritual.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "svadhisthana",
+  "termo": "Svādhiṣṭhāna",
+  "definicao": "região pélvica: criatividade, sensibilidade, prazer e movimento emocional.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "tantra-yoga",
+  "termo": "Tantra Yoga",
+  "definicao": "rituais, mantras, visualizações, divindades, corpo sutil e transformação da experiência.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "topicos",
+  "termo": "Tópicos",
+  "definicao": "origens e desenvolvimento histórico da yoga; tradições védicas e Upanishads; relações entre yoga, hinduísmo, budismo e jainismo; escolas filosóficas indianas e sistema Sāṃkhya; yoga clássica e pós-clássica; Hatha Yoga e desenvolvimento das práticas corporais; yoga tradicional, moderna e contemporânea; transmissão oral, mestres, linhagens e professores; papel do sânscrito; etimologia de yoga, asana, prana, dhyana e samadhi; yoga como filosofia, disciplina espiritual e atividade física; apropriação cultural, contexto histórico e respeito às tradições de origem.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "udana-vayu",
+  "termo": "Udana Vayu",
+  "definicao": "expressão, fala, impulso ascendente e desenvolvimento.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "uddiyana-bandha",
+  "termo": "Uddiyana Bandha",
+  "definicao": "relacionado ao abdômen e à elevação energética.",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ },
+ {
+  "slug": "ujjayi",
+  "termo": "Ujjayi",
+  "definicao": "respiração com constrição suave na garganta e som característico.",
+  "pronuncia": "",
+  "capitulo": "respiracao-e-pranayama"
+ },
+ {
+  "slug": "upanishads-relacionadas-a-yoga",
+  "termo": "Upanishads relacionadas à yoga",
+  "definicao": "consciência, conhecimento, meditação e libertação.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "vida-e-dever",
+  "termo": "Vida e dever",
+  "definicao": "Dharma, propósito e modo de viver.",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "vijnanamaya-kosha",
+  "termo": "Vijnanamaya Kosha",
+  "definicao": "dimensão do discernimento e do conhecimento.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "vinyasa-yoga",
+  "termo": "Vinyasa Yoga",
+  "definicao": "movimento sincronizado com a respiração e sequências dinâmicas.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "visuddha",
+  "termo": "Viśuddha",
+  "definicao": "garganta: expressão, comunicação, verdade e purificação.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "vyana-vayu",
+  "termo": "Vyana Vayu",
+  "definicao": "distribuição e circulação da energia pelo corpo.",
+  "pronuncia": "",
+  "capitulo": "espiritualidade-energia-e-corpo-sutil"
+ },
+ {
+  "slug": "yama",
+  "termo": "Yama",
+  "definicao": "princípios de convivência: Ahimsa (não violência), Satya (verdade), Asteya (não tomar o que não é dado), Brahmacharya (moderação ou continência, conforme a tradição) e Aparigraha (não apego).",
+  "pronuncia": "",
+  "capitulo": "filosofia-da-yoga"
+ },
+ {
+  "slug": "yin-yoga",
+  "termo": "Yin Yoga",
+  "definicao": "posturas mantidas por mais tempo, pouca movimentação e atenção às sensações.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "yoga-restaurativa",
+  "termo": "Yoga Restaurativa",
+  "definicao": "apoios, conforto, permanência passiva e relaxamento.",
+  "pronuncia": "",
+  "capitulo": "caminhos-tradicionais-e-estilos-de-yoga"
+ },
+ {
+  "slug": "yoga-sutras-de-patanjali",
+  "termo": "Yoga Sutras de Patañjali",
+  "definicao": "disciplina mental, aflições, concentração, meditação e libertação.",
+  "pronuncia": "",
+  "capitulo": "historia-origem-e-fundamentos"
+ },
+ {
+  "slug": "yoni-mudra",
+  "termo": "Yoni Mudra",
+  "definicao": "recolhimento e interiorização",
+  "pronuncia": "",
+  "capitulo": "mantras-mudras-e-bandhas"
+ }
+]

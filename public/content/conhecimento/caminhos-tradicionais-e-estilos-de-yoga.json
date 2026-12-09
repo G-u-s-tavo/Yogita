@@ -1,0 +1,59 @@
+{
+ "slug": "caminhos-tradicionais-e-estilos-de-yoga",
+ "numero": 3,
+ "titulo": "Caminhos tradicionais e estilos de yoga",
+ "grupo": "caminhos",
+ "blocos": [
+  {
+   "t": "nota",
+   "x": "Hatha Yoga e Kundalini Yoga aparecem nas duas listas abaixo porque são, ao mesmo tempo, um caminho tradicional e um estilo praticado hoje."
+  },
+  {
+   "t": "h3",
+   "x": "Caminhos tradicionais"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "**Raja Yoga:** disciplina mental, meditação e realização interior.",
+    "**Hatha Yoga:** corpo, respiração, energia sutil, purificação e preparação contemplativa.",
+    "**Bhakti Yoga:** devoção, amor ao divino, cânticos, orações e entrega.",
+    "**Karma Yoga:** ação consciente, serviço, responsabilidade e desapego dos resultados.",
+    "**Jnana Yoga:** investigação filosófica, discernimento e conhecimento do Ser.",
+    "**Mantra Yoga:** sons sagrados, repetição de mantras e concentração sonora.",
+    "**Laya Yoga:** absorção contemplativa e dissolução da atenção em estados profundos.",
+    "**Kundalini Yoga:** despertar espiritual e trabalho com a energia kundalini, conforme as tradições que a ensinam.",
+    "**Tantra Yoga:** rituais, mantras, visualizações, divindades, corpo sutil e transformação da experiência."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Esses caminhos podem se relacionar e não são necessariamente exclusivos."
+  },
+  {
+   "t": "h3",
+   "x": "Estilos corporais e contemporâneos"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "**Hatha Yoga:** posturas, respiração e permanência nas posições.",
+    "**Vinyasa Yoga:** movimento sincronizado com a respiração e sequências dinâmicas.",
+    "**Ashtanga Vinyasa:** séries definidas, respiração e prática disciplinada.",
+    "**Iyengar Yoga:** alinhamento, precisão, permanência e utilização de apoios.",
+    "**Yin Yoga:** posturas mantidas por mais tempo, pouca movimentação e atenção às sensações.",
+    "**Yoga Restaurativa:** apoios, conforto, permanência passiva e relaxamento.",
+    "**Sivananda Yoga:** respiração, relaxamento, posturas fundamentais, pensamento positivo e meditação.",
+    "**Kundalini Yoga:** conjuntos de exercícios, respiração, mantras e meditação; há diferentes linhagens.",
+    "Outros estilos para pesquisar: Kripalu, Jivamukti, Anusara, Forrest Yoga, Power Yoga, yoga terapêutica, yoga na cadeira, yoga pré-natal e yoga adaptada."
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

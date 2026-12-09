@@ -1,0 +1,28 @@
+/* Design tokens do Yogita. Paleta: papel de herbário, floresta, folha, malva, argila, água. */
+:root {
+  --paper: #E9E5D5; --forest: #263D2D; --leaf: #A8C96A; --mauve: #D8A9D2; --clay: #E9B8A3; --water: #A9D8D0;
+  --linen: #F4F1E6; --sage: #7F9C73; --moss: #3F5A44; --earth: #8A6A4F; --mauve-deep: #8E5F8A;
+  --poppy: #D9573B; --honey: #E0A93B; --ink: #1B2620;
+
+  /* papéis semânticos (claro) */
+  --bg: var(--paper); --surface: var(--linen); --text: var(--ink); --text-soft: #3A4A3E; --heading: var(--forest);
+  --line: #C9C4AE; --accent: var(--forest); --on-accent: var(--linen);
+  --link: #8E3F7F; --danger-text: #A53A22; --focus: #1B2620; --mark: var(--honey);
+  --chip-leaf: var(--leaf); --chip-mauve: var(--mauve); --chip-water: var(--water); --chip-clay: var(--clay); --on-chip: var(--ink);
+
+  --font-display: 'Fraunces Variable', Georgia, serif; --font-body: 'Newsreader Variable', Georgia, serif;
+  --font-ui: 'DM Sans Variable', system-ui, sans-serif; --font-mono: 'DM Mono', ui-monospace, monospace;
+  --radius: 20px; --radius-sm: 12px; --shadow: 0 2px 0 rgba(27,38,32,.08), 0 10px 24px -14px rgba(27,38,32,.35);
+  --text-scale: 1;
+  --nav-h: 64px;
+}
+:root[data-tema='escuro'] {
+  --bg: var(--ink); --surface: #22362A; --text: var(--paper); --text-soft: #C6C9B4; --heading: var(--leaf);
+  --line: #3B5242; --accent: var(--leaf); --on-accent: var(--ink); --link: #E3B7DD; --danger-text: #F2A08F; --focus: #E9E5D5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-tema='auto'] {
+    --bg: var(--ink); --surface: #22362A; --text: var(--paper); --text-soft: #C6C9B4; --heading: var(--leaf);
+    --line: #3B5242; --accent: var(--leaf); --on-accent: var(--ink); --link: #E3B7DD; --danger-text: #F2A08F; --focus: #E9E5D5;
+  }
+}

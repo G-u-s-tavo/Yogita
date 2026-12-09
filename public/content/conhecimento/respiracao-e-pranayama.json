@@ -1,0 +1,36 @@
+{
+ "slug": "respiracao-e-pranayama",
+ "numero": 6,
+ "titulo": "Respiração e pranayama",
+ "grupo": "respiracao",
+ "blocos": [
+  {
+   "t": "ul",
+   "itens": [
+    "**Respiração completa (Dirgha):** consciência das diferentes regiões da respiração.",
+    "**Nadi Shodhana:** alternância das narinas e atenção respiratória.",
+    "**Anulom Vilom:** respiração alternada em tradições que utilizam esse nome.",
+    "**Ujjayi:** respiração com constrição suave na garganta e som característico.",
+    "**Bhramari:** expiração acompanhada de um zumbido.",
+    "**Sama Vritti:** ritmos respiratórios equilibrados.",
+    "**Sheetali e Sheetkari:** técnicas tradicionalmente associadas ao resfriamento.",
+    "**Surya Bhedana:** respiração iniciada pela narina direita em determinadas técnicas.",
+    "**Chandra Bhedana:** respiração iniciada pela narina esquerda.",
+    "**Kapalabhati:** expirações ativas e vigorosas, classificadas de maneiras diferentes entre escolas.",
+    "**Bhastrika:** respiração vigorosa que lembra um fole.",
+    "**Kumbhaka:** retenção ou suspensão respiratória em práticas específicas."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Também estudar ciclos respiratórios, ritmo, relação entre movimento e respiração, atenção ao diafragma e usos contemplativos do sopro. Respirações vigorosas e retenções prolongadas não são pontos de partida; podem causar tontura ou mal-estar e não devem ser forçadas."
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

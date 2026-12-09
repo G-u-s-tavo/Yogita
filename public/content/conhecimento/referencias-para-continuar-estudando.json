@@ -1,0 +1,31 @@
+{
+ "slug": "referencias-para-continuar-estudando",
+ "numero": 15,
+ "titulo": "Referências para continuar estudando",
+ "grupo": "referencias",
+ "blocos": [
+  {
+   "t": "ul",
+   "itens": [
+    "Yoga Sutras e filosofia da yoga — Internet Encyclopedia of Philosophy — introdução filosófica à tradição de Patañjali.",
+    "As 12 posturas fundamentais — Sivananda International — repertório de posturas e estrutura de prática tradicional.",
+    "Yoga: eficácia e segurança — NCCIH — bem-estar, efeitos sobre saúde física e mental e cuidados de segurança."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Direção geral do projeto"
+  },
+  {
+   "t": "p",
+   "x": "Estudar primeiro a filosofia e os oito membros, manter uma prática física introdutória e desenvolver em paralelo um caderno de conceitos espirituais. Depois, avançar gradualmente para pranayama, anatomia, chakras, mantras e estilos específicos. O objetivo é compreender não só quais posturas existem, mas como se relacionam com corpo, mente, filosofia e busca espiritual."
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

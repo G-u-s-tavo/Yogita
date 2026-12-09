@@ -1,0 +1,33 @@
+{
+ "slug": "meditacao-e-praticas-contemplativas",
+ "numero": 10,
+ "titulo": "Meditação e práticas contemplativas",
+ "grupo": "meditacao",
+ "blocos": [
+  {
+   "t": "ul",
+   "itens": [
+    "Dharana: concentração sustentada.",
+    "Dhyana: meditação.",
+    "Japa: repetição de mantras.",
+    "Ajapa Japa: contemplação do mantra espontâneo ou da respiração.",
+    "Trataka: concentração visual em um objeto.",
+    "Yoga Nidra: prática guiada de relaxamento profundo.",
+    "Antar Mouna: silêncio interior e observação mental.",
+    "Meditação com a respiração.",
+    "Meditação com visualizações.",
+    "Meditação sobre chakras, segundo diferentes tradições.",
+    "Meditação caminhando.",
+    "Contemplação de textos filosóficos.",
+    "Auto-observação e investigação do sentido do eu."
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

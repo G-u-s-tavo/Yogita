@@ -1,0 +1,84 @@
+{
+ "slug": "plano-progressivo-de-estudos",
+ "numero": 13,
+ "titulo": "Plano progressivo de estudos",
+ "grupo": "plano",
+ "blocos": [
+  {
+   "t": "h3",
+   "x": "Módulo 1 — Fundamentos"
+  },
+  {
+   "t": "check",
+   "itens": [
+    "História e contexto cultural.",
+    "Vocabulário sânscrito essencial.",
+    "Oito membros de Patañjali.",
+    "Principais caminhos e estilos."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Módulo 2 — Filosofia e espiritualidade"
+  },
+  {
+   "t": "check",
+   "itens": [
+    "Yoga Sutras e Bhagavad Gita.",
+    "Karma, dharma, samsara e moksha.",
+    "Prana, nadis, vayus e koshas.",
+    "Chakras e kundalini.",
+    "Mantras, mudras e bandhas."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Módulo 3 — Corpo e ásanas"
+  },
+  {
+   "t": "check",
+   "itens": [
+    "Anatomia e alinhamento.",
+    "Posturas básicas em pé e sentadas.",
+    "Flexões, extensões e torções.",
+    "Equilíbrio, apoios e inversões.",
+    "Adaptações e uso de acessórios."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Módulo 4 — Respiração e meditação"
+  },
+  {
+   "t": "check",
+   "itens": [
+    "Consciência respiratória.",
+    "Pranayama introdutório.",
+    "Concentração e meditação.",
+    "Relaxamento e Yoga Nidra.",
+    "Diário de prática."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Módulo 5 — Integração"
+  },
+  {
+   "t": "check",
+   "itens": [
+    "Yamas e niyamas no cotidiano.",
+    "Criação de sequências simples.",
+    "Observação de efeitos físicos e emocionais.",
+    "Estudo comparado de linhagens.",
+    "Projeto pessoal de estudo."
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

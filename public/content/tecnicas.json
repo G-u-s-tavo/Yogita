@@ -1,0 +1,282 @@
+[
+ {
+  "slug": "respiracao-completa",
+  "nome": "Respiração completa (Dirgha)",
+  "tipo": "pranayama",
+  "descricao": "consciência das diferentes regiões da respiração",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "nadi-shodhana",
+  "nome": "Nadi Shodhana",
+  "tipo": "pranayama",
+  "descricao": "alternância das narinas e atenção respiratória",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": [
+   4,
+   0,
+   4,
+   0
+  ],
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "anulom-vilom",
+  "nome": "Anulom Vilom",
+  "tipo": "pranayama",
+  "descricao": "respiração alternada em tradições que utilizam esse nome",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": [
+   4,
+   0,
+   4,
+   0
+  ],
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "ujjayi",
+  "nome": "Ujjayi",
+  "tipo": "pranayama",
+  "descricao": "respiração com constrição suave na garganta e som característico",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": [
+   4,
+   0,
+   4,
+   0
+  ],
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "bhramari",
+  "nome": "Bhramari",
+  "tipo": "pranayama",
+  "descricao": "expiração acompanhada de um zumbido",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": [
+   4,
+   0,
+   6,
+   0
+  ],
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "sama-vritti",
+  "nome": "Sama Vritti",
+  "tipo": "pranayama",
+  "descricao": "ritmos respiratórios equilibrados",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": [
+   4,
+   0,
+   4,
+   0
+  ],
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "sheetali",
+  "nome": "Sheetali e Sheetkari",
+  "tipo": "pranayama",
+  "descricao": "técnicas tradicionalmente associadas ao resfriamento",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": [
+   4,
+   0,
+   4,
+   0
+  ],
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "surya-bhedana",
+  "nome": "Surya Bhedana",
+  "tipo": "pranayama",
+  "descricao": "respiração iniciada pela narina direita em determinadas técnicas",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "chandra-bhedana",
+  "nome": "Chandra Bhedana",
+  "tipo": "pranayama",
+  "descricao": "respiração iniciada pela narina esquerda",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "kapalabhati",
+  "nome": "Kapalabhati",
+  "tipo": "pranayama",
+  "descricao": "expirações ativas e vigorosas, classificadas de maneiras diferentes entre escolas",
+  "oculta_por_padrao": true,
+  "cuidado": "Respirações vigorosas e retenções prolongadas não são pontos de partida; podem causar tontura ou mal-estar e não devem ser forçadas.",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "bhastrika",
+  "nome": "Bhastrika",
+  "tipo": "pranayama",
+  "descricao": "respiração vigorosa que lembra um fole",
+  "oculta_por_padrao": true,
+  "cuidado": "Respirações vigorosas e retenções prolongadas não são pontos de partida; podem causar tontura ou mal-estar e não devem ser forçadas.",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "kumbhaka",
+  "nome": "Kumbhaka",
+  "tipo": "pranayama",
+  "descricao": "retenção ou suspensão respiratória em práticas específicas",
+  "oculta_por_padrao": true,
+  "cuidado": "Respirações vigorosas e retenções prolongadas não são pontos de partida; podem causar tontura ou mal-estar e não devem ser forçadas.",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 6"
+ },
+ {
+  "slug": "dharana",
+  "nome": "Dharana",
+  "tipo": "meditacao",
+  "descricao": "concentração sustentada",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "dhyana",
+  "nome": "Dhyana",
+  "tipo": "meditacao",
+  "descricao": "meditação",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "japa",
+  "nome": "Japa",
+  "tipo": "meditacao",
+  "descricao": "repetição de mantras",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "ajapa-japa",
+  "nome": "Ajapa Japa",
+  "tipo": "meditacao",
+  "descricao": "contemplação do mantra espontâneo ou da respiração",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "trataka",
+  "nome": "Trataka",
+  "tipo": "meditacao",
+  "descricao": "concentração visual em um objeto",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "yoga-nidra",
+  "nome": "Yoga Nidra",
+  "tipo": "meditacao",
+  "descricao": "prática guiada de relaxamento profundo",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "antar-mouna",
+  "nome": "Antar Mouna",
+  "tipo": "meditacao",
+  "descricao": "silêncio interior e observação mental",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "meditacao-com-a-respiracao",
+  "nome": "Meditação com a respiração",
+  "tipo": "meditacao",
+  "descricao": "",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "meditacao-com-visualizacoes",
+  "nome": "Meditação com visualizações",
+  "tipo": "meditacao",
+  "descricao": "",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "meditacao-sobre-chakras-segundo-diferentes-tradicoes",
+  "nome": "Meditação sobre chakras, segundo diferentes tradições",
+  "tipo": "meditacao",
+  "descricao": "",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "meditacao-caminhando",
+  "nome": "Meditação caminhando",
+  "tipo": "meditacao",
+  "descricao": "",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "contemplacao-de-textos-filosoficos",
+  "nome": "Contemplação de textos filosóficos",
+  "tipo": "meditacao",
+  "descricao": "",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ },
+ {
+  "slug": "auto-observacao-e-investigacao-do-sentido-do-eu",
+  "nome": "Auto-observação e investigação do sentido do eu",
+  "tipo": "meditacao",
+  "descricao": "",
+  "oculta_por_padrao": false,
+  "cuidado": "",
+  "padrao": null,
+  "fonte": "Arquivo Mestre, seção 10"
+ }
+]

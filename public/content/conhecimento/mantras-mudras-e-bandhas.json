@@ -1,0 +1,75 @@
+{
+ "slug": "mantras-mudras-e-bandhas",
+ "numero": 5,
+ "titulo": "Mantras, mudras e bandhas",
+ "grupo": "mantras-mudras",
+ "blocos": [
+  {
+   "t": "h3",
+   "x": "Mantras para estudar"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "**Om / Aum:** som primordial e integração.",
+    "**So Hum:** identidade entre o indivíduo e o princípio universal, conforme a interpretação contemplativa.",
+    "**Om Namah Shivaya:** devoção a Shiva e transformação espiritual.",
+    "**Gayatri Mantra:** luz, discernimento e iluminação da inteligência.",
+    "**Maha Mrityunjaya Mantra:** proteção, superação e transcendência da mortalidade na tradição devocional.",
+    "**Lokah Samastah Sukhino Bhavantu:** bem-estar e felicidade de todos os seres.",
+    "**Lam, Vam, Ram, Yam, Ham e Om:** sílabas associadas aos chakras em certos sistemas contemporâneos de correspondências."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Estudar pronúncia, tradução, origem textual, contexto religioso, repetição (japa), uso de japamalas, vocalização e repetição mental."
+  },
+  {
+   "t": "h3",
+   "x": "Mudras"
+  },
+  {
+   "t": "p",
+   "x": "Mudras são gestos ou configurações tradicionais que podem envolver mãos, corpo e atenção."
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "Anjali Mudra — reverência e saudação.",
+    "Jnana Mudra — conhecimento.",
+    "Chin Mudra — gesto contemplativo.",
+    "Dhyana Mudra — gesto meditativo.",
+    "Bhairava Mudra — contemplação.",
+    "Prana Mudra — vitalidade.",
+    "Apana Mudra — descenso e eliminação (relacionado ao Apana Vayu).",
+    "Shuni Mudra — paciência e disciplina em certos sistemas.",
+    "Surya Mudra — energia solar em determinadas tradições.",
+    "Yoni Mudra — recolhimento e interiorização."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Bandhas"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "**Mula Bandha:** associado à região do assoalho pélvico.",
+    "**Uddiyana Bandha:** relacionado ao abdômen e à elevação energética.",
+    "**Jalandhara Bandha:** relacionado à região da garganta.",
+    "**Maha Bandha:** combinação de bandhas."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Estudar significados, finalidades tradicionais e contexto antes da execução técnica. Bandhas com retenções respiratórias devem ser aprendidos com orientação qualificada."
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

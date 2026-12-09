@@ -1,0 +1,47 @@
+{
+ "slug": "filosofia-da-yoga",
+ "numero": 2,
+ "titulo": "Filosofia da yoga",
+ "grupo": "filosofia",
+ "blocos": [
+  {
+   "t": "ul",
+   "itens": [
+    "**Consciência:** Purusha, testemunha interior e consciência.",
+    "**Natureza:** Prakriti e os três gunas.",
+    "**Mente:** Citta, pensamentos, flutuações mentais e percepção.",
+    "**Sofrimento:** Kleshas, apego, aversão e ignorância.",
+    "**Ação:** Karma, intenção, consequência e responsabilidade.",
+    "**Vida e dever:** Dharma, propósito e modo de viver.",
+    "**Ciclo da existência:** Samsara, renascimento e libertação.",
+    "**Libertação:** Moksha e kaivalya.",
+    "**Conhecimento:** autoconhecimento, discernimento e sabedoria.",
+    "**Disciplina:** prática constante, desapego e domínio dos hábitos."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Os oito membros de Patañjali"
+  },
+  {
+   "t": "ol",
+   "itens": [
+    "**Yama — princípios de convivência:** Ahimsa (não violência), Satya (verdade), Asteya (não tomar o que não é dado), Brahmacharya (moderação ou continência, conforme a tradição) e Aparigraha (não apego).",
+    "**Niyama — disciplina pessoal:** Saucha (pureza), Santosha (contentamento), Tapas (disciplina), Svadhyaya (autoestudo) e Ishvara Pranidhana (entrega ao divino ou princípio superior).",
+    "**Asana — postura:** estabilidade, conforto, presença corporal e preparação para a prática contemplativa.",
+    "**Pranayama — respiração e prana:** cultivo e regulação da respiração, atenção ao sopro e práticas respiratórias.",
+    "**Pratyahara — recolhimento dos sentidos:** redução da dispersão dos estímulos externos e direcionamento da atenção para dentro.",
+    "**Dharana — concentração:** sustentar a atenção em um objeto, mantra, sensação, imagem ou princípio.",
+    "**Dhyana — meditação:** continuidade e aprofundamento do fluxo de atenção contemplativa.",
+    "**Samadhi — absorção contemplativa:** estados profundos de integração da consciência, interpretados de maneiras diferentes pelas tradições."
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

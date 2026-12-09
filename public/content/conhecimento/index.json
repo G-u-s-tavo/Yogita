@@ -1,0 +1,86 @@
+[
+ {
+  "slug": "historia-origem-e-fundamentos",
+  "numero": 1,
+  "titulo": "História, origem e fundamentos",
+  "grupo": "historia"
+ },
+ {
+  "slug": "filosofia-da-yoga",
+  "numero": 2,
+  "titulo": "Filosofia da yoga",
+  "grupo": "filosofia"
+ },
+ {
+  "slug": "caminhos-tradicionais-e-estilos-de-yoga",
+  "numero": 3,
+  "titulo": "Caminhos tradicionais e estilos de yoga",
+  "grupo": "caminhos"
+ },
+ {
+  "slug": "espiritualidade-energia-e-corpo-sutil",
+  "numero": 4,
+  "titulo": "Espiritualidade, energia e corpo sutil",
+  "grupo": "corpo-sutil"
+ },
+ {
+  "slug": "mantras-mudras-e-bandhas",
+  "numero": 5,
+  "titulo": "Mantras, mudras e bandhas",
+  "grupo": "mantras-mudras"
+ },
+ {
+  "slug": "respiracao-e-pranayama",
+  "numero": 6,
+  "titulo": "Respiração e pranayama",
+  "grupo": "respiracao"
+ },
+ {
+  "slug": "beneficios-fisicos-para-investigar",
+  "numero": 8,
+  "titulo": "Benefícios físicos para investigar",
+  "grupo": "beneficios"
+ },
+ {
+  "slug": "beneficios-psicologicos-e-emocionais-para-investigar",
+  "numero": 9,
+  "titulo": "Benefícios psicológicos e emocionais para investigar",
+  "grupo": "beneficios"
+ },
+ {
+  "slug": "meditacao-e-praticas-contemplativas",
+  "numero": 10,
+  "titulo": "Meditação e práticas contemplativas",
+  "grupo": "meditacao"
+ },
+ {
+  "slug": "praticas-espirituais-e-rituais-relacionados",
+  "numero": 11,
+  "titulo": "Práticas espirituais e rituais relacionados",
+  "grupo": "praticas"
+ },
+ {
+  "slug": "yoga-no-cotidiano",
+  "numero": 12,
+  "titulo": "Yoga no cotidiano",
+  "grupo": "cotidiano"
+ },
+ {
+  "slug": "plano-progressivo-de-estudos",
+  "numero": 13,
+  "titulo": "Plano progressivo de estudos",
+  "grupo": "plano"
+ },
+ {
+  "slug": "registro-e-cuidados",
+  "numero": 14,
+  "titulo": "Registro e cuidados",
+  "grupo": "cuidados"
+ },
+ {
+  "slug": "referencias-para-continuar-estudando",
+  "numero": 15,
+  "titulo": "Referências para continuar estudando",
+  "grupo": "referencias"
+ }
+]

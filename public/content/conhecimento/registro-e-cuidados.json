@@ -1,0 +1,33 @@
+{
+ "slug": "registro-e-cuidados",
+ "numero": 14,
+ "titulo": "Registro e cuidados",
+ "grupo": "cuidados",
+ "blocos": [
+  {
+   "t": "h3",
+   "x": "Registro após a prática"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "Como estava meu corpo antes e depois?",
+    "Como estava minha atenção?",
+    "O que pareceu confortável?",
+    "Houve desconforto ou algo que preciso adaptar?",
+    "Qual conceito de yoga quero investigar a seguir?"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Cuidados:** adaptar a prática ao corpo e ao nível de experiência. Interromper diante de dor aguda, tontura ou falta de ar. Respirações vigorosas, retenções prolongadas, bandhas avançados e posturas extremas não são pontos de partida. Inversões e posições que colocam carga relevante no pescoço ou nos ombros devem ser aprendidas presencialmente com orientação qualificada."
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

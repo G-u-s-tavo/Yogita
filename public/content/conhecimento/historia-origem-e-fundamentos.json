@@ -1,0 +1,42 @@
+{
+ "slug": "historia-origem-e-fundamentos",
+ "numero": 1,
+ "titulo": "História, origem e fundamentos",
+ "grupo": "historia",
+ "blocos": [
+  {
+   "t": "p",
+   "x": "Estudar yoga no contexto histórico, religioso e filosófico da Índia e observar como suas ideias e práticas se transformaram ao longo do tempo."
+  },
+  {
+   "t": "p",
+   "x": "**Tópicos:** origens e desenvolvimento histórico da yoga; tradições védicas e Upanishads; relações entre yoga, hinduísmo, budismo e jainismo; escolas filosóficas indianas e sistema Sāṃkhya; yoga clássica e pós-clássica; Hatha Yoga e desenvolvimento das práticas corporais; yoga tradicional, moderna e contemporânea; transmissão oral, mestres, linhagens e professores; papel do sânscrito; etimologia de yoga, asana, prana, dhyana e samadhi; yoga como filosofia, disciplina espiritual e atividade física; apropriação cultural, contexto histórico e respeito às tradições de origem."
+  },
+  {
+   "t": "h3",
+   "x": "Textos fundamentais"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "**Bhagavad Gita:** ação correta, dever, desapego, devoção, conhecimento e caminhos da yoga.",
+    "**Yoga Sutras de Patañjali:** disciplina mental, aflições, concentração, meditação e libertação.",
+    "**Hatha Yoga Pradipika:** ásanas, respiração, mudras, bandhas e práticas tradicionais de Hatha Yoga.",
+    "**Gheranda Samhita:** purificação, posturas, gestos, respiração, meditação e desenvolvimento do praticante.",
+    "**Shiva Samhita:** texto tradicional para estudo comparativo.",
+    "**Upanishads relacionadas à yoga:** consciência, conhecimento, meditação e libertação."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Compare traduções e comentários, porque a interpretação dos conceitos pode mudar entre escolas."
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

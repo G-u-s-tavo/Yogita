@@ -1,0 +1,34 @@
+{
+ "slug": "yoga-no-cotidiano",
+ "numero": 12,
+ "titulo": "Yoga no cotidiano",
+ "grupo": "cotidiano",
+ "blocos": [
+  {
+   "t": "p",
+   "x": "Questões para reflexão:"
+  },
+  {
+   "t": "ul",
+   "itens": [
+    "Como cultivar a não violência nas relações?",
+    "Como equilibrar sinceridade e compaixão?",
+    "Como agir com responsabilidade sem se prender aos resultados?",
+    "Como reconhecer desejos, apegos e hábitos automáticos?",
+    "Como desenvolver disciplina sem rigidez excessiva?",
+    "Como respeitar limites corporais e emocionais?",
+    "Como aplicar atenção plena no estudo e no trabalho?",
+    "Como cultivar contentamento sem abandonar objetivos?",
+    "Como praticar autoestudo honestamente?",
+    "Como equilibrar esforço, descanso e regularidade?"
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Arquivo Mestre Yoga & Eu",
+   "tipo": "arquivo_mestre"
+  }
+ ],
+ "nota_cultural": null
+}

@@ -1,0 +1,1 @@
+{ "name": "Yogita", "short_name": "Yogita", "start_url": "./", "display": "standalone", "background_color": "#E9E5D5", "theme_color": "#263D2D", "lang": "pt-BR", "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
